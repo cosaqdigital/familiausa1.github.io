@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-11-28 18:39 EST
+Gerado em: 2026-11-29 02:21 EST
 
-Arquivo original: `2026-11-28-18-39-tendencias-imigracao.md`
+Arquivo original: `2026-11-29-02-21-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -66,12 +66,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
-- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
 - **Trump quer dificultar green card para trabalhadores brasileiros; entenda as mudanças**
   - Fonte: InfoMoney
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUpJQ0Z0Zk1pWXNaT2M5NUU4dEpKUlY5ODdvbUhwZm92OVlIbk45YkZ3MHRpcUpOZVlQbEpZQ2FYRjhfeXR5d0ZpemtRZEx3S1NHUVlfR2ZoRXRKYWtWbnFJbmlLc0xfbmlWbUJHd0w2ZlUtc1BDZXlKSHBsTklOS3N5Szh4ZnoxY0djZ3ZJQlh0M3pHbWE1TG4zc2RZWlNuY0FsQVRkdlVJSmdmLTJmMDkwZG1hMzAyVGpR0gHAAUFVX3lxTE94SzhSLUFoZUtzTk1IZk9YMzJfMklfRFRseUVPaExSTmdfWUxEaHFpcTZSdGM5aVJZRE9fMDZrZldVdWVZUlgxSV9WYm43eVZ0a0Q2OFEzUE9KOE5tbXJrejc0M3MyV2VESVRGRTNvR290ZUpVOWNESDBXcnFWLXQwWkNBNF9xN2RIS2w5Mkh1WVpuQkRiNmNESWlOb1huM1NQTWJGRWJlX2ZpMEdSTWI1WDh5Y1FNajVFM3d4cC1WWA?oc=5
+- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
 
 ### visto americano
 
