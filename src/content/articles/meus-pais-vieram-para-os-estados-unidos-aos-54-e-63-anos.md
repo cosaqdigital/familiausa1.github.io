@@ -9,7 +9,7 @@ featured: true
 featuredOrder: 1
 featuredLabel: "Vida real nos EUA"
 datePublished: "2026-06-17"
-dateModified: "2026-06-17"
+dateModified: "2026-11-29"
 readingTime: "10 min de leitura"
 image: "https://familiausa1.com/assets/images/articles/meus-pais-estados-unidos-54-63-anos.jpg"
 excerpt: "Uma história real sobre coragem, trabalho à noite na Flórida e o recomeço de brasileiros nos EUA depois dos 50 anos."
@@ -32,6 +32,8 @@ faq:
 affiliate:
   enabled: false
 ---
+
+> **Sobre este relato:** este texto se baseia no vídeo familiar incorporado abaixo, descrito no próprio artigo. As observações sobre trabalho, idade e adaptação pertencem à experiência narrada; não representam uma promessa de renda, autorização de trabalho ou resultado migratório para outros leitores.
 
 Recebi um vídeo dos meus pais à noite, na Flórida. Era depois das 18h. Enquanto muita gente já estava encerrando o dia, eles ainda estavam trabalhando, finalizando pintura, portas e portais.
 
@@ -200,8 +202,8 @@ Se esse tema conversa com sua família, estes conteúdos ajudam a colocar os pé
 
 - [Imigrar para os EUA depois dos 50 anos](/articles/imigrar-para-os-eua-depois-dos-50-anos.html)
 - [Trabalhos para aprender antes de vir para os EUA](/articles/trabalhos-aprender-antes-de-vir-eua-vistos-carreira.html)
-- [Vale a pena morar nos EUA em 2026?](/articles/vale-a-pena-morar-nos-eua-2026.html)
-- [A verdade sobre morar nos EUA](/articles/a-verdade-sobre-morar-nos-eua.html)
+- [Vale a pena morar nos EUA? Um guia para decidir](/articles/vale-a-pena-morar-nos-eua-em-2026-a-verdade-sem-filtro.html)
+- [Como escolher uma cidade para morar nos EUA: matriz de decisão](/articles/como-escolher-uma-cidade-para-morar-nos-eua.html)
 - [Custo de vida nos EUA em 2026](/articles/custo-de-vida-nos-eua-2026-atualizado.html)
 
 ## Perguntas frequentes
