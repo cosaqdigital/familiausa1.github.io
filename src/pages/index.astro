@@ -139,19 +139,9 @@ const organizationSchema = {
   sameAs: ["https://www.instagram.com/familiausa1", "https://www.youtube.com/@familiausa1"]
 };
 
-const videoSchema = {
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  name: "Vídeo em destaque do FamiliaUSA1 sobre vida real nos Estados Unidos",
-  description: "Conteúdo em destaque do Família USA 1 no YouTube sobre vida nos Estados Unidos, imigração, custo de vida e adaptação para brasileiros.",
-  thumbnailUrl: [`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`],
-  uploadDate: "2026-05-21T12:00:00-04:00",
-  embedUrl: `https://www.youtube-nocookie.com/embed/${videoId}`,
-  contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
-  publisher: { "@type": "Organization", name: "FamiliaUSA1", url: `${SITE_URL}/` }
-};
+
 ---
-<BaseLayout title={title} description={description} canonical={`${SITE_URL}/`} image={homeImage} schemas={[websiteSchema, organizationSchema, videoSchema]}>
+<BaseLayout title={title} description={description} canonical={`${SITE_URL}/`} image={homeImage} schemas={[websiteSchema, organizationSchema]}>
   <HomeHero />
 
   <FeaturedArticles articles={highlightedArticles} />
