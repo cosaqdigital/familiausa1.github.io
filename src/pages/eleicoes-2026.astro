@@ -3,8 +3,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import ElectionReadingPaths from "../components/ElectionReadingPaths.astro";
 import { SITE_URL } from "../data/pilotContent";
 
-const title = "Eleições 2026: Brasil e Estados Unidos ao vivo | FamiliaUSA1";
-const description = "Central do FamiliaUSA1 para acompanhar as eleições de 2026 no Brasil e nos Estados Unidos, com apuração, datas, contexto e links para os painéis ao vivo.";
+const title = "Eleições de 2026: calendário, apuração e contexto | FamiliaUSA1";
+const description = "Arquivo da cobertura eleitoral de 2026, com calendários, explicação dos sistemas eleitorais e links para consultar dados e fontes oficiais.";
 const canonical = `${SITE_URL}/eleicoes-2026.html`;
 
 const schema = {
@@ -15,8 +15,8 @@ const schema = {
   url: canonical,
   inLanguage: "pt-BR",
   hasPart: [
-    { "@type": "WebPage", name: "Eleições Brasil 2026 ao vivo", url: `${SITE_URL}/eleicoes-brasil-2026.html` },
-    { "@type": "WebPage", name: "Eleições EUA 2026 ao vivo", url: `${SITE_URL}/eleicoes-eua-2026.html` }
+    { "@type": "WebPage", name: "Eleições Brasil 2026", url: `${SITE_URL}/eleicoes-brasil-2026.html` },
+    { "@type": "WebPage", name: "Eleições EUA 2026", url: `${SITE_URL}/eleicoes-eua-2026.html` }
   ]
 };
 ---
@@ -26,38 +26,38 @@ const schema = {
     <div class="container hub-hero-inner">
       <span class="eyebrow">Central eleitoral</span>
       <h1>Eleições 2026: Brasil e Estados Unidos</h1>
-      <p>Acompanhe em português os dois calendários eleitorais mais importantes para nossa comunidade: o 2º turno no Brasil e as Midterms nos Estados Unidos.</p>
+      <p>Consulte em português os calendários e o contexto das eleições de outubro no Brasil e de novembro nos Estados Unidos, realizadas em 2026.</p>
     </div>
   </section>
 
   <section class="container hub-section">
     <div class="hub-intro">
-      <h2>Escolha qual eleição acompanhar</h2>
-      <p>Os painéis abaixo foram preparados para atualizar automaticamente quando os resultados começarem a ser divulgados.</p>
+      <h2>Escolha qual eleição consultar</h2>
+      <p>Estas páginas preservam informações de contexto e painéis de consulta. Confira a data da última atualização e as fontes oficiais antes de usar qualquer resultado.</p>
     </div>
 
     <div class="election-hub-grid">
       <article class="election-hub-card">
         <span class="country-tag">🇧🇷 Brasil</span>
         <h2>2º turno — Eleições Brasil 2026</h2>
-        <p>Acompanhe a apuração para presidente e governos estaduais com dados da fonte oficial do TSE.</p>
+        <p>Consulte o painel e confira os resultados oficiais no TSE. O pleito ocorreu em 25 de outubro de 2026.</p>
         <div class="hub-meta"><span>25 de outubro de 2026</span><span>Fonte: TSE</span></div>
-        <div class="hub-actions"><a class="button primary" href="/eleicoes-brasil-2026.html">Acompanhar Brasil</a><a class="english-election-link" href="/brazil-election-2026.html" lang="en-US">English coverage →</a></div>
+        <div class="hub-actions"><a class="button primary" href="/eleicoes-brasil-2026.html">Consultar Brasil</a><a class="english-election-link" href="/brazil-election-2026.html" lang="en-US">English coverage →</a></div>
       </article>
 
       <article class="election-hub-card">
         <span class="country-tag">🇺🇸 Estados Unidos</span>
         <h2>Midterms — Eleições EUA 2026</h2>
-        <p>Acompanhe Câmara, Senado, governadores e os principais resultados da Flórida em uma página feita para brasileiros.</p>
-        <div class="hub-meta"><span>3 de novembro de 2026</span><span>Resultados preliminares</span></div>
-        <a class="button primary" href="/eleicoes-eua-2026.html">Acompanhar EUA</a>
+        <p>Consulte a cobertura das disputas para Câmara, Senado e governadores, com contexto para brasileiros. A eleição ocorreu em 3 de novembro de 2026.</p>
+        <div class="hub-meta"><span>3 de novembro de 2026</span><span>Verifique certificação</span></div>
+        <a class="button primary" href="/eleicoes-eua-2026.html">Consultar EUA</a>
       </article>
     </div>
 
     <div class="hub-explainer">
       <div>
         <span class="eyebrow">Por que esta central existe</span>
-        <h2>Resultados sem complicação, em português</h2>
+        <h2>Entenda a apuração com fontes oficiais</h2>
       </div>
       <p>No Brasil, a apuração é centralizada pelo TSE. Nos Estados Unidos, os resultados da noite eleitoral são preliminares e dependem de autoridades estaduais e locais até a certificação. O FamiliaUSA1 organiza essas informações em páginas separadas para facilitar o acompanhamento.</p>
     </div>

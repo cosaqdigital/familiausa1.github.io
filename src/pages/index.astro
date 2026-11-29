@@ -4,7 +4,7 @@ import ElectionReadingPaths from "../components/ElectionReadingPaths.astro";
 import ChecklistCTA from "../components/ChecklistCTA.astro";
 import HomeHero from "../components/home/HomeHero.astro";
 import HomeSection from "../components/home/HomeSection.astro";
-import HomeFeatureCard from "../components/home/HomeFeatureCard.astro";
+
 import HomeVideoHighlight from "../components/home/HomeVideoHighlight.astro";
 import HomeArticleGrid from "../components/home/HomeArticleGrid.astro";
 import HomeGuideCards from "../components/home/HomeGuideCards.astro";
@@ -15,8 +15,8 @@ import { allArticles, getArticleBySlug, getFeaturedArticles, type SiteArticle } 
 import { categoryUrl, getArticlesForCategory, getCategoryBySlug, siteCategories } from "../data/categories";
 import { portalGuideCards } from "../data/portalGuides";
 
-const title = "A realidade dos brasileiros nos Estados Unidos | FamiliaUSA1";
-const description = "Portal premium sobre vida real de brasileiros nos EUA: leis, imigração, trabalho, custos, alertas e erros que podem sair caro.";
+const title = "Família USA 1: nossa vida de brasileiros nos Estados Unidos";
+const description = "Experiências de uma família brasileira nos Estados Unidos, com guias práticos sobre adaptação, escola, trabalho, custos e decisões do dia a dia.";
 const homeImage = `${SITE_URL}/assets/images/familiausa1/familiausa1-sobre.webp`;
 const videoId = "Dx6UjWv3P_U";
 
@@ -40,7 +40,7 @@ function byCategory(slug: string, limit = 6) {
   return category ? getArticlesForCategory(category).slice(0, limit) : [];
 }
 
-const featuredNews = getArticleBySlug("eua-classificam-cv-pcc-terroristas-entenda");
+
 const highlightedArticles = getFeaturedArticles(3);
 const highlightedSlugSet = new Set(highlightedArticles.map((article) => article.slug));
 const latestArticles = allArticles.filter((article) => !highlightedSlugSet.has(article.slug)).slice(0, 9);
@@ -139,19 +139,9 @@ const organizationSchema = {
   sameAs: ["https://www.instagram.com/familiausa1", "https://www.youtube.com/@familiausa1"]
 };
 
-const videoSchema = {
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  name: "Vídeo em destaque do FamiliaUSA1 sobre vida real nos Estados Unidos",
-  description: "Conteúdo em destaque do Família USA 1 no YouTube sobre vida nos Estados Unidos, imigração, custo de vida e adaptação para brasileiros.",
-  thumbnailUrl: [`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`],
-  uploadDate: "2026-05-21T12:00:00-04:00",
-  embedUrl: `https://www.youtube-nocookie.com/embed/${videoId}`,
-  contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
-  publisher: { "@type": "Organization", name: "FamiliaUSA1", url: `${SITE_URL}/` }
-};
+
 ---
-<BaseLayout title={title} description={description} canonical={`${SITE_URL}/`} image={homeImage} schemas={[websiteSchema, organizationSchema, videoSchema]}>
+<BaseLayout title={title} description={description} canonical={`${SITE_URL}/`} image={homeImage} schemas={[websiteSchema, organizationSchema]}>
   <HomeHero />
 
   <FeaturedArticles articles={highlightedArticles} />
@@ -159,18 +149,18 @@ const videoSchema = {
   <section class="container elections-home-section" aria-labelledby="eleicoes-2026-home">
     <div class="elections-home-card">
       <div class="elections-home-copy">
-        <div class="eyebrow">Cobertura especial</div>
-        <h2 id="eleicoes-2026-home">Eleições 2026: Brasil e Estados Unidos</h2>
-        <p>Acompanhe o 2º turno no Brasil e as Midterms nos Estados Unidos em páginas preparadas para atualizar automaticamente durante a apuração.</p>
+        <div class="eyebrow">Arquivo e contexto</div>
+        <h2 id="eleicoes-2026-home">Eleições de 2026: entenda o que aconteceu</h2>
+        <p>As votações de outubro no Brasil e de novembro nos Estados Unidos já ocorreram. Consulte os calendários, as regras e os painéis de referência para entender os resultados e como funcionam os processos eleitorais.</p>
         <div class="actions">
-          <a class="button primary" href="/eleicoes-2026.html">Abrir central Eleições 2026</a>
-          <a class="button secondary" href="/eleicoes-brasil-2026.html">Brasil</a>
-          <a class="button secondary" href="/eleicoes-eua-2026.html">Estados Unidos</a>
+          <a class="button primary" href="/eleicoes-2026.html">Consultar central eleitoral</a>
+          <a class="button secondary" href="/eleicoes-brasil-2026.html">Eleições no Brasil</a>
+          <a class="button secondary" href="/eleicoes-eua-2026.html">Eleições nos EUA</a>
         </div>
       </div>
       <div class="elections-home-dates">
-        <div><strong>25 OUT</strong><span>Brasil — 2º turno</span></div>
-        <div><strong>03 NOV</strong><span>EUA — Midterms</span></div>
+        <div><strong>25 OUT 2026</strong><span>Brasil — segundo turno realizado</span></div>
+        <div><strong>03 NOV 2026</strong><span>EUA — eleições realizadas</span></div>
       </div>
     </div>
   </section>
@@ -190,7 +180,7 @@ const videoSchema = {
         <div class="eyebrow">Projeto com rosto e história</div>
         <h2 id="familiausa1-institucional">Conheça o Família USA 1</h2>
         <p>Somos uma família brasileira vivendo nos Estados Unidos e compartilhando experiências reais sobre imigração, adaptação, trabalho, custo de vida, educação, viagens e vida familiar.</p>
-        <p>Criamos o Família USA 1 para ajudar outros brasileiros a tomar decisões mais conscientes sobre a vida nos EUA, com informação prática, experiências reais e conteúdo atualizado.</p>
+        <p>Organizamos experiências da nossa rotina e guias de orientação para brasileiros. Quando falamos de regras, saúde ou imigração, indicamos fontes oficiais e deixamos claro que a realidade de cada família pode ser diferente.</p>
         <div class="actions">
           <a class="button primary" href="/sobre.html">Nossa História</a>
           <a class="button secondary" href="/comece-aqui.html">Comece Aqui</a>
@@ -204,25 +194,11 @@ const videoSchema = {
 
   <HomeVideoHighlight
     videoId={videoId}
-    title="Vídeo em destaque da semana"
-    description="Veja o novo conteúdo em destaque do canal Família USA 1 sobre vida nos Estados Unidos, imigração, custo de vida, trabalho e adaptação para brasileiros."
+    title="Um vídeo do canal Família USA 1"
+    description="Assista a um vídeo do nosso canal e conheça outros relatos e conteúdos da família no YouTube."
   />
 
-  {featuredNews && (
-    <section class="container editorial-lead" aria-labelledby="manchete-principal">
-      <HomeFeatureCard
-        title="EUA classificam CV e PCC como terroristas? Entenda o que está acontecendo"
-        description="Entenda o que foi anunciado, a diferença entre PCC facção e Partido Comunista Chinês, e quais impactos podem existir para brasileiros nos EUA."
-        href="/articles/eua-classificam-cv-pcc-terroristas-entenda.html"
-        category="Notícia urgente"
-        meta="Atualizado em 2026"
-        image="/assets/images/articles/eua-cv-pcc-terroristas-2026.webp"
-        alt="Thumbnail jornalística sobre EUA, CV e PCC em matéria sobre classificação terrorista e impactos para brasileiros"
-        badge="ALERTA"
-        id="manchete-principal"
-      />
-    </section>
-  )}
+
 
   <HomeSection
     title="O que brasileiros mais precisam entender nos EUA"
@@ -264,7 +240,7 @@ const videoSchema = {
     <HomeArticleGrid articles={floridaArticles} compact />
   </HomeSection>
 
-  <HomeSection title="Últimos artigos" description="Novos guias e alertas publicados no Família USA 1." id="ultimos-artigos">
+  <HomeSection title="Artigos e guias" description="Textos sobre decisões e experiências de brasileiros nos Estados Unidos." id="ultimos-artigos">
     <HomeArticleGrid articles={latestArticles} imageCards />
   </HomeSection>
 
@@ -280,7 +256,7 @@ const videoSchema = {
     <HomeArticleGrid articles={financeArticles} imageCards />
   </HomeSection>
 
-  <HomeSection title="Alertas, imigração e problemas legais" description="Conteúdos importantes sobre golpes, deportação, imigração, documentos, segurança e situações que podem gerar risco para brasileiros." id="alertas-imigracao">
+  <HomeSection title="Imigração, documentos e cuidados" description="Guias informativos com orientações e referências para conferir regras oficiais antes de tomar decisões." id="alertas-imigracao">
     <HomeArticleGrid articles={alertArticles} />
   </HomeSection>
 
@@ -301,9 +277,9 @@ const videoSchema = {
     <div class="trending-card">
       <div class="trending-media">
         <img src="/assets/images/articles/mais-lidos-brasileiros-eua.webp" alt="Brasileiros acompanhando assuntos importantes sobre vida nos Estados Unidos" loading="lazy" />
-        <span class="content-badge badge-hot">MAIS LIDO</span>
+        <span class="content-badge">TEMAS DO BLOG</span>
       </div>
-      <HomeTopicList title="Assuntos que brasileiros estão acompanhando" eyebrow="Portal vivo" topics={trendingTopics} />
+      <HomeTopicList title="Explore os assuntos do blog" eyebrow="Temas para começar" topics={trendingTopics} />
     </div>
   </section>
 
