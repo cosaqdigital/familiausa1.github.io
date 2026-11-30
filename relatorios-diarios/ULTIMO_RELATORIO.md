@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-11-29 15:29 EST
+Gerado em: 2026-11-29 19:10 EST
 
-Arquivo original: `2026-11-29-15-29-tendencias-imigracao.md`
+Arquivo original: `2026-11-29-19-10-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
 
-3. **Congresso muda de mãos, mas a imigração nos EUA segue com o Executivo**
-   - Fonte: Migalhas
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTVDdUVlVVRKdzI1UnpuWVMtY0lHOEhETWNpcVhvXzh3SUViV0lvTW4wb2JkdXFvZHc5VDlUMWkyS0ppa0dNT2FOM0pBRVpmbi1yb2RyU0lzOGNweDJkVzJteWd3SWthR0lLTFJIWXFGS0NYS0g5WTBQYVhuT2dySG5UaV85X2NSZmZmUDFQWUhIbHpHSVZFUmhwUW84bUoydGRxT3RPZXFna3NHWVgw?oc=5
-
-4. **Imigrante é preso pelo ICE após ganhar US$ 1 milhão na loteria**
+3. **Imigrante é preso pelo ICE após ganhar US$ 1 milhão na loteria**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTBvVGswRnVVWU1PMThPRDRzaDBGdXVvWGVCRmJPRUltd2V1V3YtQWQ2Q1hGamg3VkdRQjFQb05BWnU2ODAtcjRjdndGbmhtVkhDdnQ1ZnVhY0xpX1pPM2FHSGEtSUJoWUZSU3hHaWczdUVhc1lnbG95TXA4VlIwcWEwazN1OUJkUEQ3RmxnOG5TcHF2MnZqeVVaM2JlaDY4OXNESEJzOUg?oc=5
+
+4. **Uma semana após ganhar US$ 1 milhão na loteria, imigrante é preso pelo ICE nos EUA**
+   - Fonte: G1
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFFHOXdJX29lVkxwMTE1MHRhelVBY0FqMzNyQzZ0cGJLaUstUGVwLWc3RU56Z0VXRTBuNkZpQjZRTUstSWI1eTFzd1VDTzIzWjRidVVHOUJvUjZmRThlSGllRE5KOUtMREJXR0VfSzAzQjRibExrZEpDcngtVlV1NzNjVGlVdFd3T2JzUGxQQnp1T0VSQTk0NDF4eng4U0RPdWRmZ2ZDTHlOQ3JfTjF4Y3Z6Snljc1RBX21CQl85TUdrdlNwQjJXbkNIN1HSAdsBQVVfeXFMTWRicGE3MERhZFJ2SjlQZHJ6YVZleVhVLWhDVm1rM0lfdWV5Smt2cVpOckxUMjFjNlRLUFdaQXRLWVZYRWpiQlpMR2laZUJMMXp5d3d0emhDV09GR2RLeUgwaDF6eE41dWZJeHd4R0pqM19jSkpPckthR0gtbXQ1Z084bTdGZGswZ0hCZUpOX2VrU0hrM2VGVnBqekUzRHhsaGpwTElBVU9JSzI1MEw1SkNvejVJV21CVi1BMF9IOUx6NTVKMUxOVDNSWS1tRFN1NkhSODJHbnFiWGkw?oc=5
 
 5. **A renovação do EAD deixou de ser presumida: O novo pacote do USCIS**
    - Fonte: Migalhas
@@ -69,9 +69,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Trump quer dificultar green card para trabalhadores brasileiros; entenda as mudanças**
   - Fonte: InfoMoney
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUpJQ0Z0Zk1pWXNaT2M5NUU4dEpKUlY5ODdvbUhwZm92OVlIbk45YkZ3MHRpcUpOZVlQbEpZQ2FYRjhfeXR5d0ZpemtRZEx3S1NHUVlfR2ZoRXRKYWtWbnFJbmlLc0xfbmlWbUJHd0w2ZlUtc1BDZXlKSHBsTklOS3N5Szh4ZnoxY0djZ3ZJQlh0M3pHbWE1TG4zc2RZWlNuY0FsQVRkdlVJSmdmLTJmMDkwZG1hMzAyVGpR0gHAAUFVX3lxTE94SzhSLUFoZUtzTk1IZk9YMzJfMklfRFRseUVPaExSTmdfWUxEaHFpcTZSdGM5aVJZRE9fMDZrZldVdWVZUlgxSV9WYm43eVZ0a0Q2OFEzUE9KOE5tbXJrejc0M3MyV2VESVRGRTNvR290ZUpVOWNESDBXcnFWLXQwWkNBNF9xN2RIS2w5Mkh1WVpuQkRiNmNESWlOb1huM1NQTWJGRWJlX2ZpMEdSTWI1WDh5Y1FNajVFM3d4cC1WWA?oc=5
-- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
+- **Justiça dos EUA obriga reabertura da loteria do green card DV-2027**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3NPYlZlcHVFUVlURXd3UHEtZVl3OWZkNVpxWlVoS1J4TGo4N3RqTENNOEc0aHdmY3U1Rlp1RGNKSElkaVZPVWk4S0diNFJ3R2psd3R6c1B3YkNZYkg1bUtTX1R4MTVwYi05eHNqMXJicDZ2YWNxU2Q1ZmM0TXNFQllZRE5ZQndHQk9Dd0pJLTRiTzBCV000SVl6aFNnX1N1WGZoUmhpN3hUOWlN?oc=5
 
 ### visto americano
 
@@ -102,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
+- **Detentas criam rede de apoio mútuo em centro de custódia do ICE**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUdYUXgxQjMwUVI1TkhLMWVKajZhNnluSC1KeVFHVDFXMlZIV3N3cF9TQUszcEtNRGQwVmc3Q2hLU200eTMydFVBU3JmQU83dEFNYXc2YnA2Q0Rtb3dpcjdLNjFIdkc4bjFhYktEQXNycmstS2FpQ3RWMTNNQi00b0Q0d3JQV1U2TGNWVHczSTltd3RRTFpuT091LUthUjh4SDNjNVBRZERCUTVnd25NWnZB?oc=5
 - **EUA: imigrante é preso pelo ICE uma semana após ganhar US$ 1 milhão na loteria**
   - Fonte: VEJA
   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3loZnppVHlLd0stZEprTVNsVUxpaGhWSHJRbTBPbmRJU1V0cEdETDF0OTB3MFBTbUJNY1AwRHFUQUpuTTZXeVhLWXZ6aTdZcGxydWZWbkZleDBPRnNuV05YS3N2Ulp6ZlhrX3RuR1VfVFJxTU5pUWlaeUthWmctZ24taFZhX015VWxuYVAzdWVlZU8yaHJXUmNjUkd2M1FNTGZPZ1k5WTdqamg3QlE?oc=5
-- **Imigrante ganha na loteria e é preso pelo ICE nos EUA**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0YyckhHZHNudVRnRGQzTW1zZnB5bERicWZtUGhKOVNxUXBVdzM3a04ydDk3NHVlUlBiTzhCalhvdDBTYWdoY3NQeWlkZFRXTGx4S3FYQnlTNU9lVzIyR3R5U181OHBTN0o5M0laY2s5bnFjd0pVcFQ0RkpnZ1djbnluby1iNUZ6RF9CblV2OV9USERPcktEYU1rMlNTMnFOT2M5Vg?oc=5
 
 
 ## Termos monitorados
