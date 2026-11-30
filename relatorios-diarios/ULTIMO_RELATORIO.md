@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-11-29 19:10 EST
+Gerado em: 2026-11-30 03:13 EST
 
-Arquivo original: `2026-11-29-19-10-tendencias-imigracao.md`
+Arquivo original: `2026-11-30-03-13-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -66,48 +66,48 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
+- **EUA Discutem Regras Mais Rígidas para Green Card por Investimento**
+  - Fonte: Forbes Brasil
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOTS1GdS1SWlg5RzV4MGN1VFk4b3pUSGIydDZ4Yk5qS2NFd1VnYjdBLXp4QU41bkltamkxWmNDd0EteFJOazRUamFPbUFxVE1kdkMzM0dWUXR5cXZfQmQxWlM4cVlsU3NyUnNHYUk5Vm5JZlZBY1hmakpNTlRHV2t0S2hWYWVvWjhqdnNZTmZLS2tvNVlaOVdxZUZXMFk0S29fTlE?oc=5
 - **Trump quer dificultar green card para trabalhadores brasileiros; entenda as mudanças**
   - Fonte: InfoMoney
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUpJQ0Z0Zk1pWXNaT2M5NUU4dEpKUlY5ODdvbUhwZm92OVlIbk45YkZ3MHRpcUpOZVlQbEpZQ2FYRjhfeXR5d0ZpemtRZEx3S1NHUVlfR2ZoRXRKYWtWbnFJbmlLc0xfbmlWbUJHd0w2ZlUtc1BDZXlKSHBsTklOS3N5Szh4ZnoxY0djZ3ZJQlh0M3pHbWE1TG4zc2RZWlNuY0FsQVRkdlVJSmdmLTJmMDkwZG1hMzAyVGpR0gHAAUFVX3lxTE94SzhSLUFoZUtzTk1IZk9YMzJfMklfRFRseUVPaExSTmdfWUxEaHFpcTZSdGM5aVJZRE9fMDZrZldVdWVZUlgxSV9WYm43eVZ0a0Q2OFEzUE9KOE5tbXJrejc0M3MyV2VESVRGRTNvR290ZUpVOWNESDBXcnFWLXQwWkNBNF9xN2RIS2w5Mkh1WVpuQkRiNmNESWlOb1huM1NQTWJGRWJlX2ZpMEdSTWI1WDh5Y1FNajVFM3d4cC1WWA?oc=5
-- **Justiça dos EUA obriga reabertura da loteria do green card DV-2027**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3NPYlZlcHVFUVlURXd3UHEtZVl3OWZkNVpxWlVoS1J4TGo4N3RqTENNOEc0aHdmY3U1Rlp1RGNKSElkaVZPVWk4S0diNFJ3R2psd3R6c1B3YkNZYkg1bUtTX1R4MTVwYi05eHNqMXJicDZ2YWNxU2Q1ZmM0TXNFQllZRE5ZQndHQk9Dd0pJLTRiTzBCV000SVl6aFNnX1N1WGZoUmhpN3hUOWlN?oc=5
 
 ### visto americano
 
 - **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
   - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemc?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
+- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Brasil critica possível novo tarifaço dos EUA e diz que não cederá**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NkSTNWVDVFY0s2Z1RDRnhrZUVmdzlOMjhkVXdNWWtCRXU0MWZuM3BSRmRDTjFldWk3Q2QwcnpoQ1BOOExJYTZQbWp5S0t4UXVud01ha0NZSHRBbzVjTUZPbW5BR25NZXpONl9TdmF5bHpxakxBS3BBcTVZN2twMDExb1MzdXZXNl85eTBxREVyMEo4eTRDXzdWUWhsSDVldmdBbFNPRHlwLXZUekFxOEpuN3BxSXZ5dkZoQ1VIS1R2dw?oc=5
-- **Quer morar nos EUA? Como é a compra de imóvel por brasileiro**
-  - Fonte: InvestNews
-  - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE40TUNEQmlEY0NXMDBSSHBmY0NDUFA0cUNwWGxwc0NLM2swaFRVVl83RWhZcmVhV1haRXU3WDFIMDk4cjk2QXpKZkRQczZFNTVUaXdSdm1faTM0MTc2X05iQVBaaDkteGExX201N1RPb1J5WUtWLUhR0gF8QVVfeXFMUE8zZmxlejExSElJOVhleDg5TTkwQ05GdkFIYXZlanFPbU1MaVV5eENwbVQ5UkFUdlVZdW5iMTlQU3RyVkRZNzY5alFrVm5ubW1KYkRWVVVHS1ZiTl9FbzRVcE1JU2NPWlpmRkp1d1dRWmdfYXJxd1puNkZFbQ?oc=5
+- **Brasil x Estados Unidos no Ibirapuera: horário e onde assistir ao duelo das Eliminatórias da Copa do Mundo de basquete 2027**
+  - Fonte: Olympics
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWEZjVVprQXBOOWhoRHJBdWVtUzE5LURheHM5RmZMUEhwcWRZLTFfV29RSGhVSGVUcW1XQy1CWk1ESm1LeWtaak4xUWhwSDl1WFRDNXhIYjNqTklWTWxpeXBEcmxjZldoRDR3MHJTb2hXczV1NlZQSnlTMHJHeVJScE9qa1RnMm91VkpBUWV6bm14ekZLZWVjRUlEQUdUbC1qRVc2U2JBcC05bFhBQjM0SUdVSnpjY2lWQU1yVklaWkRDelE?oc=5
 
 ### asilo nos EUA
 
-- **Taxa de rejeição de pedidos de asilo nos EUA chega a 94%**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPM29iRFJyNnRSTlhQTEVmWF9KVVBkenJ1VHBEeEtzWlhDLXpWQlBwU05DeVEybV8xV3NEMDJMS0VwTEk3RDZhYXVldGhDZ0FETDZEcFdSdmFIS2I2Q3U5bjJOTWFlYXZjRTNIX255cWduWV9DdVRBQnlJdFVkS0RGRVV6Um95dXBuX21UOTNTcWc4Yl9sRXBCZ1JCNlRfRWVPMnRCdHZYUEJkalh3eWJsNVlB?oc=5
 - **Das mãos do ICE para Irã e Talibã**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2o0UjJEVkNQdkNOSF9aRG1rcWdsV0NIZEZlRVB4TDJHd25sbGpxbllqRUlnQVZHNDVLenlfSndfLUp2eGFPWXU4dWRiUlVhWXdVOGRFWDVzU2huMl9LYUU3cS1iRVB2bE9PNjZnX2IxTzVoNzFPelVkSFZFZGdpVXpTdWZuQjhNdkNfbXh3dFFKSGFVSGRHT19iTdIBqgFBVV95cUxOeHZvdHJySkxXUDZsaFZYZEI2SWxyNXRBQjNacm00YlZqaTJjU0F2LVVSR3dMaDNMcnZLb1BYMUR2cVdOd0NpMlc3TVRiRWYwZ3FSSF9XVDBPSDdDclJITWJ5ekZ1MUdZVGdLLXFyU3lUclpfOHdaTTVBOFdWczVSZzlRVGFNeG05eFA0cUxFQWxJbHZLSGhhcWNqWDE2LWs4N3FsTDVzRzdSdw?oc=5
+- **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
 
 ### ICE immigration
 
-- **Detentas criam rede de apoio mútuo em centro de custódia do ICE**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUdYUXgxQjMwUVI1TkhLMWVKajZhNnluSC1KeVFHVDFXMlZIV3N3cF9TQUszcEtNRGQwVmc3Q2hLU200eTMydFVBU3JmQU83dEFNYXc2YnA2Q0Rtb3dpcjdLNjFIdkc4bjFhYktEQXNycmstS2FpQ3RWMTNNQi00b0Q0d3JQV1U2TGNWVHczSTltd3RRTFpuT091LUthUjh4SDNjNVBRZERCUTVnd25NWnZB?oc=5
-- **EUA: imigrante é preso pelo ICE uma semana após ganhar US$ 1 milhão na loteria**
-  - Fonte: VEJA
-  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3loZnppVHlLd0stZEprTVNsVUxpaGhWSHJRbTBPbmRJU1V0cEdETDF0OTB3MFBTbUJNY1AwRHFUQUpuTTZXeVhLWXZ6aTdZcGxydWZWbkZleDBPRnNuV05YS3N2Ulp6ZlhrX3RuR1VfVFJxTU5pUWlaeUthWmctZ24taFZhX015VWxuYVAzdWVlZU8yaHJXUmNjUkd2M1FNTGZPZ1k5WTdqamg3QlE?oc=5
+- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
+- **Polícia Civil de Santa Catarina, em cooperação com o ICE, prende foragido da Justiça brasileira em Orlando, nos EUA**
+  - Fonte: Polícia Civil de Santa Catarina (PCSC)
+  - Link: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93VDJmeTk1LUFsYTJqOEZTM1FZcmJmSXB5UEdnNzB3SklGcUtzMGFXYjRmZzVCZjhLS3k1Z1NMZXktVjg?oc=5
 
 
 ## Termos monitorados
