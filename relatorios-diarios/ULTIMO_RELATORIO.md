@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-01 03:30 EST
+Gerado em: 2026-12-01 10:59 EST
 
-Arquivo original: `2026-12-01-03-30-tendencias-imigracao.md`
+Arquivo original: `2026-12-01-10-59-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJuSm1iRW12SW9GMG9kSnUydU9jMUdQU004NUxYY3F0T0dsQWhkbDNzSHAySGNNeHFNeWpIZ0R1TGZiVUFYQUVTWVpjUTJKSWRNbnZrZDVvbmJjU3Q4enN1RUtjTThTdDMxbDVhc3VfdzY5dVhoMVZ0NFZVWE9CMzFjNG1HaHJKZ1A5QWpkQzlVNE43QXBxb3diRVZFeWRSclNZTnJGaXBkVTZ1SXY5dmRJY1QtSDFYVjNqenlzaWk?oc=5
 
-2. **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
+2. **Juiz de imigração dos EUA decide que acadêmico pró-palestino pode ser deportado**
+   - Fonte: InfoMoney
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzQ5dEtLZ2ZnUVkxZDlkbTh3dXEtTG5zLWt6bHJSVVdTWkx4blNqQnhlNWJrMkZwZ1lnelhaMnhMY3RHNFFKZmVVSXYzOHdvVm1CS0JCdGkzbVEzYVhzVDR4WmpobU9GckctWHc1czZRQXVqWVlUU0pmOFVoMkpkQ3YwUXhfNHZfeUNITDdLNDZwb0U5eTV0NFQ4NDN1T3BRcnlIVU5PWG5oem1MNEF4S3FkY1R1d9IBuwFBVV95cUxQLUhXLVRBWEFEMVZjM29kUUxDOHg4ZTEyeE9MWUVpdXdMa0J0YzUzOUNINHdKSDdRNnR4ZmFMM0RGby1mWmh0QzB6VHB3NlY3OHVFWlEzM0xRZnA4SjM2ZXF1a3FEV2JLZVJ6U1YyVDgzbUFPdmxZUWs3b0dSMEFkbUNzSVROT3Z1TkthWUpNRWlxWjVRU2Zib0FaellZcDVGWnNHS1VEREExSjZrTjFvX2M3ZzQ3TFFRUUVF?oc=5
+
+3. **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
    - Fonte: Poder360
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRV84QW1PNml2eDFSU3NVQjg4aVg4dWxkSlY3d0ZuSUVsZnhtOXgxWGVLMTM0T3ZIeUVfQVJka3g5dWYtMXg3a0QtamY1UzZqbWkxLWF0cDFRSi1zOTFkd0JESXRZZldzeGJVa3lWeTRWVEsxRG1RYy1RQkhpYmxncUZIU3g3aUtqaTZfSl9Md1k1MHFoT1p4RmR1SmdkVTN0VGhRbTYyU3RscEVUVDI2NDd5NXQ?oc=5
 
-3. **O imigrante que ganhou US$ 1 milhão na loteria e foi preso pelo ICE: 'A sorte acabou'**
-   - Fonte: BBC
+4. **Homem é preso pela imigração dos EUA dias após ganhar US$ 1 milhão na loteria**
+   - Fonte: Midiamax
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YU18wbWpxUmlDcFJDUG96TGE3R0M4Y0t2eUFPcVZjU0xpOERQa01RZ3g4aC1XX0VtLVVlMTY1UkJTYkpZNTRVU3ZBMWJSQ3RUeGU5bGktS2p1WGNCTm53SklhTdIBaEFVX3lxTE9jZVJnb0VlN0Q0TFUwU2Q1XzllbUhsaWs3bkdERXRHTThyeUJTR2RqM3FyNUpLMTZPWVlCd1l0aXR6T0MtYTI5bDN5VnBKTkdLY0liVE9pVzZnOG9XS1Q1XzB2UG5rRU96?oc=5
-
-4. **Imigrante é preso pelo ICE após ganhar US$ 1 milhão na loteria**
-   - Fonte: CNN Brasil
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTBvVGswRnVVWU1PMThPRDRzaDBGdXVvWGVCRmJPRUltd2V1V3YtQWQ2Q1hGamg3VkdRQjFQb05BWnU2ODAtcjRjdndGbmhtVkhDdnQ1ZnVhY0xpX1pPM2FHSGEtSUJoWUZSU3hHaWczdUVhc1lnbG95TXA4VlIwcWEwazN1OUJkUEQ3RmxnOG5TcHF2MnZqeVVaM2JlaDY4OXNESEJzOUg?oc=5
+   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVBWbDB6eW5Za2lYa0tTS3YtcENzQVdvMkx0bkRFNE5aMm00SVFMOFFhZU1YZWc3ck1IbXNpaUt3aUEzY1g1Sk04WVR3NlM4em1oVDJRY1pVZmI2REdzM0pPNUdxUk1rd0JvOUdFRjlrNU1CRGNEeHBwOFNiTFFyUlBteUNWVEZsd2NBX3R1QlpfeVlHTnl3bVNHMTFudTA?oc=5
 
 5. **USCIS aumenta taxas do green card por investimento**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **ICE cancela, no meio do caminho, voos com dezenas de deportados brasileiros**
   - Fonte: Folha de S.Paulo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJuSm1iRW12SW9GMG9kSnUydU9jMUdQU004NUxYY3F0T0dsQWhkbDNzSHAySGNNeHFNeWpIZ0R1TGZiVUFYQUVTWVpjUTJKSWRNbnZrZDVvbmJjU3Q4enN1RUtjTThTdDMxbDVhc3VfdzY5dVhoMVZ0NFZVWE9CMzFjNG1HaHJKZ1A5QWpkQzlVNE43QXBxb3diRVZFeWRSclNZTnJGaXBkVTZ1SXY5dmRJY1QtSDFYVjNqenlzaWk?oc=5
-- **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRV84QW1PNml2eDFSU3NVQjg4aVg4dWxkSlY3d0ZuSUVsZnhtOXgxWGVLMTM0T3ZIeUVfQVJka3g5dWYtMXg3a0QtamY1UzZqbWkxLWF0cDFRSi1zOTFkd0JESXRZZldzeGJVa3lWeTRWVEsxRG1RYy1RQkhpYmxncUZIU3g3aUtqaTZfSl9Md1k1MHFoT1p4RmR1SmdkVTN0VGhRbTYyU3RscEVUVDI2NDd5NXQ?oc=5
+- **Juiz de imigração dos EUA decide que acadêmico pró-palestino pode ser deportado**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzQ5dEtLZ2ZnUVkxZDlkbTh3dXEtTG5zLWt6bHJSVVdTWkx4blNqQnhlNWJrMkZwZ1lnelhaMnhMY3RHNFFKZmVVSXYzOHdvVm1CS0JCdGkzbVEzYVhzVDR4WmpobU9GckctWHc1czZRQXVqWVlUU0pmOFVoMkpkQ3YwUXhfNHZfeUNITDdLNDZwb0U5eTV0NFQ4NDN1T3BRcnlIVU5PWG5oem1MNEF4S3FkY1R1d9IBuwFBVV95cUxQLUhXLVRBWEFEMVZjM29kUUxDOHg4ZTEyeE9MWUVpdXdMa0J0YzUzOUNINHdKSDdRNnR4ZmFMM0RGby1mWmh0QzB6VHB3NlY3OHVFWlEzM0xRZnA4SjM2ZXF1a3FEV2JLZVJ6U1YyVDgzbUFPdmxZUWs3b0dSMEFkbUNzSVROT3Z1TkthWUpNRWlxWjVRU2Zib0FaellZcDVGWnNHS1VEREExSjZrTjFvX2M3ZzQ3TFFRUUVF?oc=5
 
 ### USCIS
 
@@ -84,8 +84,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Erro ao buscar notícias para: brasileiros nos Estados Unidos**
-  - Fonte: Sistema
+- **Brasil x Estados Unidos no basquete masculino: confira retrospecto no século 21**
+  - Fonte: Olympics
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXAxOGdkeWhaOFlLOFRSOFplS3ROUUR4cVU1UnJRX0taN3pWbzdtUHA1MVFtYXpFY29yUzNWakRUdW1DX05EMEp5OS1kYy1zdko1ZGJ3TWZQYzg1eGpLYmxOMXI1WEtxNHlBUy1aUlhjSVdDVnVSWEJwQnhCeXpqbEJyRFJNWVhESEhKNEJ0ZUhfMHVFYlZrc29CVkJVME5x?oc=5
+- **Travel South USA aposta na diversificação de roteiros para atrair mais brasileiros**
+  - Fonte: Panrotas
+  - Link: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRk9yaEotY1JvTkpLRHVZSUpUaUJBdDVCSG1hZ3JxZDMxbkJwLWt6MGpObEo1dE54V2I2Rm9tY21UbEgzTTFmYVF6c1UyRExXdlFYcWMwOUlaVkFfMVNNVGpua1ZKOFlPSGxZV2szUXF1ZE9JT3hBejBLVHVVMTB0STkzMWtsRUlXN3dITW1LbWNkZ0xybWJkaFc0eHU0TV80aURUZE1sTlNkeWlsZk95REVHbHNuRkJrLVNMSWs0NTZZNFhDTElQNDFTVkVOcGdUWkx6aDF5N2R5b2ZGUkFaWA?oc=5
 
 ### asilo nos EUA
 
@@ -98,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
+- **Agentes do ICE arrastam homem para fora de supermercado nos EUA**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHo1YmxCRmJvdUJnRFNNck9Qb1lyYzhQUkMtY2YxV3lSVzBUd05KWTM0aHRFTnU2dkc5a2lVN2szSXBBWXZPUDRzMTU4MjVNdTRQakFTYjRodnM5b2FRQjFLRFhKNC1ONFVSdlU3SUowaGpmRWNIMGpveGFfMVA0ajlGMHRpQmNoNXhTV1ctMm9FTTZfX0p5VU9ZeURvSUlp0gGmAUFVX3lxTFBuemhTTkhNN2lCNmVkNFJrOEl5OU5maHJfR2dkdUtNaEx2S1FvMkFiX1FwbGxIb3BBZklrazdTb2hJSkd1ZjQ1V0RaSWl5dldfcDgxQ2p6X3J6MkExaGJPa2dKeU14bmxJWjVrbWc5MzY2eFo4Q0JYT0l3LVhMZzdVWEhtOEo1U1d4SUVzVDB5eVlodlNhS190Z29wZC1MOEF3T1JVbFE?oc=5
 - **Danny Trejo afirma que tentou deixar elenco de filme a favor do ICE: "Eles iam me processar"**
   - Fonte: Omelete
   - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVBCeUJFTnotVGJHTEFYV1dKN3BySXpNYUg0T2RmWnFmbVJsb25hVDh6R1otZ1NZY1VDOEVjQnV0QUstWW41dmw1VEsxSXdCZ0hGYkE4eGVIOG5naFJNU3oyWTVrUDlUdjNSQnZ3eEFkbkFxa2xwTDRvT2xtbUppUEtGSWhWZmI1OWdBQzNwclVPN0ZO?oc=5
-- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
 
 
 ## Termos monitorados
