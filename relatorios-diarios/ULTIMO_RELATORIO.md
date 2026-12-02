@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-02 10:06 EST
+Gerado em: 2026-12-02 16:30 EST
 
-Arquivo original: `2026-12-02-10-06-tendencias-imigracao.md`
+Arquivo original: `2026-12-02-16-30-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -66,39 +66,39 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
-- **Governo dos EUA alerta para possível recuo na fila do green card em 2027**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFg2bUpkbks3WEJqQWFxbHd5RFpHYVNkWE1XMmdoa0lOWFMyUXlpbEVlUE16NlBSNTZPRU9qMEdPT1laaklyUmZ4ZjRYYTltbTktTlQ4MkNIMlBla3RKNmhQZER1RlNMUFJKVzVRZ0pnMUlpcjlaSlZpbWwyUWZnM0oydE9UWjc2R1QtbElqU3N4RngwTEhCbml1aXAtdmpwZklObUFpRGtIUzYweFkzTHo4UQ?oc=5
-- **Novo boletim de vistos dos EUA atualiza fila do green card para brasileiros em dezembro**
-  - Fonte: Brazilian Times
-  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMlZISGtBaWZ2UF9uSGIwVXdzYThzcXMyWk9nMGFUMEd0dW42QjF5ZzhBNFJXNFIwbFVMVkZSbnJsTk5YWGFRcDA1cXFobEdsWUlYTlFzaFRwenNvNTdvVmc3Ykl1TlF5THhkMW9JbGVncGxRWUxRWDFBM3Q2V3hra294YUttRjZtZVI3TVhnQnFxQnZvckxjSEh3TWFMQ0ZhUjRTOGtKR1ZLRUdwbkVpZXpUanpvaXV6WVVmMnhMNHZ6Zzl1eXoyQl9DRWFBYU1PM3c?oc=5
+- **Novo Visa Bulletin preserva avanços nas categorias profissionais, mas autoridades americanas indicam risco de recuo nas tabelas e redução na emissão de documentos**
+  - Fonte: PDNews
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVBvZkFxcFc2RDh4R0N1RVdTZ2tjX29NRzdwM252dzdOcDJaajBwYVdtTHMxTFNKYy1TbTRKbmRiMzB1OVdIUGtNTmRZSjdoYmcwN2ItZnkzaFA5aEhZY2FVdEFONzFkQ1QyWXhOZkRodFVIQWNwTlpyaFJGYnRiOUJ6NWJrMU5QZlJYZkNadG9NV21VaDJ4bUUtVWxyQ0EyUDFEWlR4SHNMUHI1LUpXTm5WYVTSAboBQVVfeXFMUEY2WTN2YkRBOEF3TTRkaW13QV83VzlscUY1cEFQeXJzX0FhSHlUVHdtcGxYVnJveU9wVmFySi1TdThOMG5EUmNSM1dGTlc2N2Npay15VVpVY3JlZGJ2V3BVci1jQWxoc0NOU0UtVldQdlYtRTNPYTFuMGFfdHJtdGtwY2g4TnNGN3J3QmhvY2FjcVkzXzVoM0gyMzcyZWtvTmRaVUZaSUpYaFUyN2h1cERoZU15aWpEZ3BR?oc=5
+- **EUA Discutem Regras Mais Rígidas para Green Card por Investimento**
+  - Fonte: Forbes Brasil
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOTS1GdS1SWlg5RzV4MGN1VFk4b3pUSGIydDZ4Yk5qS2NFd1VnYjdBLXp4QU41bkltamkxWmNDd0EteFJOazRUamFPbUFxVE1kdkMzM0dWUXR5cXZfQmQxWlM4cVlsU3NyUnNHYUk5Vm5JZlZBY1hmakpNTlRHV2t0S2hWYWVvWjhqdnNZTmZLS2tvNVlaOVdxZUZXMFk0S29fTlE?oc=5
 
 ### visto americano
 
 - **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
-- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
+- **Visto americano: nova regra limita a três as alterações na entrevista**
+  - Fonte: Viagem e Turismo
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMTQtS3laX0diMXV0RTdzX0xkblJmNjBBZFZhbHNMbFpMQmt2S0ozSlpPZkx6VGh3YUFrTUYyLW1HYXRRc1pnQ0J5WTVZS29sdHQtbWFVem9HbmtZTEdJN3p4Z255RDZwdDBzajE4cHEtOFd4R1pLRjUxU0xEa0loRVlfcXM5djBvd3liS0tUMWRQT2lMQWpfUVE1N1E0aXVfYUpGaU1ydVBUQXp0VGlHdjJPMXhXS0Q3YjZVakNXRWFXZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Mariana Sanches: Brasil planeja barrar terras raras e quebrar patentes contra taxa dos EUA**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2JCLXZLVXNOWGU0a2l1YjdldFFKb0xqOEdmRHhDa1Zja0dfck1jQXI4QlE4NXFDaDVZWUtjMURReENBQlN5TzlQOEJVaWpHRWkycjVCbWJIR2E2cTltNkxqZjE5Mm5YZVhSYnVwaFVUeTBnMm5sWUl0ZzB4TzdFeHZkSm9zZlVSMW82NFh3TlF4V0VXeEx5ZnR5RG1UdXBsa0Rsb2FKdVZUUWpmUk1PUVZYLUxHYmdUVnZWSVJDNlYzSVNNSjNBdkNwV1lFNlljckFpR1hzUQ?oc=5
-- **Programa internacional da ULV: conheça os cursos nos EUA para brasileiros**
-  - Fonte: Quero Bolsa
-  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE9TMGkzalR2MGlxdzUtLXlFS2xCbkNvZUo2UFdiZmNuUVJDUmJuMXpWRjBZUEZyVjdqRjRBYzRJdG5Ib29aNFRmMkphX3ZvenozeFNCMF9Qb09tdDBYRmxmM1J1c041a1g1bF9QSw?oc=5
+- **Mitos sobre custos fazem brasileiros nos EUA adiarem o seguro de vida, alerta especialista**
+  - Fonte: Revista Cobertura
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1Fwd195dlptV19iSE96cnRiQ0U5V0VHbWRyZ1Q4NWpvOWdWVUIyUGpXUGd2T3pfYnl1MHhpWlVCaXAzdDN1ZXVialNzSTNieDJsckF4Rk5vTWpUTmhsWkE1cDV2M1hOam01c1c2amx6bi1wY2E5b0xBY2FfbnNOWjNLVjJDYVl4aUliSnR1SjhLWW02U3Y0NDREVlJDZ25KcU12Yjl0NkVUOXI3V0x1d3VGRm9aTXUyY2VFV1B6bFBlanN5NF9pc3RrcXhjb1ZTZlBHN2JoY1pGTWM?oc=5
+- **Brasil estuda restringir venda de terras raras aos EUA em resposta a Trump**
+  - Fonte: vermelho.org.br
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3hReHB2aW5kOGlacVNjVExuMGczYjY4U2o0RHZWLXg0VUZzblZOOHdzOUlLeHN4bG8tOFh3azNsbC1HczVYb281S1EzS01sTndMVjV4Tmw0M0YtR2dlWHZaOXVETEhQVHg0VWNmeTR4WWFINE41a1p2bkhoakVaQmlMZXRRckVWUjZCTkRnTXRuY0lxNFBua19oTG1famV4QThWZ1BXVmRmTjlOSTc4?oc=5
 
 ### asilo nos EUA
 
 - **Das mãos do ICE para Irã e Talibã**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2o0UjJEVkNQdkNOSF9aRG1rcWdsV0NIZEZlRVB4TDJHd25sbGpxbllqRUlnQVZHNDVLenlfSndfLUp2eGFPWXU4dWRiUlVhWXdVOGRFWDVzU2huMl9LYUU3cS1iRVB2bE9PNjZnX2IxTzVoNzFPelVkSFZFZGdpVXpTdWZuQjhNdkNfbXh3dFFKSGFVSGRHT19iTdIBqgFBVV95cUxOeHZvdHJySkxXUDZsaFZYZEI2SWxyNXRBQjNacm00YlZqaTJjU0F2LVVSR3dMaDNMcnZLb1BYMUR2cVdOd0NpMlc3TVRiRWYwZ3FSSF9XVDBPSDdDclJITWJ5ekZ1MUdZVGdLLXFyU3lUclpfOHdaTTVBOFdWczVSZzlRVGFNeG05eFA0cUxFQWxJbHZLSGhhcWNqWDE2LWs4N3FsTDVzRzdSdw?oc=5
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
+- **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
 
 ### ICE immigration
 
