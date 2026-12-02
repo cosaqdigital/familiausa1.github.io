@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-02 05:50 EST
+Gerado em: 2026-12-02 10:06 EST
 
-Arquivo original: `2026-12-02-05-50-tendencias-imigracao.md`
+Arquivo original: `2026-12-02-10-06-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJuSm1iRW12SW9GMG9kSnUydU9jMUdQU004NUxYY3F0T0dsQWhkbDNzSHAySGNNeHFNeWpIZ0R1TGZiVUFYQUVTWVpjUTJKSWRNbnZrZDVvbmJjU3Q4enN1RUtjTThTdDMxbDVhc3VfdzY5dVhoMVZ0NFZVWE9CMzFjNG1HaHJKZ1A5QWpkQzlVNE43QXBxb3diRVZFeWRSclNZTnJGaXBkVTZ1SXY5dmRJY1QtSDFYVjNqenlzaWk?oc=5
 
-2. **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
+2. **Juiz de imigração dos EUA decide que acadêmico pró-palestino pode ser deportado**
+   - Fonte: InfoMoney
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzQ5dEtLZ2ZnUVkxZDlkbTh3dXEtTG5zLWt6bHJSVVdTWkx4blNqQnhlNWJrMkZwZ1lnelhaMnhMY3RHNFFKZmVVSXYzOHdvVm1CS0JCdGkzbVEzYVhzVDR4WmpobU9GckctWHc1czZRQXVqWVlUU0pmOFVoMkpkQ3YwUXhfNHZfeUNITDdLNDZwb0U5eTV0NFQ4NDN1T3BRcnlIVU5PWG5oem1MNEF4S3FkY1R1d9IBuwFBVV95cUxQLUhXLVRBWEFEMVZjM29kUUxDOHg4ZTEyeE9MWUVpdXdMa0J0YzUzOUNINHdKSDdRNnR4ZmFMM0RGby1mWmh0QzB6VHB3NlY3OHVFWlEzM0xRZnA4SjM2ZXF1a3FEV2JLZVJ6U1YyVDgzbUFPdmxZUWs3b0dSMEFkbUNzSVROT3Z1TkthWUpNRWlxWjVRU2Zib0FaellZcDVGWnNHS1VEREExSjZrTjFvX2M3ZzQ3TFFRUUVF?oc=5
+
+3. **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
    - Fonte: Poder360
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRV84QW1PNml2eDFSU3NVQjg4aVg4dWxkSlY3d0ZuSUVsZnhtOXgxWGVLMTM0T3ZIeUVfQVJka3g5dWYtMXg3a0QtamY1UzZqbWkxLWF0cDFRSi1zOTFkd0JESXRZZldzeGJVa3lWeTRWVEsxRG1RYy1RQkhpYmxncUZIU3g3aUtqaTZfSl9Md1k1MHFoT1p4RmR1SmdkVTN0VGhRbTYyU3RscEVUVDI2NDd5NXQ?oc=5
 
-3. **Sob a justificativa de problemas técnicos não detalhados, o ICE, a agência de migração dos Estados Unidos, cancelou, de forma repentina, voos com dezenas de deportados brasileiros que já estavam a caminho do Brasil. Imigrantes chegaram a ficar mais d**
+4. **Sob a justificativa de problemas técnicos não detalhados, o ICE, a agência de migração dos Estados Unidos, cancelou, de forma repentina, voos com dezenas de deportados brasileiros que já estavam a caminho do Brasil. Imigrantes chegaram a ficar mais d**
    - Fonte: Instagram
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5dnFoV0hCTHZjSkF1Z0ZybGJOdUdrUFJZa1dHUmI2S2VhbVo0cnFEZjR6OWxkT241SzVwY1RfVmRLazg3Z0ptZnZoVTFXbDdqb2c?oc=5
-
-4. **Juiz de imigração nos EUA autoriza deportação de acadêmico crítico a Israel**
-   - Fonte: Brasil 247
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXdEU2p3OFk5WXlfZGxsanE4OXliNjVpeGtpQktCSGNGczNtMEhCWTZpV1ZGLVNkZUp0TFF3MHpONE5IemdYRS14aGxBYTVrYTF6QURxZ25SWmlwaEpFYkIyZHVVVHNLTU8yRm5TUlVxQXZ3ekRGSnFoaG93TEdhaW91TWxnUEN4OV91el8tNkhvS0doUHpYR2RxNnpVdlMwaU1PTXpPeHgtMXNs?oc=5
 
 5. **USCIS aumenta taxas do green card por investimento**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **ICE cancela, no meio do caminho, voos com dezenas de deportados brasileiros**
   - Fonte: Folha de S.Paulo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJuSm1iRW12SW9GMG9kSnUydU9jMUdQU004NUxYY3F0T0dsQWhkbDNzSHAySGNNeHFNeWpIZ0R1TGZiVUFYQUVTWVpjUTJKSWRNbnZrZDVvbmJjU3Q4enN1RUtjTThTdDMxbDVhc3VfdzY5dVhoMVZ0NFZVWE9CMzFjNG1HaHJKZ1A5QWpkQzlVNE43QXBxb3diRVZFeWRSclNZTnJGaXBkVTZ1SXY5dmRJY1QtSDFYVjNqenlzaWk?oc=5
-- **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRV84QW1PNml2eDFSU3NVQjg4aVg4dWxkSlY3d0ZuSUVsZnhtOXgxWGVLMTM0T3ZIeUVfQVJka3g5dWYtMXg3a0QtamY1UzZqbWkxLWF0cDFRSi1zOTFkd0JESXRZZldzeGJVa3lWeTRWVEsxRG1RYy1RQkhpYmxncUZIU3g3aUtqaTZfSl9Md1k1MHFoT1p4RmR1SmdkVTN0VGhRbTYyU3RscEVUVDI2NDd5NXQ?oc=5
+- **Juiz de imigração dos EUA decide que acadêmico pró-palestino pode ser deportado**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzQ5dEtLZ2ZnUVkxZDlkbTh3dXEtTG5zLWt6bHJSVVdTWkx4blNqQnhlNWJrMkZwZ1lnelhaMnhMY3RHNFFKZmVVSXYzOHdvVm1CS0JCdGkzbVEzYVhzVDR4WmpobU9GckctWHc1czZRQXVqWVlUU0pmOFVoMkpkQ3YwUXhfNHZfeUNITDdLNDZwb0U5eTV0NFQ4NDN1T3BRcnlIVU5PWG5oem1MNEF4S3FkY1R1d9IBuwFBVV95cUxQLUhXLVRBWEFEMVZjM29kUUxDOHg4ZTEyeE9MWUVpdXdMa0J0YzUzOUNINHdKSDdRNnR4ZmFMM0RGby1mWmh0QzB6VHB3NlY3OHVFWlEzM0xRZnA4SjM2ZXF1a3FEV2JLZVJ6U1YyVDgzbUFPdmxZUWs3b0dSMEFkbUNzSVROT3Z1TkthWUpNRWlxWjVRU2Zib0FaellZcDVGWnNHS1VEREExSjZrTjFvX2M3ZzQ3TFFRUUVF?oc=5
 
 ### USCIS
 
@@ -69,33 +69,33 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Governo dos EUA alerta para possível recuo na fila do green card em 2027**
   - Fonte: AcheiUSA
   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFg2bUpkbks3WEJqQWFxbHd5RFpHYVNkWE1XMmdoa0lOWFMyUXlpbEVlUE16NlBSNTZPRU9qMEdPT1laaklyUmZ4ZjRYYTltbTktTlQ4MkNIMlBla3RKNmhQZER1RlNMUFJKVzVRZ0pnMUlpcjlaSlZpbWwyUWZnM0oydE9UWjc2R1QtbElqU3N4RngwTEhCbml1aXAtdmpwZklObUFpRGtIUzYweFkzTHo4UQ?oc=5
-- **EUA Discutem Regras Mais Rígidas para Green Card por Investimento**
-  - Fonte: Forbes Brasil
-  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOTS1GdS1SWlg5RzV4MGN1VFk4b3pUSGIydDZ4Yk5qS2NFd1VnYjdBLXp4QU41bkltamkxWmNDd0EteFJOazRUamFPbUFxVE1kdkMzM0dWUXR5cXZfQmQxWlM4cVlsU3NyUnNHYUk5Vm5JZlZBY1hmakpNTlRHV2t0S2hWYWVvWjhqdnNZTmZLS2tvNVlaOVdxZUZXMFk0S29fTlE?oc=5
+- **Novo boletim de vistos dos EUA atualiza fila do green card para brasileiros em dezembro**
+  - Fonte: Brazilian Times
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMlZISGtBaWZ2UF9uSGIwVXdzYThzcXMyWk9nMGFUMEd0dW42QjF5ZzhBNFJXNFIwbFVMVkZSbnJsTk5YWGFRcDA1cXFobEdsWUlYTlFzaFRwenNvNTdvVmc3Ykl1TlF5THhkMW9JbGVncGxRWUxRWDFBM3Q2V3hra294YUttRjZtZVI3TVhnQnFxQnZvckxjSEh3TWFMQ0ZhUjRTOGtKR1ZLRUdwbkVpZXpUanpvaXV6WVVmMnhMNHZ6Zzl1eXoyQl9DRWFBYU1PM3c?oc=5
 
 ### visto americano
 
 - **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
-- **Estados Unidos vão cancelar o visto americano de brasileiros que cometerem esse erro**
-  - Fonte: www.jornalcruzeiro.com.br
-  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHBacTM4RnBqVl8xY2d4NUNIa3h1YVRiQXpOSUZpRWpyM2l4UmVRV011cTZRVXAxOThMcXJaVElHWVJ4dW5NSFBrbm56bTBVRkVONU4zYl9DUm96aE9BdFVNU1g4aTVuSU9rSk9wbHZ1Q2FKLWJfVlN1LTZfbUhZeUgwUlBxOC1VV2dySFlXcVhZamRFcG9WdWozUU5DdzdpOGs1blBSZVdqTVAtc0QwZWJkTGZmR2VqZXF1TGxQQ1hyeTQtR1hUTGZB?oc=5
+- **Uma viagem antiga aos Estados Unidos pode voltar à análise das autoridades migratórias? Na coluna USA Fácil deste sábado (28), Mara Pessoni, do Witer DeSiqueira & Pessoni An International Law Corporation, explica o que pode ser avaliado no visto do**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbDY5VlF5SEs3bHFQQUdXSTdtcXdKbmdPWGFoeTctQUxJYVlBemcwX0N5S3U5SFFuc0JFZlpCSkNEZ1RJMVJROE4zWUQyTTZydkpUcnl3?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Mariana Sanches: Brasil planeja barrar terras raras e quebrar patentes contra taxa dos EUA**
   - Fonte: UOL Notícias
   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2JCLXZLVXNOWGU0a2l1YjdldFFKb0xqOEdmRHhDa1Zja0dfck1jQXI4QlE4NXFDaDVZWUtjMURReENBQlN5TzlQOEJVaWpHRWkycjVCbWJIR2E2cTltNkxqZjE5Mm5YZVhSYnVwaFVUeTBnMm5sWUl0ZzB4TzdFeHZkSm9zZlVSMW82NFh3TlF4V0VXeEx5ZnR5RG1UdXBsa0Rsb2FKdVZUUWpmUk1PUVZYLUxHYmdUVnZWSVJDNlYzSVNNSjNBdkNwV1lFNlljckFpR1hzUQ?oc=5
-- **Brasil x Estados Unidos no basquete masculino: confira retrospecto no século 21**
-  - Fonte: Olympics
-  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXAxOGdkeWhaOFlLOFRSOFplS3ROUUR4cVU1UnJRX0taN3pWbzdtUHA1MVFtYXpFY29yUzNWakRUdW1DX05EMEp5OS1kYy1zdko1ZGJ3TWZQYzg1eGpLYmxOMXI1WEtxNHlBUy1aUlhjSVdDVnVSWEJwQnhCeXpqbEJyRFJNWVhESEhKNEJ0ZUhfMHVFYlZrc29CVkJVME5x?oc=5
+- **Programa internacional da ULV: conheça os cursos nos EUA para brasileiros**
+  - Fonte: Quero Bolsa
+  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE9TMGkzalR2MGlxdzUtLXlFS2xCbkNvZUo2UFdiZmNuUVJDUmJuMXpWRjBZUEZyVjdqRjRBYzRJdG5Ib29aNFRmMkphX3ZvenozeFNCMF9Qb09tdDBYRmxmM1J1c041a1g1bF9QSw?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
+- **Das mãos do ICE para Irã e Talibã**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2o0UjJEVkNQdkNOSF9aRG1rcWdsV0NIZEZlRVB4TDJHd25sbGpxbllqRUlnQVZHNDVLenlfSndfLUp2eGFPWXU4dWRiUlVhWXdVOGRFWDVzU2huMl9LYUU3cS1iRVB2bE9PNjZnX2IxTzVoNzFPelVkSFZFZGdpVXpTdWZuQjhNdkNfbXh3dFFKSGFVSGRHT19iTdIBqgFBVV95cUxOeHZvdHJySkxXUDZsaFZYZEI2SWxyNXRBQjNacm00YlZqaTJjU0F2LVVSR3dMaDNMcnZLb1BYMUR2cVdOd0NpMlc3TVRiRWYwZ3FSSF9XVDBPSDdDclJITWJ5ekZ1MUdZVGdLLXFyU3lUclpfOHdaTTVBOFdWczVSZzlRVGFNeG05eFA0cUxFQWxJbHZLSGhhcWNqWDE2LWs4N3FsTDVzRzdSdw?oc=5
 - **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
