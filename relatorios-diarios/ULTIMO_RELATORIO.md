@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-03 20:02 EST
+Gerado em: 2026-12-04 15:49 EST
 
-Arquivo original: `2026-12-03-20-02-tendencias-imigracao.md`
+Arquivo original: `2026-12-04-15-49-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
+1. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+   - Fonte: Migalhas
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
+
+2. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
 
-2. **Políticas anti-imigração de Trump podem reduzir população e afetar economia dos EUA**
+3. **Políticas anti-imigração de Trump podem reduzir população e afetar economia dos EUA**
    - Fonte: Opera Mundi
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkVUYVlXMzVMYkJ6bDIwUXlmMDV5dUkyMHl4THhZUzRleWpTNlBkMkV6YjVhSDUzOGFWZ0poVkF0RGtmR29Qck9ITV9PRDI2RXlUY0czS3FkWFJTRlZQbTFDcmpLQzdJc29IU1FRNFVhejd2bE9zcU1Eb0Z1OWg5U19hNUJzVkt5cmVCSmVKY0t6QXJjcGt2eUQ3c0hfRmJRLW5CWWJwR1RhZXFnOTU3Wk9UdFpld1QyR2xLYlh3TXdTNHozZU00ZA?oc=5
 
-3. **População dos EUA pode encolher pela primeira vez em mais de 100 anos com queda da imigração**
-   - Fonte: AcheiUSA
+4. **Imigrantes nos EUA produziram superavit de US$ 14,6 tri em 124 anos**
+   - Fonte: Poder360
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPTkl2NkRHYk1yRnkwLTI0MS14SXB6anAtYzVGUmlKRmxrOFlaYmNYODFENVE3MGJReXpVbW03YmZjeWM5TFlneDBwZElPRGdvcDNKYmtnNUoxb1VKeGpTRk9iS0ZpQ0FZNVBQT2c0SWZHRVJEOHJnMUkwUXY4bVZYdm5hOHhSNGZ4ckdsSFd1N3c2dmcxSzlBSWlnQmd3WkYzUWZYVUs4TlBZbUU3RW4zMGp5NU1jdllNOEYxbFJJYU1tRGNKcnpFQlFHNF9rUQ?oc=5
-
-4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
-   - Fonte: Jornal da Unesp
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
+   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQRV84QW1PNml2eDFSU3NVQjg4aVg4dWxkSlY3d0ZuSUVsZnhtOXgxWGVLMTM0T3ZIeUVfQVJka3g5dWYtMXg3a0QtamY1UzZqbWkxLWF0cDFRSi1zOTFkd0JESXRZZldzeGJVa3lWeTRWVEsxRG1RYy1RQkhpYmxncUZIU3g3aUtqaTZfSl9Md1k1MHFoT1p4RmR1SmdkVTN0VGhRbTYyU3RscEVUVDI2NDd5NXQ?oc=5
 
 5. **USCIS aumenta taxas do green card por investimento**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 - **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
-- **Políticas anti-imigração de Trump podem reduzir população e afetar economia dos EUA**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkVUYVlXMzVMYkJ6bDIwUXlmMDV5dUkyMHl4THhZUzRleWpTNlBkMkV6YjVhSDUzOGFWZ0poVkF0RGtmR29Qck9ITV9PRDI2RXlUY0czS3FkWFJTRlZQbTFDcmpLQzdJc29IU1FRNFVhejd2bE9zcU1Eb0Z1OWg5U19hNUJzVkt5cmVCSmVKY0t6QXJjcGt2eUQ3c0hfRmJRLW5CWWJwR1RhZXFnOTU3Wk9UdFpld1QyR2xLYlh3TXdTNHozZU00ZA?oc=5
 
 ### USCIS
 
@@ -66,48 +66,48 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
-- **Democratas colocam projeto de green card para "Dreamers" entre as prioridades de 2027**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxObHJhbllXRWQ4Vi1CWXRsZkhnUk1Yd0pZd3dQYWI3VlZoTUt2c3hPc1hJYnRBdmI2dWNkWVhwX25abjZhR1c3UEsxalZJREFyR2hBLXBydHRObGtRR05oYUx3QmpwWGJtdlBlQ0syNFFlRHlMekVxT0ViUnBWWTlNbXZXYkdkMGhRbm1PUmNjNzN5aUR0TFIzUExnNDJRME9kcVBZWjM1QU5HQWxxSktHM0tYaUxrcDhmZm5rX3FaTW1tWEo4aDh1YjVlNVVPNzZPNFAzOERiaw?oc=5
-- **EUA alertam para possível recuo na fila do green card em 2027**
-  - Fonte: Jornal Nossa Gente
-  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHpuU2YtcmJoZmVDNVN1anhEU01Oay1qQVRKMGxQUlgtMXdJV051VGk2M09seUtBVGVaaXJxN3NPZTQ0cmhNQ3VyZDYxN0FnaWxFMmtuSVNGTnc2dV9xeXZyUVZwUVFJMFRNaUZsdkxGLXBEblcyUkUzOHR3NlRUbmJfQ2stRDljWFlkRWdycTZVdEk?oc=5
+- **EUA Discutem Regras Mais Rígidas para Green Card por Investimento**
+  - Fonte: Forbes Brasil
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOTS1GdS1SWlg5RzV4MGN1VFk4b3pUSGIydDZ4Yk5qS2NFd1VnYjdBLXp4QU41bkltamkxWmNDd0EteFJOazRUamFPbUFxVE1kdkMzM0dWUXR5cXZfQmQxWlM4cVlsU3NyUnNHYUk5Vm5JZlZBY1hmakpNTlRHV2t0S2hWYWVvWjhqdnNZTmZLS2tvNVlaOVdxZUZXMFk0S29fTlE?oc=5
+- **Novo Visa Bulletin preserva avanços nas categorias profissionais, mas autoridades americanas indicam risco de recuo nas tabelas e redução na emissão de documentos**
+  - Fonte: PDNews
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVBvZkFxcFc2RDh4R0N1RVdTZ2tjX29NRzdwM252dzdOcDJaajBwYVdtTHMxTFNKYy1TbTRKbmRiMzB1OVdIUGtNTmRZSjdoYmcwN2ItZnkzaFA5aEhZY2FVdEFONzFkQ1QyWXhOZkRodFVIQWNwTlpyaFJGYnRiOUJ6NWJrMU5QZlJYZkNadG9NV21VaDJ4bUUtVWxyQ0EyUDFEWlR4SHNMUHI1LUpXTm5WYVTSAboBQVVfeXFMUEY2WTN2YkRBOEF3TTRkaW13QV83VzlscUY1cEFQeXJzX0FhSHlUVHdtcGxYVnJveU9wVmFySi1TdThOMG5EUmNSM1dGTlc2N2Npay15VVpVY3JlZGJ2V3BVci1jQWxoc0NOU0UtVldQdlYtRTNPYTFuMGFfdHJtdGtwY2g4TnNGN3J3QmhvY2FjcVkzXzVoM0gyMzcyZWtvTmRaVUZaSUpYaFUyN2h1cERoZU15aWpEZ3BR?oc=5
 
 ### visto americano
 
-- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Helinho de Souza capacita assessores de visto americano**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
+- **Visto americano: nova regra limita a três as alterações na entrevista**
+  - Fonte: Viagem e Turismo
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMTQtS3laX0diMXV0RTdzX0xkblJmNjBBZFZhbHNMbFpMQmt2S0ozSlpPZkx6VGh3YUFrTUYyLW1HYXRRc1pnQ0J5WTVZS29sdHQtbWFVem9HbmtZTEdJN3p4Z255RDZwdDBzajE4cHEtOFd4R1pLRjUxU0xEa0loRVlfcXM5djBvd3liS0tUMWRQT2lMQWpfUVE1N1E0aXVfYUpGaU1ydVBUQXp0VGlHdjJPMXhXS0Q3YjZVakNXRWFXZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **EUA seguem como principal destino dos eletroeletrônicos brasileiros, diz Abinee**
-  - Fonte: Valor Econômico
-  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMHZQbGdLdWZwcVhLcjFCcXhCbWg5V1N2eUhscmlGYUk1MUgwVnNud1ViSEhBYnJtRXlsa04wY090emlxNVMzdWJva1FnSDZsZDJWYzdmMVpISUQzSlRjYnRIQzdmdE5yUkRkbGhCS3U1Ynd4YVl3ZW95NkJzanVGdjIxOENuTFNwZjZ0ZWRNS29iZTdMVmNYX293NzF6Zkt0R0NqSjdfbzBWZThfakViaU0ycXBOM3gtSU1aVENUTHpUaGF5TVhMTkRwT3QzeG1ZVmfSAeABQVVfeXFMTXlKRjgwSFFGbTJtb0Fibmh0VG9BdXZBWnFYSGRYRDFoY2tlU1pKSm05Q1RrZjktOFh5eUFfbjZZMGhWNjVKNzZiS3hveHZ0S3l1UUtOQzNBa29rVDNXYi1mcTdlazVqQk4yeWFsOG5RbVp4cGJzaW1KOFpqMU5ONDFBYnFrTERuRE01Z2JTazhUa0pkbEJjZHFVM3poZElYYWwzLXhRaExQc1RYU01zSE1McGFkdVFWa1ROR2JUcmpPVVlzdzFVM2pLWG1LZGtWNUtjdndKdEVsS1NsbkpxbTY?oc=5
-- **ICE cancela, no meio do caminho, voos com dezenas de deportados brasileiros**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJuSm1iRW12SW9GMG9kSnUydU9jMUdQU004NUxYY3F0T0dsQWhkbDNzSHAySGNNeHFNeWpIZ0R1TGZiVUFYQUVTWVpjUTJKSWRNbnZrZDVvbmJjU3Q4enN1RUtjTThTdDMxbDVhc3VfdzY5dVhoMVZ0NFZVWE9CMzFjNG1HaHJKZ1A5QWpkQzlVNE43QXBxb3diRVZFeWRSclNZTnJGaXBkVTZ1SXY5dmRJY1QtSDFYVjNqenlzaWk?oc=5
+- **Mercados hoje: investidores acompanham payroll nos EUA e ajuste fiscal no Brasil**
+  - Fonte: Bora Investir
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZvYmN4cmNJRXNnSVdSeVl1LTlkNWkwMEdyZ2ZmR3RCbG5nMzZiREdHcm5SY2ZJLTRURy1IazZpeVdNRlBBYjhKbXVlR3ZZUXlsYU5oLVBqZnRHQUNETEY5TF9DaXFPRW9hVjNjZG9IOUYySU5SYklJNjFEdUJZamRhV1ZnMVYyMFFiVi1HNG9qZHFVV3NSTEk1QWpuRF9EUGZyaG1TZnhrYU5pWDI1Z0t5X2t2LTFjaVRfTw?oc=5
+- **Durag Factory Racing amplia presença nos Estados Unidos com talentos brasileiros no Mini O’s 2026**
+  - Fonte: Show Radical Motocross
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZnk5Zlota29sdGprQzJDR0FuSVVFTmgyNnM2c0QxUEtjNDhwaU9uYmlYTkx0UzF5NlB3UGp2a25kMUNOdVdMUEk2eExVUGR3cFZqRUowaUxValVzemN6ODBFN1o2MllvSUxwQTE3RTB5bm9BTlV1djdSTDI3SXlrWjZ2NHJoT0o3SkVtczBOdmV2ckowWVFZOXZ2cHdQYXVYYmZpc0wyMXROQ2dEOE9pNG92S2NIUU05LTJKTnJRLXlPUFU?oc=5
 
 ### asilo nos EUA
 
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
 - **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
   - Fonte: UOL Notícias
   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 
 ### ICE immigration
 
 - **Juiz limita prisões do ICE sem mandado em Maryland**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFVDRVhVd3VQdnVWcUdqT0tCNm9IRFRGV0ZRbG11TjBXRnFESmtOLTZNTmZDSWp3LTk4R0tnakUybTNvWFhEOUFEM0xCaTVYblBjWDhJb1RDckREYmV2STZ2X3duY1lJbGhRZ2EtU3ItVWVZVHFsV0Z2SUhVY1YyMVIxTUZPV0Z2Vmd0REllU1ZPYkZRWUZ4S2JBMFpHY3piX25XVEpPTG5odms?oc=5
-- **Agentes do ICE arrastam homem para fora de supermercado nos EUA**
-  - Fonte: InfoMoney
-  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHo1YmxCRmJvdUJnRFNNck9Qb1lyYzhQUkMtY2YxV3lSVzBUd05KWTM0aHRFTnU2dkc5a2lVN2szSXBBWXZPUDRzMTU4MjVNdTRQakFTYjRodnM5b2FRQjFLRFhKNC1ONFVSdlU3SUowaGpmRWNIMGpveGFfMVA0ajlGMHRpQmNoNXhTV1ctMm9FTTZfX0p5VU9ZeURvSUlp0gGmAUFVX3lxTFBuemhTTkhNN2lCNmVkNFJrOEl5OU5maHJfR2dkdUtNaEx2S1FvMkFiX1FwbGxIb3BBZklrazdTb2hJSkd1ZjQ1V0RaSWl5dldfcDgxQ2p6X3J6MkExaGJPa2dKeU14bmxJWjVrbWc5MzY2eFo4Q0JYT0l3LVhMZzdVWEhtOEo1U1d4SUVzVDB5eVlodlNhS190Z29wZC1MOEF3T1JVbFE?oc=5
+- **Detentas criam rede de apoio mútuo em centro de custódia do ICE**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUdYUXgxQjMwUVI1TkhLMWVKajZhNnluSC1KeVFHVDFXMlZIV3N3cF9TQUszcEtNRGQwVmc3Q2hLU200eTMydFVBU3JmQU83dEFNYXc2YnA2Q0Rtb3dpcjdLNjFIdkc4bjFhYktEQXNycmstS2FpQ3RWMTNNQi00b0Q0d3JQV1U2TGNWVHczSTltd3RRTFpuT091LUthUjh4SDNjNVBRZERCUTVnd25NWnZB?oc=5
 
 
 ## Termos monitorados
