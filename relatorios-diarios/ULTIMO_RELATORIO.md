@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-04 19:55 EST
+Gerado em: 2026-12-05 02:40 EST
 
-Arquivo original: `2026-12-04-19-55-tendencias-imigracao.md`
+Arquivo original: `2026-12-05-02-40-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
-   - Fonte: Migalhas
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
-
-2. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
+1. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
+
+2. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+   - Fonte: Migalhas
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 
 3. **EUA revelam atuação de rede de imigração ilegal ligada ao Brasil**
    - Fonte: Gazeta do Povo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEg4dGJfbWdPdWs5d2w2LVA0eVNHQ2tGVTNSQlpCOGhMaW5DdTFPZUl5SzJZdWszUEJuRlFJWlFCd05OTVUyMUFWcTRWcEpYRWJKaHpGbEZobXpiZ2ZYaVNrRHJ3V3IyVUdpb0lwT3lneGVvdW5tTnFSNWJnbEpEY09pNzZEZ0ZYbUdPMmxYSWdHY1RlWHhWaGdKUmV3dVNUM1lHdjVXbFdZYmE3QmRtS2ttTXFJQUJsaVlveXNoaU9qZw?oc=5
 
-4. **Agente do ICE atira em homem em San Antonio, no Texas; vítima é hospitalizada em estado grave**
-   - Fonte: Estadão
+4. **Agente de imigração deixa homem gravemente ferido nos EUA**
+   - Fonte: Jornal de Brasília
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPcS01OW8tbTl4M21vM21rZlZnbF93SkxBXzJwY2R0Wm9HRndHVVJSTDBCUTNYLVBzVUZnemVGdzBQdUE0SE9IWmMzcWpCODBoTDVDUWZvM285bGFMUVR0bUlsX2xleGRBbDZrTTFLeFRfWTFzYmpIRmYzVXo2bFZRaVFFN0VqeGdVX0RpYlpvb0lsZzdIU3fSAZsBQVVfeXFMTmVtdE5tQk83SmtkVTVCUHVESHdibWIzNWtMSy1paHRZbjJTcVdlVVJTcGtaNmRCZFJObkZHU0JhVGF5QUswc2xTWkU5VTZGMEowVkxOcGpfMkZkckRSZkJzRVhVdVhUNllYQm9vTFdrVnVOTnVLOWNNbFM3ZzRYamktd0NHSmd0aTMzRDJFU0hCSEpHbU5XLTRJekU?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2xyQi1kWXp2b21xWE83QkdFM3h3YVV6X0VYVFNWaWswNWJhWUF4RkFlX3RNVnplVlFleE9WampuZFNCZlB0WjJ1ZkdrZmFZRFNNOGZ2VHd6UjI1V0g5ZGxqSXVoS2Myb1hVd3NrWkRnVDBGLVVZdmhZSVY5SXNUUmZVQjIzNjVLbzFDZ0lSZ0M0dUtNTEZ5Q0NHdDcwczYwcUxKNHpNNHg?oc=5
 
 5. **USCIS aumenta taxas do green card por investimento**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 - **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
+- **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 
 ### USCIS
 
@@ -93,21 +93,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### asilo nos EUA
 
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 - **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
   - Fonte: UOL Notícias
   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
 
 ### ICE immigration
 
-- **Juiz limita prisões do ICE sem mandado em Maryland**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFVDRVhVd3VQdnVWcUdqT0tCNm9IRFRGV0ZRbG11TjBXRnFESmtOLTZNTmZDSWp3LTk4R0tnakUybTNvWFhEOUFEM0xCaTVYblBjWDhJb1RDckREYmV2STZ2X3duY1lJbGhRZ2EtU3ItVWVZVHFsV0Z2SUhVY1YyMVIxTUZPV0Z2Vmd0REllU1ZPYkZRWUZ4S2JBMFpHY3piX25XVEpPTG5odms?oc=5
-- **Polícia de imigração dos EUA prende neurocientista de Princeton e bloqueia decolagem em operações em aeroportos**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYTAyMkNPTkpEVzB1c1ZOM3ZEOGV0YXppWFhxNG1rZ2Z0LTZYbFdKREZ6Ri00bHBNZDZKNTV4VzB2elBUVzF0b2UyenYyX2R0QmJjMkpmZVRwaVllcS1iajZwQ19LYlNEYWVFa25WMElyNms0YkFUTHFiVGZqQzctdVc4QnJRTEJMcTBNbE5td2lrMmhNRkZiRHFtNVliSzlkMmdTT2p2RWRnSElCa3g5WGM5bDVIOWhYa21ldV84cUVzZmdocjYzSTFyNjAyRUx4SWtlV0pCc05aclRsZ0JFNGk5ZlJKQXdoaHRDNlZ1c00tSlg3OHYtM2h6b9IBigJBVV95cUxQQnVybnFYcDZBcjlNUDU3VzYxUlFYMFIxLThzTGdjSmMzU3Rqc3ctYTFENUFuRTdLaEY0cEpMYXNncWNZblVSTEpxUzdpYmVBb254TUlKN3U3TkRtMGctOWs5RGJvd2NhRTFiRmhMWkpLZlEwanhsa0M3UzhYSW5KTHFhT3RRa1hielR1bHhyZ3RoS3dPeEh1ZVlKOERaRzlXbEVJTWMtLTVvclF6WlItM3l3UloyQWs1aDhNVGVidHNpb3FzNklodXNRVXE1T29pU0dFUXQ2bmtpUjJsRUlxa0ZmRGl3UU40M3hlRDMybG5mQ2FwSFBTQlVkMmlNQzlQZ09DcUcwbFYwdw?oc=5
+- **Agente do ICE atira em homem em San Antonio, no Texas; vítima passa por cirurgia**
+  - Fonte: Estadão
+  - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPcS01OW8tbTl4M21vM21rZlZnbF93SkxBXzJwY2R0Wm9HRndHVVJSTDBCUTNYLVBzVUZnemVGdzBQdUE0SE9IWmMzcWpCODBoTDVDUWZvM285bGFMUVR0bUlsX2xleGRBbDZrTTFLeFRfWTFzYmpIRmYzVXo2bFZRaVFFN0VqeGdVX0RpYlpvb0lsZzdIU3fSAZsBQVVfeXFMTmVtdE5tQk83SmtkVTVCUHVESHdibWIzNWtMSy1paHRZbjJTcVdlVVJTcGtaNmRCZFJObkZHU0JhVGF5QUswc2xTWkU5VTZGMEowVkxOcGpfMkZkckRSZkJzRVhVdVhUNllYQm9vTFdrVnVOTnVLOWNNbFM3ZzRYamktd0NHSmd0aTMzRDJFU0hCSEpHbU5XLTRJekU?oc=5
+- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
 
 
 ## Termos monitorados
