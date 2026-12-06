@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-06 02:27 EST
+Gerado em: 2026-12-06 15:29 EST
 
-Arquivo original: `2026-12-06-02-27-tendencias-imigracao.md`
+Arquivo original: `2026-12-06-15-29-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,25 +15,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
 
-2. **Restrição de Trump à imigração legal tira quase 1 milhão de trabalhadores dos EUA, diz estudo**
-   - Fonte: Exame
+2. **Detenção de imigrante pelo ICE esgota economias de família nos EUA**
+   - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2J2LVktUXJRVkdPMzJzSGIwWFRZNGhVbjRuN2l3SkNkYXFWdTdjQ0IzWTN0TmI4Z1lsQW9vNXBUZ1pVZjRFaDRmMEpYWTVFR2d4ekR2UkNJVVUzY0JtZ3JkQlk3WlBiZE5QNXJvaGE5X1NKZGhDN2dkZ3I3QkNzbFhsd29RTm8tVDRERzZPZ0ZqajNRV1JfUmt2NjZoVEVlTTZQcmR2WUFaRElmSE1ySkxCNVNucmdH?oc=5
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjhFRWh0UktHaVpaMXJyYThXUnhrWngzZ0tmRDlrZ1oyc1V1QUlic290enNCZGJqeVlGS05UY3I5RW9GTURITE4yUUZnSWhFdWN0RzZTQzdZNm9kakhJeVBWRHlBT2UxUlRDOExhSllEZWlJcnlOZngtOXFPY2J5ZHRfWWhEbFhscVRfQzNOUFRpTTJpb0lQQ3RCdEUwTWpIMUV2Z1ItaWl3Y2xoM3Zv?oc=5
 
-3. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+3. **Imigrantes fazem greve de fome em oito centros de detenção nos EUA**
+   - Fonte: Opera Mundi
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOVC04RFdwOWFKSDc3X0JIZzkxd1p3QWx2Z3hFSTJPNTZxOG5HdGNqSnBVaFNNSUh5TXZLQi1Lc3pVUE9hVy0zQkxzTDhCb2VxaGtlSE9aREcwMTcwNFMzbUtMX0hjLW11TDY4TlN1V25laDZTRkg4aEVEdVp3WUNIR0pobHM2ZmdnbF9DamhOa1BXeWFaSW5hZUM2U1VDNVFTVzktWWVveEwzSWdVSkstYWdR?oc=5
+
+4. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
    - Fonte: Migalhas
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 
-4. **Políticas anti-imigração de Trump podem reduzir população e afetar economia dos EUA**
-   - Fonte: Opera Mundi
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkVUYVlXMzVMYkJ6bDIwUXlmMDV5dUkyMHl4THhZUzRleWpTNlBkMkV6YjVhSDUzOGFWZ0poVkF0RGtmR29Qck9ITV9PRDI2RXlUY0czS3FkWFJTRlZQbTFDcmpLQzdJc29IU1FRNFVhejd2bE9zcU1Eb0Z1OWg5U19hNUJzVkt5cmVCSmVKY0t6QXJjcGt2eUQ3c0hfRmJRLW5CWWJwR1RhZXFnOTU3Wk9UdFpld1QyR2xLYlh3TXdTNHozZU00ZA?oc=5
-
-5. **USCIS aumenta taxas do green card por investimento**
-   - Fonte: Gazeta Brazilian News
+5. **Do papel ao digital: USCIS exige e-filing obrigatório**
+   - Fonte: Migalhas
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM05ITG1oMFVRQzA5MThKSmRiN2VwOHBrQTFFUFRGTkxrWnJ4bDBVMkk2bGNwemE4c2V4M1NzWVQ3XzVnQy00SmltSm1wS2NKeWZKbElOZTVEUnZCeEhETm5zU0lBdDZ1UU56UFlsTW1aQ2lrVTVuVW1vemJtNFQ3RWV6QmltTzV0V1JjUjBuZkR1YWhRQ2otUXN6d1NSUUpiQ1dKZHVQYnZFRFU?oc=5
+   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -51,27 +51,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
-- **Restrição de Trump à imigração legal tira quase 1 milhão de trabalhadores dos EUA, diz estudo**
-  - Fonte: Exame
-  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2J2LVktUXJRVkdPMzJzSGIwWFRZNGhVbjRuN2l3SkNkYXFWdTdjQ0IzWTN0TmI4Z1lsQW9vNXBUZ1pVZjRFaDRmMEpYWTVFR2d4ekR2UkNJVVUzY0JtZ3JkQlk3WlBiZE5QNXJvaGE5X1NKZGhDN2dkZ3I3QkNzbFhsd29RTm8tVDRERzZPZ0ZqajNRV1JfUmt2NjZoVEVlTTZQcmR2WUFaRElmSE1ySkxCNVNucmdH?oc=5
+- **Detenção de imigrante pelo ICE esgota economias de família nos EUA**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjhFRWh0UktHaVpaMXJyYThXUnhrWngzZ0tmRDlrZ1oyc1V1QUlic290enNCZGJqeVlGS05UY3I5RW9GTURITE4yUUZnSWhFdWN0RzZTQzdZNm9kakhJeVBWRHlBT2UxUlRDOExhSllEZWlJcnlOZngtOXFPY2J5ZHRfWWhEbFhscVRfQzNOUFRpTTJpb0lQQ3RCdEUwTWpIMUV2Z1ItaWl3Y2xoM3Zv?oc=5
 
 ### USCIS
 
-- **USCIS aumenta taxas do green card por investimento**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM05ITG1oMFVRQzA5MThKSmRiN2VwOHBrQTFFUFRGTkxrWnJ4bDBVMkk2bGNwemE4c2V4M1NzWVQ3XzVnQy00SmltSm1wS2NKeWZKbElOZTVEUnZCeEhETm5zU0lBdDZ1UU56UFlsTW1aQ2lrVTVuVW1vemJtNFQ3RWV6QmltTzV0V1JjUjBuZkR1YWhRQ2otUXN6d1NSUUpiQ1dKZHVQYnZFRFU?oc=5
 - **Do papel ao digital: USCIS exige e-filing obrigatório**
   - Fonte: Migalhas
   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
+- **Cidadania americana: benefícios e pensão na análise**
+  - Fonte: Jornal Nossa Gente
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQODJUbnNqalBYcm1fTTNUQ1Z1Z3g3TkJUUHN3cUxJTkxsLTlZdEFNMzlBVHlEdUMyQ2hVeE9pSjc1RFd2X01ESFpWQlBITkQ5dDBadVJxSUw3eC1SaWkyNnV4LThYT1VLU1BHM0Y3QzZNcDdwdVJEUENtR2JUOXYySnJyeXJOVU0?oc=5
 
 ### green card
 
-- **Na coluna USA Fácil, o advogado Witer deSiqueira explica em que situações sair dos Estados Unidos com o formulário I-485 em análise pode levar o pedido de Green Card a ser considerado abandonado. O colunista esclarece para que serve o Advance Pa**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4bGdmNXhlT0RkWDFBZGQzbFF2WERDUG9kLV9HZm9OczFuM1lXNmhreFR0dFJ5TVU5V2xUREVhLUxadVdtWmd1Q3otY2cwelA1MzZWMVln?oc=5
 - **Vai viajar em dezembro com o Green Card ainda em andamento? Cuidado!**
   - Fonte: Rota Jurídica
   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPMEJQRTg0ZEo2ZUNzTHZqS2hncjJNeFFFQ0tablBvWnFBZmpVWHJyTGQxYzZUSTBma0dudGhraTNPQUl0UzJJYVAzX3pyZEZ6UUFlV1lQSEJfUGdvT00xMFpNNG80b0VkZDVsWlc3X29CaEJ0cDdHV201alBzbmQ1N19OdEc2QjUtM3RVcko5dFRRVDZmOTNZZUVvOU1YQ1NDa2JUT2k4SmFfeDBN?oc=5
+- **Na coluna USA Fácil, o advogado Witer deSiqueira explica em que situações sair dos Estados Unidos com o formulário I-485 em análise pode levar o pedido de Green Card a ser considerado abandonado. O colunista esclarece para que serve o Advance Pa**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4bGdmNXhlT0RkWDFBZGQzbFF2WERDUG9kLV9HZm9OczFuM1lXNmhreFR0dFJ5TVU5V2xUREVhLUxadVdtWmd1Q3otY2cwelA1MzZWMVln?oc=5
 
 ### visto americano
 
@@ -87,27 +87,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Embratur fortalece comercialização de destinos brasileiros junto a operadoras de turismo dos Estados Unidos**
   - Fonte: Embratur
   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWHF0N2RCSm9kcEZ1MmNFRnZ0VjhBWUhlSVg4LVYzdmRydWhJM1NZMURGR2Q4RDVYZDFmZWM5bjNQSWtaUU54NF9IaklRSUE5TUxBT0JIcXZ6X2F4MlBxeXUwUVZzNEFLZTY3VGdmUHpEQ1J2MHhQaDktOERremdSaU40dy1MYjl2LTlzcl8zcDg1VGVNRy1PdEpuRFhURGNabFBKeXdHa3VLc0dxRTNYZG1QTndJYl9LaUMyLTd0TTY0RVRKeDk0WkNrYkU3V2MzeU8wa2QyZw?oc=5
-- **Rubio e Vieira conversam por telefone, e Brasil cobra gestos dos EUA para superar crise política**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTS1RTFFrcWI0cGw4emVGaHM4S3oyVXhqUDRHMFFLekEwTWtSb25UY2gycnpjbDFQMjY3bHNNVzZGbjVqZnExSDBZVGFIZUZWTkRJcWVlSmVCX2pWdFpaYmJJYzdJd19WRk16YV96dEdodFYzdElTUDRVaTVraEZEQndHMnI5SW5mRFN4RzVKN2VVc0FmVm9KMHlHTWFVdWp2RFpaTFNBYnA1cVVXT3Y2ZzU2Y1J5UmtwMWxBRnRzUFdDNWFpV0JkUDVrRzcwazZla1N2aDNZNEdtN2NZaXc?oc=5
+- **Brasil e EUA têm relação que vai além de crises políticas, diz economista da FGV**
+  - Fonte: Money Report
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWJwcmxnSlNHbG1yYVRudGhnQmJfNjYyWlN6NnZCN1VSck90YzhNeFdPLUlIY2J0YjJraDBUcjg2LXdhVmVCTVk5dk00dU9IWHhkX3k2U3QySHpoMXVQZlRQVFphYUxselBDM3VyeC1UN2pwc0ZscFVwbkd5OU16dldOeWJTZ0prcThwYklFa2JqaGVQeXR6SWZ6TjJZOElYVkZQeVBwWXNOUk5TRU5qbVBlU3VYQ0NpMEk1UQ?oc=5
 
 ### asilo nos EUA
 
 - **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
-- **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 
 ### ICE immigration
 
+- **Imigrantes detidos pelo ICE fazem greve de fome em oito centros dos EUA**
+  - Fonte: Brasil de Fato
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFEyZkc1ZTZtZ1hNSmp4aVg3ZmZNcW54aGNWdHg5czNwNXhRdlBjWm93UU04OGM4ZERObEcyZnpiSTh0enlJdmRVTmdBVHVLY0wxWU9DTTkxbHh5a2F5ekV4aHEtNVFDNFY2T2Z3d0I3Wk9MU1lOcEtsbEZWRjFyaER4MHZLb0hrRGxJMEJzMkV2ODEwTldKV2hPVHE4TXFMS2JPYXVDNVFXczljaWZMSUUyU2hsZw?oc=5
 - **Juiz limita prisões do ICE sem mandado em Maryland**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFVDRVhVd3VQdnVWcUdqT0tCNm9IRFRGV0ZRbG11TjBXRnFESmtOLTZNTmZDSWp3LTk4R0tnakUybTNvWFhEOUFEM0xCaTVYblBjWDhJb1RDckREYmV2STZ2X3duY1lJbGhRZ2EtU3ItVWVZVHFsV0Z2SUhVY1YyMVIxTUZPV0Z2Vmd0REllU1ZPYkZRWUZ4S2JBMFpHY3piX25XVEpPTG5odms?oc=5
-- **Polícia de imigração dos EUA prende neurocientista de Princeton e bloqueia decolagem em operações em aeroportos**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYTAyMkNPTkpEVzB1c1ZOM3ZEOGV0YXppWFhxNG1rZ2Z0LTZYbFdKREZ6Ri00bHBNZDZKNTV4VzB2elBUVzF0b2UyenYyX2R0QmJjMkpmZVRwaVllcS1iajZwQ19LYlNEYWVFa25WMElyNms0YkFUTHFiVGZqQzctdVc4QnJRTEJMcTBNbE5td2lrMmhNRkZiRHFtNVliSzlkMmdTT2p2RWRnSElCa3g5WGM5bDVIOWhYa21ldV84cUVzZmdocjYzSTFyNjAyRUx4SWtlV0pCc05aclRsZ0JFNGk5ZlJKQXdoaHRDNlZ1c00tSlg3OHYtM2h6b9IBigJBVV95cUxQQnVybnFYcDZBcjlNUDU3VzYxUlFYMFIxLThzTGdjSmMzU3Rqc3ctYTFENUFuRTdLaEY0cEpMYXNncWNZblVSTEpxUzdpYmVBb254TUlKN3U3TkRtMGctOWs5RGJvd2NhRTFiRmhMWkpLZlEwanhsa0M3UzhYSW5KTHFhT3RRa1hielR1bHhyZ3RoS3dPeEh1ZVlKOERaRzlXbEVJTWMtLTVvclF6WlItM3l3UloyQWs1aDhNVGVidHNpb3FzNklodXNRVXE1T29pU0dFUXQ2bmtpUjJsRUlxa0ZmRGl3UU40M3hlRDMybG5mQ2FwSFBTQlVkMmlNQzlQZ09DcUcwbFYwdw?oc=5
 
 
 ## Termos monitorados
