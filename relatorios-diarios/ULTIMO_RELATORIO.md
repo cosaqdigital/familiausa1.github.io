@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-06 15:29 EST
+Gerado em: 2026-12-06 19:11 EST
 
-Arquivo original: `2026-12-06-15-29-tendencias-imigracao.md`
+Arquivo original: `2026-12-06-19-11-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjhFRWh0UktHaVpaMXJyYThXUnhrWngzZ0tmRDlrZ1oyc1V1QUlic290enNCZGJqeVlGS05UY3I5RW9GTURITE4yUUZnSWhFdWN0RzZTQzdZNm9kakhJeVBWRHlBT2UxUlRDOExhSllEZWlJcnlOZngtOXFPY2J5ZHRfWWhEbFhscVRfQzNOUFRpTTJpb0lQQ3RCdEUwTWpIMUV2Z1ItaWl3Y2xoM3Zv?oc=5
 
-3. **Imigrantes fazem greve de fome em oito centros de detenção nos EUA**
-   - Fonte: Opera Mundi
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOVC04RFdwOWFKSDc3X0JIZzkxd1p3QWx2Z3hFSTJPNTZxOG5HdGNqSnBVaFNNSUh5TXZLQi1Lc3pVUE9hVy0zQkxzTDhCb2VxaGtlSE9aREcwMTcwNFMzbUtMX0hjLW11TDY4TlN1V25laDZTRkg4aEVEdVp3WUNIR0pobHM2ZmdnbF9DamhOa1BXeWFaSW5hZUM2U1VDNVFTVzktWWVveEwzSWdVSkstYWdR?oc=5
-
-4. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+3. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
    - Fonte: Migalhas
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
+
+4. **Imigrantes fazem greve de fome em oito centros de detenção nos EUA**
+   - Fonte: Opera Mundi
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOVC04RFdwOWFKSDc3X0JIZzkxd1p3QWx2Z3hFSTJPNTZxOG5HdGNqSnBVaFNNSUh5TXZLQi1Lc3pVUE9hVy0zQkxzTDhCb2VxaGtlSE9aREcwMTcwNFMzbUtMX0hjLW11TDY4TlN1V25laDZTRkg4aEVEdVp3WUNIR0pobHM2ZmdnbF9DamhOa1BXeWFaSW5hZUM2U1VDNVFTVzktWWVveEwzSWdVSkstYWdR?oc=5
 
 5. **Do papel ao digital: USCIS exige e-filing obrigatório**
    - Fonte: Migalhas
@@ -93,12 +93,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### asilo nos EUA
 
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
 - **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
+- **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
 
 ### ICE immigration
 
