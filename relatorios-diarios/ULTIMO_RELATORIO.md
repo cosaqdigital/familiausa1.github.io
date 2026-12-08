@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-08 01:04 EST
+Gerado em: 2026-12-08 05:53 EST
 
-Arquivo original: `2026-12-08-01-04-tendencias-imigracao.md`
+Arquivo original: `2026-12-08-05-53-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOEZvaDVkMnU1Q0NWTTExZ0lFTG13WFFTNXhUbnZHTERDdjV2V1BWc2NSNUFBUmYzLXZObGcyNnFfcTlqUFkwTHRBSFhteGJFYm5LTU9GcTBGdXQtRnVsOTFtaVNmaDRSOWVZNlJZN2NDcHlSV0FsV3U4REJFTEpTeEJOUElqVjZTOVpfQmZNVjRYWnA4akVpbGxVa0FTYm5RX190ZHFjYzFyWTVrdnJ4amNjQ3RYMnR3TllMRWtXQm82cWhZSi03dVNRTkk1V2NtWkZLRkgyNmd2c3JHU0h3N05WNHhtUlU0X1U2NEJ0bHVwQThFRk5HMdIBhwJBVV95cUxOM0VZZnNOa01pVTZXREpfeVNyME51STh3a2c4QVFsX3dIajV0aHRxUnQ5MUR2U2ZneURmajlyekRBTWM3eDZKR3FZd2FDNS01VFY5dDlCYnVWSmRhZXMwMXVHazlmb1h3SktQMWY5Sm5MWU8zMlFwazVSLVp3cFhhbExUUzRWclNzUDZlcFl6QWJOR1g2enA1c1JhZXFDTGt6Y292V0RZbFlfVWs4VV9Sb2RVdURCbEhJVm1jSnhmTHBzWjVuUnEzZDkxR0xqQXVGcTdTSDJIaDZFbFdWNUNyUzM0TGVaOTI2Y1laMUo2cWk4LUhGdE1VWHZTcVBRNEQ5R21EVUlWQQ?oc=5
 
-2. **Reforma do PERM: o que muda no green card por emprego nos EUA**
+2. **Política anti-imigração de Trump ameaça crescimento dos EUA**
+   - Fonte: Jornal GGN
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW1GSWhKX3lPYWZlNzUybHR6Mm5DdzdTQ1JOOVk3amRKWkRfNVNYZENyNFFiOHE5N3FRV0RQQXBnLU9WQXlWbTBEUUxlNmE2NFFCU3pHWUdFaEIxQXF2Wk5YamR1Mjc3aVh0dG82bE1uTUcyc2xFeDBxMGdDOVk5RkRNbm51T19MZzBDRw?oc=5
+
+3. **Reforma do PERM: o que muda no green card por emprego nos EUA**
    - Fonte: Migalhas
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
 
-3. **Estudantes estrangeiros nos EUA continuam livres da regra dos quatro anos de permanência**
+4. **Estudantes estrangeiros nos EUA continuam livres da regra dos quatro anos de permanência**
    - Fonte: AcheiUSA
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUE91RkpxYnljZ3NpejdmQnNqelVLQXRqQi1GRlVXdVZidmR1bVg2eWoxbG1SMy04dzU1VlRxeGJCNG9JbHN2Y3BGbHlzTFhlTk5aRlpPUzJMNnNtODhfbE1taVI1RnNCRTFoU1lLTDhjTFFpUWc4TUZ4OE5RYjF5cHB5OHZ5SWhQNEFWdDJndnU0U3hqbzNxX01KT0VPRGtEZDFldGw0dmhnS0JZdkw2RWpmVlVwM090NF9OTWVsbzhZRGk4SlM5Zg?oc=5
-
-4. **Política anti-imigração de Trump ameaça crescimento dos EUA**
-   - Fonte: Jornal GGN
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW1GSWhKX3lPYWZlNzUybHR6Mm5DdzdTQ1JOOVk3amRKWkRfNVNYZENyNFFiOHE5N3FRV0RQQXBnLU9WQXlWbTBEUUxlNmE2NFFCU3pHWUdFaEIxQXF2Wk5YamR1Mjc3aVh0dG82bE1uTUcyc2xFeDBxMGdDOVk5RkRNbm51T19MZzBDRw?oc=5
 
 5. **USCIS muda endereços de envio de formulários e cria regra temporária**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Migrantes deportados dos EUA para países com os quais não têm vínculos relatam abusos e traumas, aponta estudo**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOEZvaDVkMnU1Q0NWTTExZ0lFTG13WFFTNXhUbnZHTERDdjV2V1BWc2NSNUFBUmYzLXZObGcyNnFfcTlqUFkwTHRBSFhteGJFYm5LTU9GcTBGdXQtRnVsOTFtaVNmaDRSOWVZNlJZN2NDcHlSV0FsV3U4REJFTEpTeEJOUElqVjZTOVpfQmZNVjRYWnA4akVpbGxVa0FTYm5RX190ZHFjYzFyWTVrdnJ4amNjQ3RYMnR3TllMRWtXQm82cWhZSi03dVNRTkk1V2NtWkZLRkgyNmd2c3JHU0h3N05WNHhtUlU0X1U2NEJ0bHVwQThFRk5HMdIBhwJBVV95cUxOM0VZZnNOa01pVTZXREpfeVNyME51STh3a2c4QVFsX3dIajV0aHRxUnQ5MUR2U2ZneURmajlyekRBTWM3eDZKR3FZd2FDNS01VFY5dDlCYnVWSmRhZXMwMXVHazlmb1h3SktQMWY5Sm5MWU8zMlFwazVSLVp3cFhhbExUUzRWclNzUDZlcFl6QWJOR1g2enA1c1JhZXFDTGt6Y292V0RZbFlfVWs4VV9Sb2RVdURCbEhJVm1jSnhmTHBzWjVuUnEzZDkxR0xqQXVGcTdTSDJIaDZFbFdWNUNyUzM0TGVaOTI2Y1laMUo2cWk4LUhGdE1VWHZTcVBRNEQ5R21EVUlWQQ?oc=5
-- **Reforma do PERM: o que muda no green card por emprego nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
+- **Política anti-imigração de Trump ameaça crescimento dos EUA**
+  - Fonte: Jornal GGN
+  - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW1GSWhKX3lPYWZlNzUybHR6Mm5DdzdTQ1JOOVk3amRKWkRfNVNYZENyNFFiOHE5N3FRV0RQQXBnLU9WQXlWbTBEUUxlNmE2NFFCU3pHWUdFaEIxQXF2Wk5YamR1Mjc3aVh0dG82bE1uTUcyc2xFeDBxMGdDOVk5RkRNbm51T19MZzBDRw?oc=5
 
 ### USCIS
 
@@ -84,12 +84,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
+- **Cantor nas redes sociais e suspeito de chefiar rede de coiotes: quem é 'Coruja', investigado por levar brasileiros ilegalmente aos EUA**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMilgJBVV95cUxNWkRYMnNXT3VEckpsMFNfT1dpLTdtV3l6dE8zaEVYcUtzUVV1bDZ6SzBSUnV6dlFYQi1WU1gxcVJCR3Q3VERTVlNpTkE1bVJhZGlDdlVyR3RudllSQlZZRVFlbHU1cFBGVVA5dVhDeEVQYlh0VWt5emxMMVU2VkpNTTgyWkI3eTYyUDZxamZ0cjJtMzZ2LXRMWGkyWDR2R2VDMDl6eW5YWE9nYTFNZjZoYi05V2dIWl9wU0MwRVhmbDhSZG42RUFZMHdKQVlxT2M0OGRVSUpMVjFiMXJtQTMzUV9vLWsxajVJV1ROZ1ZEUVdndjNLRzNNcE5tX0JsQmtQcDc4cklWTl80R0xnVnJCcU9WeFBoZ9IBpAJBVV95cUxOb0pMalVfQ0gtZGg4dzQ0VFVYb1pNc1FzZGQ0R01ROTNTSkdwSXZlWFlaWG1VT0FrWUt6c2FacVdNQ0hfN0dJMXZ5WmY2RndrTXlISGdGX0NGUGFsX3pibHJ2X1BnU1hSZV9hVG1pSnBkVU1xMXhWVlR4bnF0OF9hMko4S1UzS1ZxTGNEa2hHUFhFVlZuY1ljdm9CcDdkd2hTS0FGcGJ4QTFVYm9rOE05eWxCNzlRZU1GTF9nWTBrXzVkREtZZVp5ejBQbHNwMTk2YUpiQXJ2bzdCcFVJOTAtX3FKRGtLNjZJbVNfOG5feVd6VWhlZEVHWGJyOFFJMFMwc3NOdEtKYzJyejdoSzk0NzlzdlR3YzZFYjQyU0ZPY0Q0ZW13?oc=5
 - **Cavalo de Brasileiro Conquista o Principal Campeonato de Rédeas dos Estados Unidos**
   - Fonte: Forbes Brasil
   - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVRERkg0RDhTWlhfdHhhczVueUFGR0NFTHQxWWJtY2YtUnlHV2ZvblZ6aU9jZzZxSm01R3hyWGxmdEh2MkhrVllHeEFfN2JUVnBLV1lzbmV1TVV3Sl9fc05LWWVXR3NPQUQ1blJZaE5lNFJWLXYtejRtb19vWGpWTlVQRTQycnJ6cThTSmpvOE0tQ09wdDZfRURxMHNLZER6RjcwRl91UmpKcml4U3pWelVQY2JVTE9QU0pfNXdvSDR3UFk?oc=5
-- **PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk5meXZZMWlOT241N2MwLVlMb21nT0phc2NoRXBMbFJSUWR6d1lPdldHa1doS3h1NjZCQ3ZKMmNqeHotdEhibTBMdmNJZmY1RGhIUjM4c1I0MlFqemE0Y0t0X3U5dDBrVGI5SVpqcmg4WmdGcHoyMFpkaUoxM0lYczdGSmJOam1mb3RkQWxNa3NqSEpNekNYRm96ak5PUjJGM0t4eVEzN3U0Y3llTTRBNEEzNWFzY0ZqZElFc2JoaTlSejdweVJFcHprWU5RNDFGWXRtMkFBNzBZZU5I0gHrAUFVX3lxTE9nQXptaVJ2UjlEbVN0ZjF5OUJKU2ludGxHSDhpeG4tVHdaSmZCeTJjUDR1dkF5a2djZ0J4Q0RVQVROeGlQNlNob29uZ0RZMkJhVUloU1hUWloxQXRfNS05bmRzb1cyWmppRjlQdDEyVmVFa1YtTV9NbFFnSk1HYS1oaVRIa3hyeERmaHJfVHRrU0FkU0NVQXFLbmlIaklHMHU4QzFXMjl3VEFtYU9iWlFjdUJ6Z3k5Nl9uUUN6dWhQT0RQUDdqYnJObHdKd2NwWklVRU1RWlNZSlhmLV9yUjFjRjVuRVFBb3VkdWs?oc=5
 
 ### asilo nos EUA
 
