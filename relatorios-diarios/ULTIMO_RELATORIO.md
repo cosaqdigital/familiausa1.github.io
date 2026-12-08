@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-07 03:01 EST
+Gerado em: 2026-12-07 20:58 EST
 
-Arquivo original: `2026-12-07-03-01-tendencias-imigracao.md`
+Arquivo original: `2026-12-07-20-58-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,30 +10,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
+1. **Reforma do PERM: o que muda no green card por emprego nos EUA**
+   - Fonte: Migalhas
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
+
+2. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
 
-2. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
-   - Fonte: Migalhas
+3. **Política anti-imigração de Trump ameaça crescimento dos EUA**
+   - Fonte: Jornal GGN
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
+   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW1GSWhKX3lPYWZlNzUybHR6Mm5DdzdTQ1JOOVk3amRKWkRfNVNYZENyNFFiOHE5N3FRV0RQQXBnLU9WQXlWbTBEUUxlNmE2NFFCU3pHWUdFaEIxQXF2Wk5YamR1Mjc3aVh0dG82bE1uTUcyc2xFeDBxMGdDOVk5RkRNbm51T19MZzBDRw?oc=5
 
-3. **Imigrantes fazem greve de fome em oito centros de detenção nos EUA**
-   - Fonte: Opera Mundi
+4. **Estudantes estrangeiros nos EUA continuam livres da regra dos quatro anos de permanência**
+   - Fonte: AcheiUSA
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOVC04RFdwOWFKSDc3X0JIZzkxd1p3QWx2Z3hFSTJPNTZxOG5HdGNqSnBVaFNNSUh5TXZLQi1Lc3pVUE9hVy0zQkxzTDhCb2VxaGtlSE9aREcwMTcwNFMzbUtMX0hjLW11TDY4TlN1V25laDZTRkg4aEVEdVp3WUNIR0pobHM2ZmdnbF9DamhOa1BXeWFaSW5hZUM2U1VDNVFTVzktWWVveEwzSWdVSkstYWdR?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUE91RkpxYnljZ3NpejdmQnNqelVLQXRqQi1GRlVXdVZidmR1bVg2eWoxbG1SMy04dzU1VlRxeGJCNG9JbHN2Y3BGbHlzTFhlTk5aRlpPUzJMNnNtODhfbE1taVI1RnNCRTFoU1lLTDhjTFFpUWc4TUZ4OE5RYjF5cHB5OHZ5SWhQNEFWdDJndnU0U3hqbzNxX01KT0VPRGtEZDFldGw0dmhnS0JZdkw2RWpmVlVwM090NF9OTWVsbzhZRGk4SlM5Zg?oc=5
 
-4. **Restrição de Trump à imigração legal tira quase 1 milhão de trabalhadores dos EUA, diz estudo**
-   - Fonte: Exame
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT2J2LVktUXJRVkdPMzJzSGIwWFRZNGhVbjRuN2l3SkNkYXFWdTdjQ0IzWTN0TmI4Z1lsQW9vNXBUZ1pVZjRFaDRmMEpYWTVFR2d4ekR2UkNJVVUzY0JtZ3JkQlk3WlBiZE5QNXJvaGE5X1NKZGhDN2dkZ3I3QkNzbFhsd29RTm8tVDRERzZPZ0ZqajNRV1JfUmt2NjZoVEVlTTZQcmR2WUFaRElmSE1ySkxCNVNucmdH?oc=5
-
-5. **USCIS aumenta taxas do green card por investimento**
+5. **USCIS muda endereços de envio de formulários e cria regra temporária**
    - Fonte: Gazeta Brazilian News
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM05ITG1oMFVRQzA5MThKSmRiN2VwOHBrQTFFUFRGTkxrWnJ4bDBVMkk2bGNwemE4c2V4M1NzWVQ3XzVnQy00SmltSm1wS2NKeWZKbElOZTVEUnZCeEhETm5zU0lBdDZ1UU56UFlsTW1aQ2lrVTVuVW1vemJtNFQ3RWV6QmltTzV0V1JjUjBuZkR1YWhRQ2otUXN6d1NSUUpiQ1dKZHVQYnZFRFU?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemVTNlB5OEwwanhpdE8yM0tpbkIxdkNSODZGWkZDQmZHVUtvaVdZTzhWanoyVVBDTUdpeW1aTUVfRmxmWExaeEoyaFdHR190anFOZkxzZVdHbVd0djF4akZJV1ZRTHlNXzNRX1VKajYxcnktZWlwRy16M1NTb3poam1acldhMXJ2ZVJjLVRZWXgyMDhUQUxkUURlMDExZ0NOSlpvaF9JZ1Z2RllpR1dHSWJxRkFZdEtYZnAtN1FJTnBnSVU?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -48,27 +48,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Reforma do PERM: o que muda no green card por emprego nos EUA**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
 - **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXJnbVhuRFdXVS1iLTlidS14dVpLa1ltajdUQjhLYzdZeEI0UkZDSEs1bWxkaWFrTU15cmxQQ1RLRl9jcUR2dC1GNEhzeFRyMTkzYkJscFUxUlNjbnJrTEZJSTA2Rk53SW1DYV9PazNMaFZOSjB4aVh0NHo0cHZVVzlQY0x1M0ZCSWFVSHh4aTBoS01QMlhXU0lPS3VkM2lPbmE4NGdwSUxFZTJrU1g2Mmh5VEdzdC0yd0VWM1VqNW1WOENWSVduUEVR0gHYAUFVX3lxTE1BLXNBbWVXWndkMGtRUXh3V0VCUy1KODdjQXVqLWczODVvM1VKbVpjc3Q2alo2YnBzcE9YZU11aGNkZGJ3M1VBeGJGcTc1VmlZQmN5Ym9Wbk1BMWdYSjBTQ1k5YUNTckwtcV9JX1hiTVVqUF90cHktV3YzN3BPNTlsWW5TSUhnamRkUm1Oa1U2bUlkVjF1UVBtdEVMd0hWLXpWSU5KZ1FsdTNDeVhhaXQ1MkpNWjZUSEpHNldEcUtqTVVVeDBZbm1namNaUUJSeGhhaFpGZGlQUA?oc=5
-- **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 
 ### USCIS
 
-- **USCIS aumenta taxas do green card por investimento**
+- **USCIS muda endereços de envio de formulários e cria regra temporária**
   - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM05ITG1oMFVRQzA5MThKSmRiN2VwOHBrQTFFUFRGTkxrWnJ4bDBVMkk2bGNwemE4c2V4M1NzWVQ3XzVnQy00SmltSm1wS2NKeWZKbElOZTVEUnZCeEhETm5zU0lBdDZ1UU56UFlsTW1aQ2lrVTVuVW1vemJtNFQ3RWV6QmltTzV0V1JjUjBuZkR1YWhRQ2otUXN6d1NSUUpiQ1dKZHVQYnZFRFU?oc=5
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemVTNlB5OEwwanhpdE8yM0tpbkIxdkNSODZGWkZDQmZHVUtvaVdZTzhWanoyVVBDTUdpeW1aTUVfRmxmWExaeEoyaFdHR190anFOZkxzZVdHbVd0djF4akZJV1ZRTHlNXzNRX1VKajYxcnktZWlwRy16M1NTb3poam1acldhMXJ2ZVJjLVRZWXgyMDhUQUxkUURlMDExZ0NOSlpvaF9JZ1Z2RllpR1dHSWJxRkFZdEtYZnAtN1FJTnBnSVU?oc=5
 - **Do papel ao digital: USCIS exige e-filing obrigatório**
   - Fonte: Migalhas
   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
 
 ### green card
 
-- **Na coluna USA Fácil, o advogado Witer deSiqueira explica em que situações sair dos Estados Unidos com o formulário I-485 em análise pode levar o pedido de Green Card a ser considerado abandonado. O colunista esclarece para que serve o Advance Pa**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4bGdmNXhlT0RkWDFBZGQzbFF2WERDUG9kLV9HZm9OczFuM1lXNmhreFR0dFJ5TVU5V2xUREVhLUxadVdtWmd1Q3otY2cwelA1MzZWMVln?oc=5
+- **Democratas querem aprovar projeto que garante green card aos Dreamers**
+  - Fonte: AcheiUSA
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGN3a01xTkY4UHFZVUlGbEpOS0h6S1NBTGpmVVZyVXpqMVBmWjh0X3c3Z3BuTndiSlJpdmdFZVRFYWhNUUdlVjVma2pZR1pqUHBFX25aZXp2OUd4bjRLUWM2WEdMUkhzZ0xmMURzNHl6WGVrS0szNVhSRkc4RjQyNE42b2JDRW9LOW40dkUway1WMnZ0Q19PeFJ4Y1JXZUJvc0ZfMlZtcmVYOHY0Szln?oc=5
 - **Vai viajar em dezembro com o Green Card ainda em andamento? Cuidado!**
   - Fonte: Rota Jurídica
   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPMEJQRTg0ZEo2ZUNzTHZqS2hncjJNeFFFQ0tablBvWnFBZmpVWHJyTGQxYzZUSTBma0dudGhraTNPQUl0UzJJYVAzX3pyZEZ6UUFlV1lQSEJfUGdvT00xMFpNNG80b0VkZDVsWlc3X29CaEJ0cDdHV201alBzbmQ1N19OdEc2QjUtM3RVcko5dFRRVDZmOTNZZUVvOU1YQ1NDa2JUT2k4SmFfeDBN?oc=5
@@ -78,18 +78,18 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Helinho de Souza capacita assessores de visto americano**
   - Fonte: Valor Econômico
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Governo cobra reciprocidade dos EUA e condiciona aval a embaixador norte-americano**
+  - Fonte: Hora do Povo
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1BySkZjYlBZckdUV1dQU1F5ZU4wVlhoZTR4Wl9Xd2Ewa2t0em85UE00QU5hTzh2YXBkMTl4RjJSUW1PMUlnZGl2aVMyX1VJeVJDbHhodE1lQ1A5UVBkVWFwSWk0QlB6RWtTNWVjYUNIb3pnSTVBNGtNU241amh3QzJINE1oc2hqTGI5TnNOTmhnUFktckotSUN3RnU4RlF3dHBnRXJiVUFlX01mUEE?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk5meXZZMWlOT241N2MwLVlMb21nT0phc2NoRXBMbFJSUWR6d1lPdldHa1doS3h1NjZCQ3ZKMmNqeHotdEhibTBMdmNJZmY1RGhIUjM4c1I0MlFqemE0Y0t0X3U5dDBrVGI5SVpqcmg4WmdGcHoyMFpkaUoxM0lYczdGSmJOam1mb3RkQWxNa3NqSEpNekNYRm96ak5PUjJGM0t4eVEzN3U0Y3llTTRBNEEzNWFzY0ZqZElFc2JoaTlSejdweVJFcHprWU5RNDFGWXRtMkFBNzBZZU5I0gHrAUFVX3lxTE9nQXptaVJ2UjlEbVN0ZjF5OUJKU2ludGxHSDhpeG4tVHdaSmZCeTJjUDR1dkF5a2djZ0J4Q0RVQVROeGlQNlNob29uZ0RZMkJhVUloU1hUWloxQXRfNS05bmRzb1cyWmppRjlQdDEyVmVFa1YtTV9NbFFnSk1HYS1oaVRIa3hyeERmaHJfVHRrU0FkU0NVQXFLbmlIaklHMHU4QzFXMjl3VEFtYU9iWlFjdUJ6Z3k5Nl9uUUN6dWhQT0RQUDdqYnJObHdKd2NwWklVRU1RWlNZSlhmLV9yUjFjRjVuRVFBb3VkdWs?oc=5
-- **Quadrilha cobrava R$ 114 mil para levar brasileiros aos EUA**
-  - Fonte: iG Último Segundo
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPMktiaEpIZ3FDa3p3MUFlZmg3bUhPalRZcndmaU5MLUxFdG5QVXptRHlrcWdRZHRvYWhuTFRCWjJWRFBzc29ENWJiUnRndnZNZmFKaTBIaG1wZG1LTHVXZ04zaDhmaFBQdnFtZE9iQjR0bFNLQ29heS1lTjV6UWRWWkl2STV3VnJLU1BIemtURlBod2RyMl9wdVRXemVFXzBOY1daMFhKVDdIZUplVjc1MU9zb9IBuAFBVV95cUxQVW9JSHUwVGNGLWRsQThNN2xrQVVPd2l0c0s0cUNnUlBWdlRKeUZHbTRobjZJZDQtODhGUWJJQzdEcWJGaW5VQVlzOGVSQUN5aU80bEJCSHVjQ1I3VFhjaGZSeGc4bEd1S0tiWkVBRjBtUzBUTFdvN3pselhfQUxNeEtzdEcxenA0T3JYNFBIQ2VRMGQ1czFYREM5eUNJSnFFck9sRDE0eGhuYlVvOFRLSXdvd3BFUUJ1?oc=5
+- **Cavalo de Brasileiro Conquista o Principal Campeonato de Rédeas dos Estados Unidos**
+  - Fonte: Forbes Brasil
+  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVRERkg0RDhTWlhfdHhhczVueUFGR0NFTHQxWWJtY2YtUnlHV2ZvblZ6aU9jZzZxSm01R3hyWGxmdEh2MkhrVllHeEFfN2JUVnBLV1lzbmV1TVV3Sl9fc05LWWVXR3NPQUQ1blJZaE5lNFJWLXYtejRtb19vWGpWTlVQRTQycnJ6cThTSmpvOE0tQ09wdDZfRURxMHNLZER6RjcwRl91UmpKcml4U3pWelVQY2JVTE9QU0pfNXdvSDR3UFk?oc=5
+- **Esquema cobrava US$ 20 mil para levar brasileiros aos EUA**
+  - Fonte: Jornal Correio do Brasil
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzlOWXQ5TlJOUUZfbkV6enk5VllFMy1jUnJPUHlmNlRObF9jSFlxWWRkQVoxZmhyTUU1aUFDOXktam9ZdjNNSGFDcFVnSnYyTVVzLVZ2N3VHQUVITmt0Tk5pYWlaTmkxcFEyNWZYT0d1U0hXenZGUUJDY2ZGZ1RldjI1OA?oc=5
 
 ### asilo nos EUA
 
