@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-08 18:31 EST
+Gerado em: 2026-12-08 22:42 EST
 
-Arquivo original: `2026-12-08-18-31-tendencias-imigracao.md`
+Arquivo original: `2026-12-08-22-42-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,10 +20,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVNrT3FwNmdVUy1BaTk4aWVoVHgxOXhxRUpDN0xQTTFERjdnZEVRU25iVEhHZjJlTWpLbDh0ZFpOTEtyWmhnNHB3SnFNdS1xTUxOdUhCMkxQSE02Ukd1aDBjOS1DaGRLLVhJOEl2TXFOMUVYaFJ0QW9GWXpSOFJmclNkTUJYSFBLLVdUa2VqYlNsdEprR3NiMENfSWNEMGpuR0U2TWtESEVWQWlPYzZVeFNibjY?oc=5
 
-3. **Detentos fazem greve de fome por melhores condições em centro dos EUA**
-   - Fonte: CNN Brasil
+3. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+   - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGxXQ2ZCSHhHbVJtbmhYUklEVmJ0b01mWDR4NkdCNW9VUy1DbzVuY1dLYmNVX200dkVnelRJeVBCUUZMN1RJRTIwQ21paWZvUzVWY1RoUzU1cUtUWHZoZHl5NDQ0dG1DTE5vMjFjb0ZXWWNadVJHQmo4YUNfQWJsR1N5dHdlZlVWbzQ2Sk1Ha3JsUXI1R3M0YjFzd2ZVOXlpZGVIWDhfQjhfa3dZY0lNZ2tzbw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
 
 4. **Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB**
    - Fonte: G1
@@ -66,17 +66,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
-- **Reforma do PERM: o que muda no green card por emprego nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
 - **Vai viajar em dezembro com o Green Card ainda em andamento? Cuidado!**
   - Fonte: Rota Jurídica
   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPMEJQRTg0ZEo2ZUNzTHZqS2hncjJNeFFFQ0tablBvWnFBZmpVWHJyTGQxYzZUSTBma0dudGhraTNPQUl0UzJJYVAzX3pyZEZ6UUFlV1lQSEJfUGdvT00xMFpNNG80b0VkZDVsWlc3X29CaEJ0cDdHV201alBzbmQ1N19OdEc2QjUtM3RVcko5dFRRVDZmOTNZZUVvOU1YQ1NDa2JUT2k4SmFfeDBN?oc=5
+- **Democratas querem aprovar projeto que garante green card aos Dreamers**
+  - Fonte: AcheiUSA
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGN3a01xTkY4UHFZVUlGbEpOS0h6S1NBTGpmVVZyVXpqMVBmWjh0X3c3Z3BuTndiSlJpdmdFZVRFYWhNUUdlVjVma2pZR1pqUHBFX25aZXp2OUd4bjRLUWM2WEdMUkhzZ0xmMURzNHl6WGVrS0szNVhSRkc4RjQyNE42b2JDRW9LOW40dkUway1WMnZ0Q19PeFJ4Y1JXZUJvc0ZfMlZtcmVYOHY0Szln?oc=5
 
 ### visto americano
 
-- **Erro ao buscar notícias para: visto americano**
-  - Fonte: Sistema
+- **Helinho de Souza capacita assessores de visto americano**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
+- **ALERTA DE SEGURANÇA: SERVIÇOS CONSULARES SUSPENSOS - Embaixada e Consulados dos EUA no Brasil**
+  - Fonte: U.S. Embassy & Consulates in Brazil (.gov)
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTI2eEFadXB3cVcxU3I0dTNYZXdnSWZVd2QtNEdVWVNWRTJJbklmUWZDeEQ3MU05Q1g0REhaVXc2bGRDWVV4NnFHQlV4WVktUU41dVluT2gxbm1LZkRFN2hCSV96MEVfeklDM1RPTnh5Rnk2UDNfa00wR3RrTi15V05YNWk?oc=5
 
 ### brasileiros nos Estados Unidos
 
@@ -98,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
+- **Detenção de imigrante pelo ICE esgota economias de família nos EUA**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjhFRWh0UktHaVpaMXJyYThXUnhrWngzZ0tmRDlrZ1oyc1V1QUlic290enNCZGJqeVlGS05UY3I5RW9GTURITE4yUUZnSWhFdWN0RzZTQzdZNm9kakhJeVBWRHlBT2UxUlRDOExhSllEZWlJcnlOZngtOXFPY2J5ZHRfWWhEbFhscVRfQzNOUFRpTTJpb0lQQ3RCdEUwTWpIMUV2Z1ItaWl3Y2xoM3Zv?oc=5
 - **Entidade brasileira pede à Justiça dos EUA que impeça o ICE de entrar em residências sem mandado judicial**
   - Fonte: AcheiUSA
   - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVkc0clNFQ0FGVDFzVTlhQThlZmV1dUU2UG5nbVo5aVJTczZfRGtUVTRBTjJBbE5ESnFpMHh0UjdLb3dfdmVRMGtscTBqQ1otNFIxb1VWZk1XbFFaTXV0RWxNZlZBQmhXSzZILUxHUGhZRGF2bFpmU0tsaTF0M1RZYmZfT2oxZUppdHdBOGdSQzBlc0VQMFkwSkRBUGM2a0hfMERlQ2pNZzRUODRmcEtCV2lRbjRxVFhfTFd3Y0ZNLUppWHI0azRBYkZ6SDNBQ0Zrb25TYngtdjlaUWx5bU9j?oc=5
-- **Imigrantes detidos pelo ICE fazem greve de fome em oito centros dos EUA**
-  - Fonte: Brasil de Fato
-  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFEyZkc1ZTZtZ1hNSmp4aVg3ZmZNcW54aGNWdHg5czNwNXhRdlBjWm93UU04OGM4ZERObEcyZnpiSTh0enlJdmRVTmdBVHVLY0wxWU9DTTkxbHh5a2F5ekV4aHEtNVFDNFY2T2Z3d0I3Wk9MU1lOcEtsbEZWRjFyaER4MHZLb0hrRGxJMEJzMkV2ODEwTldKV2hPVHE4TXFMS2JPYXVDNVFXczljaWZMSUUyU2hsZw?oc=5
 
 
 ## Termos monitorados
