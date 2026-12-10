@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-09 21:59 EST
+Gerado em: 2026-12-10 02:36 EST
 
-Arquivo original: `2026-12-09-21-59-tendencias-imigracao.md`
+Arquivo original: `2026-12-10-02-36-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxObXBjaGFfYWhITVNCUDBjc0FPeDVOTGhKVXJvajZtTEtJVFZob3RxWW12eGpNdEFDci12M3huOTYxNEZoRFZwMnVDblBXVGNGY05RYnlNTlFVVS1IMVpHeGxmREVTRmJ3bEEzbkdPcDE2WmNsLWkzSUlCTkhYMWdKOElMV0pRVUtVOENibzU5OFBqZHBjUjcyTUJXdXRNU3J3THVjOEZUaGRBNDBIQ2RJejZsdHFDdGJwMmFobVc4Z3Q5ME1WNXJnSHdFMnTSAdsBQVVfeXFMTlVLcmRiZHRqQnlKOW9NeWdXWnRtTF80aFlLaGxQdEVETFNrX2RfSlByb1kxZ2U5OHNtV2NLZXJfNGROVEY5a01hbXdDRFVibXdJVnF2Z2pSYTZhU191ZHhVWndUajF6OXdLZ1JxWHlUbkFtcldWQ1dNZUMySVZ5S2NVdEoxUTdTUDRHSm42SFkyQklXY2F5eGs4ZnJ6X0xTNk9ZclVsYlJEd2tWRDkxUGdubExZa2Y4M19ZMExXZlZqMzBDU1JkVGh1N0FwOFdObmlXOTEzRFliVk1z?oc=5
 
-2. **Suprema Corte dos EUA analisa deportação sem aviso ou chance de contestação**
-   - Fonte: UOL Notícias
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHVDeGNpQmxETlBZQUhnUDhmSnVNdmtoRXRkMFhSd2xQQ3lGUXZmR3B2YldJUXNLNHIwWjlidFUtOC03bmF6Z3NfWEdXV0hqSzBRalQwRHM4ZE9XVTJBWEt0YjF3andWTnVlVXlMZ01lVkphVm85cnJZSU9kVXlWMWtSZUVYbVJ1YTZXQmFEOTRiZFRrejVsbHBzV09JUC04LVVFcjhYWTh2ZGNmaDMwaVdoWWo5OVF4cEl1Wk5GMG5jLWRCSkFHaFp6RWY?oc=5
-
-3. **Política anti-imigração de Trump ameaça crescimento dos EUA**
-   - Fonte: Jornal GGN
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW1GSWhKX3lPYWZlNzUybHR6Mm5DdzdTQ1JOOVk3amRKWkRfNVNYZENyNFFiOHE5N3FRV0RQQXBnLU9WQXlWbTBEUUxlNmE2NFFCU3pHWUdFaEIxQXF2Wk5YamR1Mjc3aVh0dG82bE1uTUcyc2xFeDBxMGdDOVk5RkRNbm51T19MZzBDRw?oc=5
-
-4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+2. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
    - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
+
+3. **Shutdown nos EUA: entenda qual será o impacto nas viagens e imigração**
+   - Fonte: Mercado e Eventos
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOTnNSZ2dqYlZmU2VtX3RSeVZSdGgyMFpUT0RlS0FINHplZ0Z5NGJXUU83UXZBeE5pRmpUVmdGekNmczVvVnBsZGRRaUxoYVdCZ2dsZlJfSkZrTFhXc05NbEVqNEwzc0VDYWZCSmtkRXpXcFZwM1piRUNERldPenJHWl9TMTdhYXkza1EtQUhmcFBrcGVSUzJVY2tySGZhc0F2Wnk5NEVCb3NLaGQwZUJJamRQMmF3R0J0ejFwUmI3eWs1aGFLUVZleFgyQQ?oc=5
+
+4. **Imigrantes dão lucro: O que os números revelam sobre o impacto fiscal da imigração nos EUA**
+   - Fonte: Migalhas
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFY3MW5sUTdyd2JaWVZVQkxqTjdwVXZDaHI0VkhybUw1UDJMczVIbHBoRktGaDhqUE9BV081YXkzbkRNN01QN2djMTFYbHhHdk9NWkRsVUkyR3F6MkJGR09BSmE1X0F6RDVVQ0lvLXc2WTZKOVdKTXFnamhjTng0cURxdTR2VGgxSl9Sd190V1dtZ1VTQWhLS2VUR0ZtMlJBcEE?oc=5
 
 5. **USCIS muda endereços de envio de formulários e cria regra temporária**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Política de imigração de Trump é submetida a série de testes a partir de hoje**
   - Fonte: Valor Econômico
   - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxObXBjaGFfYWhITVNCUDBjc0FPeDVOTGhKVXJvajZtTEtJVFZob3RxWW12eGpNdEFDci12M3huOTYxNEZoRFZwMnVDblBXVGNGY05RYnlNTlFVVS1IMVpHeGxmREVTRmJ3bEEzbkdPcDE2WmNsLWkzSUlCTkhYMWdKOElMV0pRVUtVOENibzU5OFBqZHBjUjcyTUJXdXRNU3J3THVjOEZUaGRBNDBIQ2RJejZsdHFDdGJwMmFobVc4Z3Q5ME1WNXJnSHdFMnTSAdsBQVVfeXFMTlVLcmRiZHRqQnlKOW9NeWdXWnRtTF80aFlLaGxQdEVETFNrX2RfSlByb1kxZ2U5OHNtV2NLZXJfNGROVEY5a01hbXdDRFVibXdJVnF2Z2pSYTZhU191ZHhVWndUajF6OXdLZ1JxWHlUbkFtcldWQ1dNZUMySVZ5S2NVdEoxUTdTUDRHSm42SFkyQklXY2F5eGs4ZnJ6X0xTNk9ZclVsYlJEd2tWRDkxUGdubExZa2Y4M19ZMExXZlZqMzBDU1JkVGh1N0FwOFdObmlXOTEzRFliVk1z?oc=5
-- **Suprema Corte dos EUA analisa deportação sem aviso ou chance de contestação**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHVDeGNpQmxETlBZQUhnUDhmSnVNdmtoRXRkMFhSd2xQQ3lGUXZmR3B2YldJUXNLNHIwWjlidFUtOC03bmF6Z3NfWEdXV0hqSzBRalQwRHM4ZE9XVTJBWEt0YjF3andWTnVlVXlMZ01lVkphVm85cnJZSU9kVXlWMWtSZUVYbVJ1YTZXQmFEOTRiZFRrejVsbHBzV09JUC04LVVFcjhYWTh2ZGNmaDMwaVdoWWo5OVF4cEl1Wk5GMG5jLWRCSkFHaFp6RWY?oc=5
+- **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+  - Fonte: Jornal da Unesp
+  - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
 
 ### USCIS
 
@@ -69,9 +69,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Green Card por investimento pode ficar mais exigente em 2027 e acende alerta para brasileiros**
   - Fonte: Monitor Mercantil
   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZk84bENkZWlXTUxmWXpQRVJOeEx3TzQtMGo5eGRVSFM2M2dRSVlxRVZibUptcUhENDhOc0dBRkFLWHNwUVowYXBPRzdvSG5JUGJET0RpTk5BQXIxbjJIcDdVLUxsQTRxTE13SDVUNnRzMzZPODJaZlEtaDBDUkU5UXRCamNhaVNKcHlWa2tHa0RfbEIzbGFBZ3VpSjZQdDI1MTBLSFcwWjlRdGR2UkhyN0xlSUVFaTdtYzhrQkROTTBUa1FP?oc=5
-- **Reforma do PERM: o que muda no green card por emprego nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNadWtwdmQ0cGZKVDdkVUNFQkhiZ3VWdm1VRzNSdU5sbHhfQy1xY3ZSUUJ6VW9hWEQyLVJmYXA0b0tONzg4Wng5cjUyejNPODI2WUt1cU93Q285dTJXZnlKMm91SG4teEMwZXlCd2ZVZUVKWEhxM29oVkV2YktBUURoYnV0bXBNSFVMaWxaMXlzUkNwdjU3a2YtSWFMczBQMFhSaQ?oc=5
+- **Flávio contrata banca de Miami que obteve green card para atriz da Netflix**
+  - Fonte: Metrópoles
+  - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPYnRLTVZDRzRGanlINjIwT1c0Z2liYmllcjRCRzBTS3RQNzc5NUlfWXV1TnhSN1JHVkVGZDhjNFk5OGNJR3UySzZ4TXdiTmJYLU9zRmRfdlZuSEtDdzVUa2hQWVhlVWNZNkhOaVNXS0taSXg5T2d6bVgyWkRGeUhrZXRMTnZyWlp2THVrLURHMi1CeDBtN1pyaGZrQUpBOFhhcjliU1ZnWjFwRmU1Mlk3YnVQajNkM0hlMFJzV193WG9VZWpjTnc?oc=5
 
 ### visto americano
 
@@ -84,21 +84,17 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos**
+- **'Sem comer desde ontem': áudios mostram sofrimento de brasileiros em travessia clandestina para os EUA**
   - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk5meXZZMWlOT241N2MwLVlMb21nT0phc2NoRXBMbFJSUWR6d1lPdldHa1doS3h1NjZCQ3ZKMmNqeHotdEhibTBMdmNJZmY1RGhIUjM4c1I0MlFqemE0Y0t0X3U5dDBrVGI5SVpqcmg4WmdGcHoyMFpkaUoxM0lYczdGSmJOam1mb3RkQWxNa3NqSEpNekNYRm96ak5PUjJGM0t4eVEzN3U0Y3llTTRBNEEzNWFzY0ZqZElFc2JoaTlSejdweVJFcHprWU5RNDFGWXRtMkFBNzBZZU5I0gHrAUFVX3lxTE9nQXptaVJ2UjlEbVN0ZjF5OUJKU2ludGxHSDhpeG4tVHdaSmZCeTJjUDR1dkF5a2djZ0J4Q0RVQVROeGlQNlNob29uZ0RZMkJhVUloU1hUWloxQXRfNS05bmRzb1cyWmppRjlQdDEyVmVFa1YtTV9NbFFnSk1HYS1oaVRIa3hyeERmaHJfVHRrU0FkU0NVQXFLbmlIaklHMHU4QzFXMjl3VEFtYU9iWlFjdUJ6Z3k5Nl9uUUN6dWhQT0RQUDdqYnJObHdKd2NwWklVRU1RWlNZSlhmLV9yUjFjRjVuRVFBb3VkdWs?oc=5
+  - Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNlRVZDRoQ1g5S2gtcEV5Qmh6V1NHVks3RHVNNF9LLUZocTF0U1pkVk9IVndHM0pyTGR2N1ZGd012eWJFdzNyZkxia0kxbmFuaFNnR0RYLW9MNjV6dDU2Y3RicG5tYVg5Z0llWk95c3pRTTBFZXZCMnVSSnhLUUV0T3JpQTZuTHp3X2FoMXdPZ2c3YVZ1blhtTEVnbVdiRWhqSVh5TE9TT3g4ZmJkOEZjVzJYai01Y09jY1hSZ0g0UFFJdGVEY3NVTEVDWklNY1BXSkZFbXVpWGlrdmt1WFEwWGVvbnptbE5MV2djR9IB-wFBVV95cUxQZTBCRERLaXJfcllQV09mZFM4VENFRFl3NU9KdC1rQkpYRWFiMVBKZ2diQ0FEbFluLVQtOGJ0c1lKODdla211b2tqeW9sRDJLTXhCY2dEZU53WU5IeVl4OWF4aWp6VnlaZVFlRXBValBwdkhmNUQ0T2pRbi1QeXZTQ3dJS3dKekZoc1l1NVBURGpuS3JaU0FQM3hTU1pCOHRUVFAydW1lN00xbjU2V3ZLUHFMREo3bGpCa2F4UjV0TDRlczhjX08xak9EeUhpOUZ2aThHTHZ3Sk0xMjZOdjVlRGVlR2wxc29JTmtpOGNLUGt4OUJzWGtyMkxaOA?oc=5
 - **Terras raras: por onde escorre a riqueza do Brasil**
   - Fonte: Outras Palavras
   - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQREZaczlNVmdGaUM3NWVQWXZzbENwOUNsU1U2UXc1YzN3NUdaZUxwTWFZaEJRSlUxY1JxX1owMHVvY0ZCbDRMQl9vRjc5YmNCb0pCREZfSmozd3pXWWxIOWJkb0V0YnNQbmlSOTFTaDg4dHc5Rk9HX1JRSzlEeHhjSkVQNkxVb3o3TnE0MDVzRnBzMDVJTEh3Yw?oc=5
 
 ### asilo nos EUA
 
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
+- **Erro ao buscar notícias para: asilo nos EUA**
+  - Fonte: Sistema
 
 ### ICE immigration
 
