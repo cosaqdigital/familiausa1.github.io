@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-11 04:13 EST
+Gerado em: 2026-12-11 09:59 EST
 
-Arquivo original: `2026-12-11-04-13-tendencias-imigracao.md`
+Arquivo original: `2026-12-11-09-59-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3JhOGZCc25nbldpQXNPekF5dk5IMDRYV3loaTdlSDdJQm96RUZvMjY5TDJ0b3k5VnN0NGpiNDRmZXNvYzZoZzlFS0dGcnNUamd3aS1VanEtd2F6SU5CVkNsLTVla2p3NDNFbVNkVE1NQmlEbDliR0pscWNEQjV6Qjh4Mm5pRmZqbHpscFdQRDVJOXZ1MWl5Tk82NnUxd3o0dGRlUThGMkhkVFNMWFIwdEh5Z2RTbDQ?oc=5
 
-3. **EUA autorizam quase 10 mil imigrantes a sair voluntariamente do país em um único mês**
-   - Fonte: AcheiUSA
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbkxVekx6eW0zTDZpZmF4QXozWXplYTJqUDQ1M0ZxMERseVgwMGVsV2t3dy13SlNWVGl2elE1NjB5bEdPSWYxVWQ4NXJmYWZYM09fY0VZVmExdjRjRGhQSV9LaEhVZmNqZXNMMDVaV0VDUVNrekpPNkJpRjVPQ0VMUW5iVE44eWg3VVBMeVoyWVdOZklXV0VoSUJGYUt6TXNHSFpfYklwQVM4eFVUV1FXOEM3N0NLSjk2UGFCRWFDQU43MFU?oc=5
-
-4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+3. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
    - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
+
+4. **Agente de imigração dos EUA atira contra homem durante perseguição no Texas**
+   - Fonte: O GLOBO
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVXNqOXpueERia0FuRmFGVXBDUDQwS3lIV1U2UmdYZTZMZXlnSXhINzFlRTVlNHlJUWFDTExZcm1RVW9mTEcybmxZejIzV01fc1djQmVaaVNfLW04QVRwZ1k2OVlVLXdfeG5OM2RHV05hTUpJVXNZTHBqVHNiSF9FdEgtTkpXZFJGN244WUhFOEFpR3dtazVXVGF2ZGFYSWtadHktWnpUSll4aTA0c3pHSUppVmotVFRHQ0NOTS1xaGZKa183NDUyZjBhOUtqcFJkYWRZ0gHiAUFVX3lxTE0zdHE5VDJBS3FIRzZQcC1TWVhWck9FN2pLaW1hb0FKSThhT3ZmZ0o2SmJidGZhdVB1b2VTU0MtWEVYT2xfeGx5YWk3OEtOUmpySldVa0tkTVAtWXZkRzM1OW9Md29mVHBTYWhPblZ5Smg5ZVhMM3dER2gtNmpsQ254VkJMcmdlQnQ5M1piTzhicHROUXVIbzlEUGM3dE11M0dkS2t0aThXRnk3SURTanozWkJ4ZEFIMnBSNmhZNlhDU2JENEFYanRjTjFsZEIxek9NaXBYamQwLXM2eHlPaEFoRFE?oc=5
 
 5. **Imigrantes terão 10 dias para comunicar mudança de endereço ao USCIS; descumprimento pode levar à deportação**
    - Fonte: Jornal Nossa Gente
@@ -66,30 +66,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
+- **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
 - **Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados**
   - Fonte: VEJA
   - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVVGdExjMksydVU5Zk0xd294VmRuVmlRNWpXUTRfRUNKNVFMVHlHeUtDNHJTSzlRbmtmZWVYUWR1NENfUmFzaW01WHZUSGNMQUtlOFc5aE84UGdlcHZYU2NGOHJKYlc5ZjRFYWJEZFF3SXc5TGVOVDJabzUxSHZFVDFaS3hnMk5NMG16YlJQWkx2MkF5dVhyUTZDUk9ZS1Y5LWZmYVBxUHdDMjFLaVVWQURXWGE4eGlKRWVEOGtDQUpUYUdzTHR6bGJZQmp5dkVqdXIzX2JaZw?oc=5
-- **Green Card por investimento pode ficar mais exigente em 2027 e acende alerta para brasileiros**
-  - Fonte: Monitor Mercantil
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZk84bENkZWlXTUxmWXpQRVJOeEx3TzQtMGo5eGRVSFM2M2dRSVlxRVZibUptcUhENDhOc0dBRkFLWHNwUVowYXBPRzdvSG5JUGJET0RpTk5BQXIxbjJIcDdVLUxsQTRxTE13SDVUNnRzMzZPODJaZlEtaDBDUkU5UXRCamNhaVNKcHlWa2tHa0RfbEIzbGFBZ3VpSjZQdDI1MTBLSFcwWjlRdGR2UkhyN0xlSUVFaTdtYzhrQkROTTBUa1FP?oc=5
 
 ### visto americano
 
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Helinho de Souza capacita assessores de visto americano**
-  - Fonte: Valor Econômico
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
+- **Visto EB-5 terá reajuste em 2027: o que o investidor brasileiro precisa saber?**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3gzZmxQcUlhMGQ2bDc0Rk5MZnNQNldYajNhaHlhUmVqQkdTRXI1MmpaN1RsU0M3c092bjFHV2YzcTQtZjR5Z1dLYUUtYlVYdnFrM05Eam1jY0JOZ3hYTnJUcHJWWkpvTjB4ZjExT3Q2ODFOU3RtcUR4Y00ycG1XRTk4MlHSAYoBQVVfeXFMT090U0RvbGQ1b1ZOZ01XX3FsQ0x5X2tVOVAwa0Z5bGFOajJVXzNpTGhlZ19GTXR5TFpBVGRrZkJhMVY5Ty1fdmN2QzdWUGRpdTlWMEJudzRkQURzb1VtSG5hdjNCY0JTWTdObURNMHA2ZzZfYnZUWUhmUXl3eVNEbEx5bFE0dC04RXpR?oc=5
+- **Visto EB-5 vai ficar mais caro em 2027: brasileiros precisam investir mais para morar nos EUA**
+  - Fonte: Mercado e Eventos
+  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVXNfajlLX2FYWVZ1a2NXaFpJM0QwVnYtakNnMGdTNkU5MXJDLVBER0dLUW5fZlBLWXQ3OWdTd0M2VC1mQWllb0NyczFQTU1JNXBJZExWYmlHazBQd3U1Z0VpU1R0VnZoU0xMbURSbFpQLXRaSEJ0bFNJWGFGbFFyTUZjUHB3ci1RMVJHLUdPQzNvSC1qcWVNc05UY1J3SVZXeVN2QmhncUFrdndxX1NPT0FScXFTRDNsY1VwZVdGRU15MXJVcDdWVV9WSGFFcTVnV1VEOHFySkpIdzRTU1Br?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas**
+- **Brasil lidera reação contra propostas econômicas dos EUA e amplia impasse no G20**
   - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzhZQWdjb1JLbnF2bUhIU2t4bi1EcDYzZzloZ21iSF8xeEM4eTVIc3hpMmt4MnpSbnFLeEt3Ti1BeTJSNldXQldZcnRJbmFmNkdQRVhQc0pKR1hLVTlnaDNJWE1UbnZIVVBqV1hTak9CYkZpMnlGSk1UcWg5OURBTlQtNk9ueFhfQmdLRll6SERVUWRfbEJnc0JoN1BJMVNPTXJocGx5QU0waEF6M2VYQ0MtUXBCWFJ6bTNUYTJ1bklKVjAyZThfZkVkSXdTRk4wZ1VWTWs2VmstR3R2LUlOczZ1Ni04alNtNE5jaHpzTQ?oc=5
-- **Itaú recebe novo aval nos EUA e fica a um passo de lançar banco para brasileiros que vivem no país**
-  - Fonte: Seu Dinheiro
-  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjBseTRjZ0J5aV9QSk1LVVMycV8zbTZxRERVMmFoNXVJclMzdDZ3TE5GUC1mZHlKNWZrcnYzUi1weThpaExRY1dEcHNfOHlLenF3M2hZN0hBSEJnSWtJOXVfWFA4RWlpaVlTVS1YVXlZWjFQVFIxdWNQYXZXOVU0RzVUQ2JyOUtmVXFHLWdVNDJBZzdlc2I1eC1DWVB3b19kVU94N1NSbmsxdXpsd19GZnN0WlcxNXllYVp4TXp0YXprem40VzRybmY3aC1ZSTlsWTBob3FYekJSeFdmQW53?oc=5
+  - Link: https://news.google.com/rss/articles/CBMic0FVX3lxTFBPbVBxUGs3S1hEME5ldUNXUngzVnR3VXBVNFNqNWVVemItMGtzWldZWGx5V3hqbDJydzdaOWs1V1JJaEJRSWtGRkt1aWRtYWxMcENCbTJidjd3S1FhZEdvaS1QcG1qLTdiWk5YSy1wb3l0UmPSAYIBQVVfeXFMUG9yeWRuRnBVN0pJREZUcGRfNzhwTUlTd1NiZWdOWlJqSGxvZHFtOHhzM095dlFWVmc5b01BN3JLYnhTOGZjV2F1ZVJtdWFkc0pMc2hqbkVWZmxQallzWjVYSGZPZUNkUkdKcWZsMEo5T0N1Tm9VcFFuR3JiQW1RaEpLdw?oc=5
+- **Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0NDSEFpRjkwaFJrS1ZlNXRmNjd6UXRQU1RUTk90aEQwZDU2NUdyTXdxcHdJTVBwaEZKRUF3ZmNKcFBVMlN1TXhTY0NpcHZ3MEREZUF0Vkt1c2ZKdmJ1SXlnY0FUYVhlVWx6b0t1NVM5ZXl2cGNhNVY1bkEtWkEzdUZGTzJqWGZRRUtPSFdtbThsNlZRaFhuU0JLc2Z1LUFreVBGSW9DZ1FFZGVQQVVnRE4yUk0yZzYwd3NR?oc=5
 
 ### asilo nos EUA
 
