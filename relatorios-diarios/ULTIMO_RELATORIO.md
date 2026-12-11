@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-11 00:51 EST
+Gerado em: 2026-12-11 04:13 EST
 
-Arquivo original: `2026-12-11-00-51-tendencias-imigracao.md`
+Arquivo original: `2026-12-11-04-13-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA**
+1. **Crianças imigrantes sem advogado enfrentam processos de deportação sozinhas nos EUA**
+   - Fonte: Folha de S.Paulo
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjU5VC01b0tmNU5pSW9xN0hyTV9BMmZqaTJyRUJMbkNVSFRCMHZodDh2cWs2NXBsY2JVNTVYaWtZanpmbUpoVzNzVExzeUNsTG1HdnZ4MlYyZzBzTGFRT05kVl9PNnB6UU5VSFpKZk5nQlQ3YW5JNDBQa3Nady1PRzNMbEJ0cmZCLWhycnZsV3lXU3VFRkFJLVRZelE1NkJ6U2ZnWjRsRGlBeV9NeDRiRmlMU0dZa2tFM1hHS09JOFd0OXg0V18tVmhBbmVuZw?oc=5
+
+2. **Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA**
    - Fonte: Brasil de Fato
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3JhOGZCc25nbldpQXNPekF5dk5IMDRYV3loaTdlSDdJQm96RUZvMjY5TDJ0b3k5VnN0NGpiNDRmZXNvYzZoZzlFS0dGcnNUamd3aS1VanEtd2F6SU5CVkNsLTVla2p3NDNFbVNkVE1NQmlEbDliR0pscWNEQjV6Qjh4Mm5pRmZqbHpscFdQRDVJOXZ1MWl5Tk82NnUxd3o0dGRlUThGMkhkVFNMWFIwdEh5Z2RTbDQ?oc=5
 
-2. **EUA autorizam quase 10 mil imigrantes a sair voluntariamente do país em um único mês**
+3. **EUA autorizam quase 10 mil imigrantes a sair voluntariamente do país em um único mês**
    - Fonte: AcheiUSA
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbkxVekx6eW0zTDZpZmF4QXozWXplYTJqUDQ1M0ZxMERseVgwMGVsV2t3dy13SlNWVGl2elE1NjB5bEdPSWYxVWQ4NXJmYWZYM09fY0VZVmExdjRjRGhQSV9LaEhVZmNqZXNMMDVaV0VDUVNrekpPNkJpRjVPQ0VMUW5iVE44eWg3VVBMeVoyWVdOZklXV0VoSUJGYUt6TXNHSFpfYklwQVM4eFVUV1FXOEM3N0NLSjk2UGFCRWFDQU43MFU?oc=5
 
-3. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
    - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
-
-4. **PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos**
-   - Fonte: G1
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk5meXZZMWlOT241N2MwLVlMb21nT0phc2NoRXBMbFJSUWR6d1lPdldHa1doS3h1NjZCQ3ZKMmNqeHotdEhibTBMdmNJZmY1RGhIUjM4c1I0MlFqemE0Y0t0X3U5dDBrVGI5SVpqcmg4WmdGcHoyMFpkaUoxM0lYczdGSmJOam1mb3RkQWxNa3NqSEpNekNYRm96ak5PUjJGM0t4eVEzN3U0Y3llTTRBNEEzNWFzY0ZqZElFc2JoaTlSejdweVJFcHprWU5RNDFGWXRtMkFBNzBZZU5I0gHrAUFVX3lxTE9nQXptaVJ2UjlEbVN0ZjF5OUJKU2ludGxHSDhpeG4tVHdaSmZCeTJjUDR1dkF5a2djZ0J4Q0RVQVROeGlQNlNob29uZ0RZMkJhVUloU1hUWloxQXRfNS05bmRzb1cyWmppRjlQdDEyVmVFa1YtTV9NbFFnSk1HYS1oaVRIa3hyeERmaHJfVHRrU0FkU0NVQXFLbmlIaklHMHU4QzFXMjl3VEFtYU9iWlFjdUJ6Z3k5Nl9uUUN6dWhQT0RQUDdqYnJObHdKd2NwWklVRU1RWlNZSlhmLV9yUjFjRjVuRVFBb3VkdWs?oc=5
 
 5. **Imigrantes terão 10 dias para comunicar mudança de endereço ao USCIS; descumprimento pode levar à deportação**
    - Fonte: Jornal Nossa Gente
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Crianças imigrantes sem advogado enfrentam processos de deportação sozinhas nos EUA**
+  - Fonte: Folha de S.Paulo
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjU5VC01b0tmNU5pSW9xN0hyTV9BMmZqaTJyRUJMbkNVSFRCMHZodDh2cWs2NXBsY2JVNTVYaWtZanpmbUpoVzNzVExzeUNsTG1HdnZ4MlYyZzBzTGFRT05kVl9PNnB6UU5VSFpKZk5nQlQ3YW5JNDBQa3Nady1PRzNMbEJ0cmZCLWhycnZsV3lXU3VFRkFJLVRZelE1NkJ6U2ZnWjRsRGlBeV9NeDRiRmlMU0dZa2tFM1hHS09JOFd0OXg0V18tVmhBbmVuZw?oc=5
 - **Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA**
   - Fonte: Brasil de Fato
   - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3JhOGZCc25nbldpQXNPekF5dk5IMDRYV3loaTdlSDdJQm96RUZvMjY5TDJ0b3k5VnN0NGpiNDRmZXNvYzZoZzlFS0dGcnNUamd3aS1VanEtd2F6SU5CVkNsLTVla2p3NDNFbVNkVE1NQmlEbDliR0pscWNEQjV6Qjh4Mm5pRmZqbHpscFdQRDVJOXZ1MWl5Tk82NnUxd3o0dGRlUThGMkhkVFNMWFIwdEh5Z2RTbDQ?oc=5
-- **EUA autorizam quase 10 mil imigrantes a sair voluntariamente do país em um único mês**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbkxVekx6eW0zTDZpZmF4QXozWXplYTJqUDQ1M0ZxMERseVgwMGVsV2t3dy13SlNWVGl2elE1NjB5bEdPSWYxVWQ4NXJmYWZYM09fY0VZVmExdjRjRGhQSV9LaEhVZmNqZXNMMDVaV0VDUVNrekpPNkJpRjVPQ0VMUW5iVE44eWg3VVBMeVoyWVdOZklXV0VoSUJGYUt6TXNHSFpfYklwQVM4eFVUV1FXOEM3N0NLSjk2UGFCRWFDQU43MFU?oc=5
 
 ### USCIS
 
@@ -66,21 +66,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
+- **Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados**
+  - Fonte: VEJA
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVVGdExjMksydVU5Zk0xd294VmRuVmlRNWpXUTRfRUNKNVFMVHlHeUtDNHJTSzlRbmtmZWVYUWR1NENfUmFzaW01WHZUSGNMQUtlOFc5aE84UGdlcHZYU2NGOHJKYlc5ZjRFYWJEZFF3SXc5TGVOVDJabzUxSHZFVDFaS3hnMk5NMG16YlJQWkx2MkF5dVhyUTZDUk9ZS1Y5LWZmYVBxUHdDMjFLaVVWQURXWGE4eGlKRWVEOGtDQUpUYUdzTHR6bGJZQmp5dkVqdXIzX2JaZw?oc=5
 - **Green Card por investimento pode ficar mais exigente em 2027 e acende alerta para brasileiros**
   - Fonte: Monitor Mercantil
   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQZk84bENkZWlXTUxmWXpQRVJOeEx3TzQtMGo5eGRVSFM2M2dRSVlxRVZibUptcUhENDhOc0dBRkFLWHNwUVowYXBPRzdvSG5JUGJET0RpTk5BQXIxbjJIcDdVLUxsQTRxTE13SDVUNnRzMzZPODJaZlEtaDBDUkU5UXRCamNhaVNKcHlWa2tHa0RfbEIzbGFBZ3VpSjZQdDI1MTBLSFcwWjlRdGR2UkhyN0xlSUVFaTdtYzhrQkROTTBUa1FP?oc=5
-- **Brasil é o 3º país que mais pede green card de alta qualificação nos EUA; aprovação no EB-1A cai ao menor nível já registrado**
-  - Fonte: Jornal do Commercio do Amazonas
-  - Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcEk4YzkxTzNBTlJ3Qi01c0c0VXQwTWtRanR1SE9GanRxYXlka3g5ZjRJTzgtZFlSam90YWFyUWZIM2MybXVmcnhVbzRDSmVEQktsVmZGX25KSUQ1VWtubjVmZ3hrbE9ndkpPSzRQM3doSW9JY1lkRFlPUGxOVE5ZaThzRnNVR1N3MlQ1Vk1vZE1USTZHaHMyUWhvZHFFZExWUTdpOWhrZDYzc29aT09Tak1NcS1kaWJaRkZxX08wWHNtbmxuMkRtX1RpTzFzbWw2N0RucU1kb0EtT29TTk54d3dTbHNoV0IzY2c?oc=5
 
 ### visto americano
 
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
+- **Helinho de Souza capacita assessores de visto americano**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
 
 ### brasileiros nos Estados Unidos
 
@@ -93,21 +93,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### asilo nos EUA
 
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
+- **EUA alertam turistas sobre violência, mas minimizam risco para asilo**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd24xMm1venFodmpaZzBRdW9BZHREUnNjbmFfNlNIaFVQSEVZVnA0MlF5UFVfN1h2a3BTVS1ieHpFMEZWR3lWcEotcDFuQ25seVFKSk5mNnNOVjhMTUxmbVREZHFyVjRfQnctUUhlM1ZQS25DYTY1NWdLYXdpMHdfNEV2NVI4QW9MV1RVZUx3alFONVhsZjlvMl94Y2tQdHJVR1p3Vm8yQkdCQkVVLTRoTlJCdXBEQ1MtSGY0XzJ0TDgyM2Fvd2U3Z0lDQi05Nlh4X285Z25rSExZZw?oc=5
 - **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 
 ### ICE immigration
 
+- **Brasileiro detido pelo ICE na Califórnia é deportado após mais de 100 dias preso**
+  - Fonte: AcheiUSA
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkpUSzRvWWN1bHUzMC1MeTYzQ2dTSlRSVHN4WmhGUUxMSy1CMHExblFmSVFSQXljQTlpUG5ucVBnQUlITlNFNGN0WWFXeGZnYWxLaEd2TXpURTIzUl96WlZLcEpnOTdoZ2Y5ZmdacmtyX3pIV2ZvYmRWLUl1eHBFWUZ1WERBSXMxZWdUaGtpRC1VQV80WXFtbHBtSWk1Y1R5VS13UGQzbUxQNWJUdEZTNGFyaWpvZ0JQaWFKZ0lR?oc=5
 - **Estados Unidos: Bad Bunny critica Trump por usar canção em vídeo do ICE**
   - Fonte: Euronews
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNV9QR3cwdEhXOU9IVlh1SXBFeVBaeGxWU0hzV2tiR2lDSmdSUmwxcUlMOXJCcXg5ODM5VDYzM285Z21oRVRsb0Qwa05hRG1DRmwwTkotRldXRWhob0lVTzQ2eU9uTzl2c3lLNjRDWlVINUt3Z090a0hZUVU2ZUJoU2FnYUJLaHFwQ1Nra1ZzbEZZVk10bFRkMmlzRVJxX1k0N1YwbllKdlQ?oc=5
-- **Imigrantes detidos pelo ICE fazem greve de fome em oito centros dos EUA**
-  - Fonte: Brasil de Fato
-  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFEyZkc1ZTZtZ1hNSmp4aVg3ZmZNcW54aGNWdHg5czNwNXhRdlBjWm93UU04OGM4ZERObEcyZnpiSTh0enlJdmRVTmdBVHVLY0wxWU9DTTkxbHh5a2F5ekV4aHEtNVFDNFY2T2Z3d0I3Wk9MU1lOcEtsbEZWRjFyaER4MHZLb0hrRGxJMEJzMkV2ODEwTldKV2hPVHE4TXFMS2JPYXVDNVFXczljaWZMSUUyU2hsZw?oc=5
 
 
 ## Termos monitorados
