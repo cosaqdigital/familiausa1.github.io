@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-12 04:30 EST
+Gerado em: 2026-12-12 09:44 EST
 
-Arquivo original: `2026-12-12-04-30-tendencias-imigracao.md`
+Arquivo original: `2026-12-12-09-44-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'**
+1. **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+   - Fonte: Instagram
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
+
+2. **Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'**
    - Fonte: BBC
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HcHFNMWpqTF9wR3JIMUtQQ04tOEVIdnRLU2hfUUhQS3lYMmtqVTJaSG56UGRIZzU0OTQyaFA5cDBCczJUTEx5MGhHTTBKcDFrSDlQM1FWWUt1OExvZkNfWGotONIBaEFVX3lxTE0wVGtTS3hxeDBFTzcyUVVTcXdUcWRPTjN2bm1UdmRBQzA5MTRFank0UFRUOTlXamphZkNMZDVlZ1dGUU8zamhvNWppSzJtZlRndTZkU1BSMUxSZXpjWjhJY3hnaTljSHVT?oc=5
 
-2. **Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF**
-   - Fonte: Opera Mundi
+3. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+   - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT05UYWJlSEx4MHdIVTRpcllHa21RdG9vUWx5bk5EWkNoekpLTmFqVGxDYWsxRVdNWWswTEJHR2gwNkdlbk44TDF1U01XUnVUUUE4VzR3SE4tenRqUXFsQl91Q3JXdzh0RVlkOFRhckZBLXVWNVROVWViakNUbU9oN20wN3BmTGN6dnFjVXBJY2lfT1k0R0pkVHRSZVlHckRhdFRGVkZkdTRDaVdrMXM3R1o1TFE4TS02RDZLbXcydXJoZw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
 
-3. **Governo Trump deporta pai que teve filho levado por agentes em 2018**
+4. **Governo Trump deporta pai que teve filho levado por agentes em 2018**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUFxNUI4SU1nUU9IRkNZVlE0UzlnQTZTaVh4RGhFUHZneWs0QUZJWGhYV2hJQnp4bm5zcWZGU0dlZjlBb0JNNzJZZ2ZIX0VQZmJ6alh3NE4xUVRwTTBnMkZjZEZ2RXlldUg0V3RQRi1FMUlGZS1fR01VdkhaRGhLZFZaS3AxUV9Tem90TURuVnAxWEFPeFl1dlZGU0E0eW9VMGtheFpETzdrV3lNVlNmRQ?oc=5
-
-4. **Sob Trump, detenção de grávidas pelo ICE cresce 1.320%**
-   - Fonte: Vermelho
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOZy1ncU5FRWI5QlNkYVNYTGFaZk1jNFdjSDNMM2RFV0hJX1ZlcEF3SDRuX1p5eW5MVzF6Q0VoUVZQbDdxb3hINjRTNERueVhKY21sUVkxcFhCQ0F6VUttSlhManVBUTRPTjY0MXVUZ0ttM3l1bjBiOE15MXZmb2ZEN0Iwdk9zUjl0T01kUkdBSVA5bTVkQ3NXTDM0RVdVZw?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 - **Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'**
   - Fonte: BBC
   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HcHFNMWpqTF9wR3JIMUtQQ04tOEVIdnRLU2hfUUhQS3lYMmtqVTJaSG56UGRIZzU0OTQyaFA5cDBCczJUTEx5MGhHTTBKcDFrSDlQM1FWWUt1OExvZkNfWGotONIBaEFVX3lxTE0wVGtTS3hxeDBFTzcyUVVTcXdUcWRPTjN2bm1UdmRBQzA5MTRFank0UFRUOTlXamphZkNMZDVlZ1dGUU8zamhvNWppSzJtZlRndTZkU1BSMUxSZXpjWjhJY3hnaTljSHVT?oc=5
-- **Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT05UYWJlSEx4MHdIVTRpcllHa21RdG9vUWx5bk5EWkNoekpLTmFqVGxDYWsxRVdNWWswTEJHR2gwNkdlbk44TDF1U01XUnVUUUE4VzR3SE4tenRqUXFsQl91Q3JXdzh0RVlkOFRhckZBLXVWNVROVWViakNUbU9oN20wN3BmTGN6dnFjVXBJY2lfT1k0R0pkVHRSZVlHckRhdFRGVkZkdTRDaVdrMXM3R1o1TFE4TS02RDZLbXcydXJoZw?oc=5
 
 ### USCIS
 
@@ -61,7 +61,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3NpdWNIM2EzWnBaeWxaX2ZYM291NVczTFhDQmtxMU5tc05saWRYUjktZnB1aGJSVS01NWRWMEF3al9tbnZXUFJVLVR4YW15aUVsUXMtTlhZWUxrSGNhYTNxUkk2T2dBcGQ5TldwQmRNdzYzQ1hsSG9HQ1JUR29QeTFGdEFYd2pERl9FSFJVSHkzZVExVHN4OUhnMFFlZjlnXzRxZ0p3VGNrU0xqVDRjZ3VsUHR4VEswNl9RdlZSSk1kaGczZFl5cDBn?oc=5
 - **Imigrantes terão 10 dias para comunicar mudança de endereço ao USCIS; descumprimento pode levar à deportação**
-  - Fonte: Jornal Nossa Gente
+  - Fonte: nossagente.net
   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGxBNDdiUGNvRzBsaW1LSTVBQUllNTYxSXd1ZnZLRmFMcjhydTU1aG12a0N5SFFCWEw1ck9PQXFwZ1VfN3pzSlZsZ3lDNG1FSXVFSXo2LU5NaXk3Qi1halNZMXBSbDNQbmNXSFo0ZHZ1VFUzWk5tbHExTFozN3E4WFZuYlc4ME5nZ3ZMcnE5REFUbkVGS2pwdklmdmZUTE5PZEx0a2haTHFfRFlRN19HMkFETzRfNy04WkQ3T2NlTWtaR2xYOGtWLXBSZ21JUFZf?oc=5
 
 ### green card
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
+- **Waiver: seu histórico imigratório negativo nos EUA ainda pode ter um caminho legal**
+  - Fonte: Rota Jurídica
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0M5Z0ZGV2dDaXJWSER3MzNoZnlDZDJYVWFDRWNNeVJpSUd2V0xFRkxWNG90NDZDeDNSc05XX0FoN2M1NHZWY3I4czRLa1RfUTVlVjA0REl0ckZqQllWSF9qSXhGZG00M0R4MDdXemlCcGRTaUxzTTNpc3Z4V0lyT1RENjl4MXlfRTlMamxiUmJNTmRZZGRzUFZiREFVaWZUdDk3emZPSGxzd0VXX2FiLUtQU21kVTJaNVMxVEFVZ0U?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE9RN1Fxdmk2R2VHTExkY2xzR0doa0lSMGdzSXB6SXlZLTlJeXFLS3lCNUNkSkwzLTc2RU5EVHpDNnQzNElhMVEtS3VzaThvTzN2SGU5X2lRYTNRWkk4bzJuanpkTlNqY0hRRVhPd2E4TGxTQktBNXpmZdIBhwFBVV95cUxNbldMWGJCVXdPdER4UFhhMTlPUXpaREg0MkZwZ3RmSXl4S0FkdGI3RHl4cENuWGJEQWpQdnlVSVJsYzdTalVELWRNaTFmSjNOYmtBZ05pN2l0UGgxRUFUYUlkcnFpX01TR1pNaUlQSzI5NHhxUWNLZ2JNZDZqQnVlUk42c1ItZHM?oc=5
-- **Brasil critica possível novo tarifaço dos EUA e diz que não cederá**
+- **Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil**
   - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1NkSTNWVDVFY0s2Z1RDRnhrZUVmdzlOMjhkVXdNWWtCRXU0MWZuM3BSRmRDTjFldWk3Q2QwcnpoQ1BOOExJYTZQbWp5S0t4UXVud01ha0NZSHRBbzVjTUZPbW5BR25NZXpONl9TdmF5bHpxakxBS3BBcTVZN2twMDExb1MzdXZXNl85eTBxREVyMEo4eTRDXzdWUWhsSDVldmdBbFNPRHlwLXZUekFxOEpuN3BxSXZ5dkZoQ1VIS1R2dw?oc=5
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0NDSEFpRjkwaFJrS1ZlNXRmNjd6UXRQU1RUTk90aEQwZDU2NUdyTXdxcHdJTVBwaEZKRUF3ZmNKcFBVMlN1TXhTY0NpcHZ3MEREZUF0Vkt1c2ZKdmJ1SXlnY0FUYVhlVWx6b0t1NVM5ZXl2cGNhNVY1bkEtWkEzdUZGTzJqWGZRRUtPSFdtbThsNlZRaFhuU0JLc2Z1LUFreVBGSW9DZ1FFZGVQQVVnRE4yUk0yZzYwd3NR?oc=5
+- **Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzhZQWdjb1JLbnF2bUhIU2t4bi1EcDYzZzloZ21iSF8xeEM4eTVIc3hpMmt4MnpSbnFLeEt3Ti1BeTJSNldXQldZcnRJbmFmNkdQRVhQc0pKR1hLVTlnaDNJWE1UbnZIVVBqV1hTak9CYkZpMnlGSk1UcWg5OURBTlQtNk9ueFhfQmdLRll6SERVUWRfbEJnc0JoN1BJMVNPTXJocGx5QU0waEF6M2VYQ0MtUXBCWFJ6bTNUYTJ1bklKVjAyZThfZkVkSXdTRk4wZ1VWTWs2VmstR3R2LUlOczZ1Ni04alNtNE5jaHpzTdIB_gFBVV95cUxQR2JlM1BDQVU1YVcyWjlEM0xjTTBmRWtUV2tyYXpSSGlCdHJ2WThwSzZ0OHZCNzhrSGI0ZE5oTHBrektLRXhrbnJfQWhxTVBXb0ZQcUR1SlkwbkctUG9vaEl0c2lNNE5OMHNnOEFpQ2FReEFrbmNZZTE4TXNJVnpDWmRaNGZHaTAxT2J3bERtOU45RUNIbThEQjZqd0s2ZVdsZmRZd2Q0WDNTYjhCekV1NHdmR3RIMGVGT3ctOVkyXzd4WU9PTW92ckhnNnlOMFlJYjFlRGFXamlnejM2NFlsNDM4WjgtNzAweVpUaE1Ka3BtU29LbnExWElRSmZIZw?oc=5
 
 ### asilo nos EUA
 
@@ -102,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
-- **Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFBFYmxOR0tOTFczS3hocWFid001SXE1VklSa24tc2szdTZpUFAzQ183SmNjTHpDLWFReTZNMllydUZ1NlJldFhUbEo5QTZPVnpiaUhtWHZzZjZ4QzJZWDRTQ1M3akYtS2E4dGFLay13Y3hRSFVVNDM5aEpxel9kVmJqNEh6M21GYUFWTnRtbVMzN1RrQ2gwUHF3Yk5NOUN4bFNtSjdGR2Z4NGRzREtaeUxLZUJNcUVHV1FB?oc=5
 - **Brasileiro detido pelo ICE na Califórnia é deportado após mais de 100 dias preso**
   - Fonte: AcheiUSA
   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkpUSzRvWWN1bHUzMC1MeTYzQ2dTSlRSVHN4WmhGUUxMSy1CMHExblFmSVFSQXljQTlpUG5ucVBnQUlITlNFNGN0WWFXeGZnYWxLaEd2TXpURTIzUl96WlZLcEpnOTdoZ2Y5ZmdacmtyX3pIV2ZvYmRWLUl1eHBFWUZ1WERBSXMxZWdUaGtpRC1VQV80WXFtbHBtSWk1Y1R5VS13UGQzbUxQNWJUdEZTNGFyaWpvZ0JQaWFKZ0lR?oc=5
+- **Prisões de mulheres grávidas realizadas pelo ICE aumentaram 1.320% nos EUA**
+  - Fonte: Opera Mundi
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFBFYmxOR0tOTFczS3hocWFid001SXE1VklSa24tc2szdTZpUFAzQ183SmNjTHpDLWFReTZNMllydUZ1NlJldFhUbEo5QTZPVnpiaUhtWHZzZjZ4QzJZWDRTQ1M3akYtS2E4dGFLay13Y3hRSFVVNDM5aEpxel9kVmJqNEh6M21GYUFWTnRtbVMzN1RrQ2gwUHF3Yk5NOUN4bFNtSjdGR2Z4NGRzREtaeUxLZUJNcUVHV1FB?oc=5
 
 
 ## Termos monitorados
