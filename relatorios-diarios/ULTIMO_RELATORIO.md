@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-13 02:32 EST
+Gerado em: 2026-12-13 08:23 EST
 
-Arquivo original: `2026-12-13-02-32-tendencias-imigracao.md`
+Arquivo original: `2026-12-13-08-23-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2lVR09BMlo4R0J1Y05mV3VSZzBIZVV1akQ0YnY4YUEwVVp0bi0zVTBMVjZTQ2E0a3k3M2p3MXBxNEVabGRhUHV1YVZFYVEzWkpMSE1TUlhNU3NFSTJZZVdxQUNUMkh5M1RxcTgtT3o3UERkTkV3VGdkOFA3TXdtX0RWZC1Oa19hZjZfMElpTElrbWJGWGVjb0FvM2wzMERQcXNydzlxY0s5NGpQR2gzcmVlaHdZTGVxbHFJZQ?oc=5
 
-2. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
+2. **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+   - Fonte: Instagram
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
+
+3. **Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF**
+   - Fonte: Opera Mundi
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT05UYWJlSEx4MHdIVTRpcllHa21RdG9vUWx5bk5EWkNoekpLTmFqVGxDYWsxRVdNWWswTEJHR2gwNkdlbk44TDF1U01XUnVUUUE4VzR3SE4tenRqUXFsQl91Q3JXdzh0RVlkOFRhckZBLXVWNVROVWViakNUbU9oN20wN3BmTGN6dnFjVXBJY2lfT1k0R0pkVHRSZVlHckRhdFRGVkZkdTRDaVdrMXM3R1o1TFE4TS02RDZLbXcydXJoZw?oc=5
+
+4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
    - Fonte: Jornal da Unesp
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
-
-3. **Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'**
-   - Fonte: BBC
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HcHFNMWpqTF9wR3JIMUtQQ04tOEVIdnRLU2hfUUhQS3lYMmtqVTJaSG56UGRIZzU0OTQyaFA5cDBCczJUTEx5MGhHTTBKcDFrSDlQM1FWWUt1OExvZkNfWGotONIBaEFVX3lxTE0wVGtTS3hxeDBFTzcyUVVTcXdUcWRPTjN2bm1UdmRBQzA5MTRFank0UFRUOTlXamphZkNMZDVlZ1dGUU8zamhvNWppSzJtZlRndTZkU1BSMUxSZXpjWjhJY3hnaTljSHVT?oc=5
-
-4. **Crianças imigrantes sem advogado enfrentam processos de deportação sozinhas nos EUA**
-   - Fonte: Folha de S.Paulo
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjU5VC01b0tmNU5pSW9xN0hyTV9BMmZqaTJyRUJMbkNVSFRCMHZodDh2cWs2NXBsY2JVNTVYaWtZanpmbUpoVzNzVExzeUNsTG1HdnZ4MlYyZzBzTGFRT05kVl9PNnB6UU5VSFpKZk5nQlQ3YW5JNDBQa3Nady1PRzNMbEJ0cmZCLWhycnZsV3lXU3VFRkFJLVRZelE1NkJ6U2ZnWjRsRGlBeV9NeDRiRmlMU0dZa2tFM1hHS09JOFd0OXg0V18tVmhBbmVuZw?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **EUA abrem caminho para excluir migrantes ilegais do censo**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2lVR09BMlo4R0J1Y05mV3VSZzBIZVV1akQ0YnY4YUEwVVp0bi0zVTBMVjZTQ2E0a3k3M2p3MXBxNEVabGRhUHV1YVZFYVEzWkpMSE1TUlhNU3NFSTJZZVdxQUNUMkh5M1RxcTgtT3o3UERkTkV3VGdkOFA3TXdtX0RWZC1Oa19hZjZfMElpTElrbWJGWGVjb0FvM2wzMERQcXNydzlxY0s5NGpQR2gzcmVlaHdZTGVxbHFJZQ?oc=5
-- **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
-  - Fonte: Jornal da Unesp
-  - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
+- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 
 ### USCIS
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
 
 ### brasileiros nos Estados Unidos
 
+- **Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0NDSEFpRjkwaFJrS1ZlNXRmNjd6UXRQU1RUTk90aEQwZDU2NUdyTXdxcHdJTVBwaEZKRUF3ZmNKcFBVMlN1TXhTY0NpcHZ3MEREZUF0Vkt1c2ZKdmJ1SXlnY0FUYVhlVWx6b0t1NVM5ZXl2cGNhNVY1bkEtWkEzdUZGTzJqWGZRRUtPSFdtbThsNlZRaFhuU0JLc2Z1LUFreVBGSW9DZ1FFZGVQQVVnRE4yUk0yZzYwd3NR?oc=5
 - **Lula embarca para o G20, nos Estados Unidos, neste domingo (13)**
   - Fonte: CNN Brasil
   - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkhWdmcxV3BIa21LcGVYcTZsbGxxdXZGd1hnM3JmVG5XN1ZRWFo3QmxxRGpFZS03c2NlcWtGZm5GcnRYOGl3TUxVemJ3eVpVemFwZGh5OXkza3FfUW1YeFpsTjdJUzB6akVpQ0hkUzV3U2x3bWVwdHMtell0TW9vaXlTUjNmRWhVdGoxaXdVY1htamdPcUlSLVI1YnBOZzg?oc=5
-- **Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzhZQWdjb1JLbnF2bUhIU2t4bi1EcDYzZzloZ21iSF8xeEM4eTVIc3hpMmt4MnpSbnFLeEt3Ti1BeTJSNldXQldZcnRJbmFmNkdQRVhQc0pKR1hLVTlnaDNJWE1UbnZIVVBqV1hTak9CYkZpMnlGSk1UcWg5OURBTlQtNk9ueFhfQmdLRll6SERVUWRfbEJnc0JoN1BJMVNPTXJocGx5QU0waEF6M2VYQ0MtUXBCWFJ6bTNUYTJ1bklKVjAyZThfZkVkSXdTRk4wZ1VWTWs2VmstR3R2LUlOczZ1Ni04alNtNE5jaHpzTdIB_gFBVV95cUxQR2JlM1BDQVU1YVcyWjlEM0xjTTBmRWtUV2tyYXpSSGlCdHJ2WThwSzZ0OHZCNzhrSGI0ZE5oTHBrektLRXhrbnJfQWhxTVBXb0ZQcUR1SlkwbkctUG9vaEl0c2lNNE5OMHNnOEFpQ2FReEFrbmNZZTE4TXNJVnpDWmRaNGZHaTAxT2J3bERtOU45RUNIbThEQjZqd0s2ZVdsZmRZd2Q0WDNTYjhCekV1NHdmR3RIMGVGT3ctOVkyXzd4WU9PTW92ckhnNnlOMFlJYjFlRGFXamlnejM2NFlsNDM4WjgtNzAweVpUaE1Ka3BtU29LbnExWElRSmZIZw?oc=5
 
 ### asilo nos EUA
 
