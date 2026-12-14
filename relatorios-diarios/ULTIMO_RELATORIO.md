@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-13 22:45 EST
+Gerado em: 2026-12-14 02:49 EST
 
-Arquivo original: `2026-12-13-22-45-tendencias-imigracao.md`
+Arquivo original: `2026-12-14-02-49-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -75,12 +75,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 
 ### brasileiros nos Estados Unidos
 
