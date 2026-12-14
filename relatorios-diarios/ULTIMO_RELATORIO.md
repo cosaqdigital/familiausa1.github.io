@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-14 02:49 EST
+Gerado em: 2026-12-14 08:58 EST
 
-Arquivo original: `2026-12-14-02-49-tendencias-imigracao.md`
+Arquivo original: `2026-12-14-08-58-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,15 +15,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
 
-2. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
+2. **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
+   - Fonte: Gazeta do Povo
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
+
+3. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
-
-3. **Papai Noel do ICE entra em campanha contra imigração ilegal nos EUA**
-   - Fonte: O Antagonista
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOMU9wMmpNZmxHcWpTSVFkdmRWU0Nnd2hmVGZYdjJNZXJzekNlOWFfOHd1T19fckpydlp4a21ONkdvUlhHaXhtSk00STg2QXJEYXltSS1HektaVDV1YktubV9ZR29Da0lUTjQyYmdpaUE3bU5yaElwdC0yT3h1dGN2dXpwbVc0dHJWTlVmYldQb0oyamxIc1ZlUDZRa2wyQWlqa19FaA?oc=5
 
 4. **ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’**
    - Fonte: InfoMoney
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
-- **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
+- **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
+  - Fonte: Gazeta do Povo
+  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
 
 ### USCIS
 
@@ -69,27 +69,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados**
-  - Fonte: VEJA
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVVGdExjMksydVU5Zk0xd294VmRuVmlRNWpXUTRfRUNKNVFMVHlHeUtDNHJTSzlRbmtmZWVYUWR1NENfUmFzaW01WHZUSGNMQUtlOFc5aE84UGdlcHZYU2NGOHJKYlc5ZjRFYWJEZFF3SXc5TGVOVDJabzUxSHZFVDFaS3hnMk5NMG16YlJQWkx2MkF5dVhyUTZDUk9ZS1Y5LWZmYVBxUHdDMjFLaVVWQURXWGE4eGlKRWVEOGtDQUpUYUdzTHR6bGJZQmp5dkVqdXIzX2JaZw?oc=5
+- **Green Card: fila por trabalho trava e EUA alertam para retrocesso**
+  - Fonte: Foco Nacional
+  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2d5N0RzZjVleWZ2N0Zxb1Rub1VqSGQ3R0VabUtjNzBRcFF3SGFsbk5QOG51RkdTY2pGSVRKM19nT0VLU1NsSTN4VWVKdC10aS1CZXQyUDVuS0FtMDhWVld2TzhSQUh6RXNoS0dUZ0RXdVlRTVBJblFHMlp3MlNBcnc4ZTVEbE5Y?oc=5
 
 ### visto americano
 
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
+- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
 
 ### brasileiros nos Estados Unidos
 
+- **Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20**
+  - Fonte: BBC
+  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yYURIV2xDQThBRWo5eGRHT1BLT182WTEteEhJbFNDYjJVcW9QNTc5bFhwa3c1TVpwT1ZkaEVUYWFSeFdJU2VDR2lvVlRHWHNjYlhKVkpRZzVMU0l5TXUzdnkzMNIBaEFVX3lxTE1WT21iY3pKMTRITWw3T3l4bWxTa29fMnFvYjF2Y0lLaFJxZFAzYmxsc1BTSnZjSFVIc3FYSjJpLWRZN3plazJmSF9xNHd6SFpqUU1jRXhjU1JPRVpRTjNIRS1fcnU0Sk1W?oc=5
 - **Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0NDSEFpRjkwaFJrS1ZlNXRmNjd6UXRQU1RUTk90aEQwZDU2NUdyTXdxcHdJTVBwaEZKRUF3ZmNKcFBVMlN1TXhTY0NpcHZ3MEREZUF0Vkt1c2ZKdmJ1SXlnY0FUYVhlVWx6b0t1NVM5ZXl2cGNhNVY1bkEtWkEzdUZGTzJqWGZRRUtPSFdtbThsNlZRaFhuU0JLc2Z1LUFreVBGSW9DZ1FFZGVQQVVnRE4yUk0yZzYwd3NR?oc=5
-- **Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzhZQWdjb1JLbnF2bUhIU2t4bi1EcDYzZzloZ21iSF8xeEM4eTVIc3hpMmt4MnpSbnFLeEt3Ti1BeTJSNldXQldZcnRJbmFmNkdQRVhQc0pKR1hLVTlnaDNJWE1UbnZIVVBqV1hTak9CYkZpMnlGSk1UcWg5OURBTlQtNk9ueFhfQmdLRll6SERVUWRfbEJnc0JoN1BJMVNPTXJocGx5QU0waEF6M2VYQ0MtUXBCWFJ6bTNUYTJ1bklKVjAyZThfZkVkSXdTRk4wZ1VWTWs2VmstR3R2LUlOczZ1Ni04alNtNE5jaHpzTdIB_gFBVV95cUxQR2JlM1BDQVU1YVcyWjlEM0xjTTBmRWtUV2tyYXpSSGlCdHJ2WThwSzZ0OHZCNzhrSGI0ZE5oTHBrektLRXhrbnJfQWhxTVBXb0ZQcUR1SlkwbkctUG9vaEl0c2lNNE5OMHNnOEFpQ2FReEFrbmNZZTE4TXNJVnpDWmRaNGZHaTAxT2J3bERtOU45RUNIbThEQjZqd0s2ZVdsZmRZd2Q0WDNTYjhCekV1NHdmR3RIMGVGT3ctOVkyXzd4WU9PTW92ckhnNnlOMFlJYjFlRGFXamlnejM2NFlsNDM4WjgtNzAweVpUaE1Ka3BtU29LbnExWElRSmZIZw?oc=5
 
 ### asilo nos EUA
 
