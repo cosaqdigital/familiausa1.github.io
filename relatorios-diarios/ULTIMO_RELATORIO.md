@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-13 08:23 EST
+Gerado em: 2026-12-13 22:45 EST
 
-Arquivo original: `2026-12-13-08-23-tendencias-imigracao.md`
+Arquivo original: `2026-12-13-22-45-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **EUA abrem caminho para excluir migrantes ilegais do censo**
-   - Fonte: Agência Brasil
+1. **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
+   - Fonte: G1
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2lVR09BMlo4R0J1Y05mV3VSZzBIZVV1akQ0YnY4YUEwVVp0bi0zVTBMVjZTQ2E0a3k3M2p3MXBxNEVabGRhUHV1YVZFYVEzWkpMSE1TUlhNU3NFSTJZZVdxQUNUMkh5M1RxcTgtT3o3UERkTkV3VGdkOFA3TXdtX0RWZC1Oa19hZjZfMElpTElrbWJGWGVjb0FvM2wzMERQcXNydzlxY0s5NGpQR2gzcmVlaHdZTGVxbHFJZQ?oc=5
+   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
 
-2. **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
-   - Fonte: Instagram
+2. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
+   - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
+   - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
 
-3. **Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF**
-   - Fonte: Opera Mundi
+3. **Papai Noel do ICE entra em campanha contra imigração ilegal nos EUA**
+   - Fonte: O Antagonista
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT05UYWJlSEx4MHdIVTRpcllHa21RdG9vUWx5bk5EWkNoekpLTmFqVGxDYWsxRVdNWWswTEJHR2gwNkdlbk44TDF1U01XUnVUUUE4VzR3SE4tenRqUXFsQl91Q3JXdzh0RVlkOFRhckZBLXVWNVROVWViakNUbU9oN20wN3BmTGN6dnFjVXBJY2lfT1k0R0pkVHRSZVlHckRhdFRGVkZkdTRDaVdrMXM3R1o1TFE4TS02RDZLbXcydXJoZw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOMU9wMmpNZmxHcWpTSVFkdmRWU0Nnd2hmVGZYdjJNZXJzekNlOWFfOHd1T19fckpydlp4a21ONkdvUlhHaXhtSk00STg2QXJEYXltSS1HektaVDV1YktubV9ZR29Da0lUTjQyYmdpaUE3bU5yaElwdC0yT3h1dGN2dXpwbVc0dHJWTlVmYldQb0oyamxIc1ZlUDZRa2wyQWlqa19FaA?oc=5
 
-4. **“Políticas atuais anti-imigração nos EUA são fruto do racismo e da intolerância”, diz responsável pela acusação no caso George Floyd**
-   - Fonte: Jornal da Unesp
+4. **ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’**
+   - Fonte: InfoMoney
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMzAwdzh1Q2pRNFgtazlXUnlpZ1kxM2tDY1NEcFBSLUpkbW05eXE1emhQSXVNdUtwNDhXcC1xcWRwa0pjSnEyXzlmTjEweFFzSGpmZU9TUzZPeDJLMnlWOGJpSEpNSnU0YXRVcmI5VjIzVUlqbXNOWmR5V3NxSDZGU0l6QW9ERmZZdmk5RWhRUml0bmw4YmJjdkNESVktSmRtUUJkeG1NeWdFcmdxODh6NDZjWTQwRzhOWUkzY0lEMEtKdmIzdl9OeXBZUERxNUFXRmpMQmFMVXNubHY5UHM1Z1JFQjl3S0xOVF9Nbkx4Z016TDJPWWF2WQ?oc=5
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnVra2RqbmQtQnRHNEQzanBKM0EtYlE0OXBOelE0R1ozLW5tLWVpNlF1dnRNdlYydkkxVllOaHdNSXQ4SW1Zaks2TXE4ZG80NnBPZ1RnUkJwajVaQ0xacnY2WWU2WGFlMy00emVqeWF4YmxEd0ZBVXJtVWRhNHk4Q0F4UGFsa1NyVHpqQ0JDc29GeU5WU1hBTWk2NU5kdGJFaDN3UjE0RDNmaTFERGVZ0gG0AUFVX3lxTFBhb09WVEozLXMtdk8zWk1wTVFPeGxKRktoRWNIWlBneFpsUnl6QWxZZHVGUGhKNi1Td09pbFg1RndSSEVTTTlvcmFVQ09Sclh0ZDJsVFR4Z2NiUUhPb3dKSU8tQWNEVkhzWkRFbVNob0laNVJKa0J0MmlvNVZDNzBfZE5Uc21yQllJclNtUk9POFp6RnpUM2hUMHNiSWRJOFJObG92bUpPbHpYZm9UdUdhTWg3bA?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **EUA abrem caminho para excluir migrantes ilegais do censo**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2lVR09BMlo4R0J1Y05mV3VSZzBIZVV1akQ0YnY4YUEwVVp0bi0zVTBMVjZTQ2E0a3k3M2p3MXBxNEVabGRhUHV1YVZFYVEzWkpMSE1TUlhNU3NFSTJZZVdxQUNUMkh5M1RxcTgtT3o3UERkTkV3VGdkOFA3TXdtX0RWZC1Oa19hZjZfMElpTElrbWJGWGVjb0FvM2wzMERQcXNydzlxY0s5NGpQR2gzcmVlaHdZTGVxbHFJZQ?oc=5
-- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
-  - Fonte: Instagram
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
+- **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
+- **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
 
 ### USCIS
 
@@ -61,7 +61,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3NpdWNIM2EzWnBaeWxaX2ZYM291NVczTFhDQmtxMU5tc05saWRYUjktZnB1aGJSVS01NWRWMEF3al9tbnZXUFJVLVR4YW15aUVsUXMtTlhZWUxrSGNhYTNxUkk2T2dBcGQ5TldwQmRNdzYzQ1hsSG9HQ1JUR29QeTFGdEFYd2pERl9FSFJVSHkzZVExVHN4OUhnMFFlZjlnXzRxZ0p3VGNrU0xqVDRjZ3VsUHR4VEswNl9RdlZSSk1kaGczZFl5cDBn?oc=5
 - **Imigrantes terão 10 dias para comunicar mudança de endereço ao USCIS; descumprimento pode levar à deportação**
-  - Fonte: nossagente.net
+  - Fonte: Jornal Nossa Gente
   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGxBNDdiUGNvRzBsaW1LSTVBQUllNTYxSXd1ZnZLRmFMcjhydTU1aG12a0N5SFFCWEw1ck9PQXFwZ1VfN3pzSlZsZ3lDNG1FSXVFSXo2LU5NaXk3Qi1halNZMXBSbDNQbmNXSFo0ZHZ1VFUzWk5tbHExTFozN3E4WFZuYlc4ME5nZ3ZMcnE5REFUbkVGS2pwdklmdmZUTE5PZEx0a2haTHFfRFlRN19HMkFETzRfNy04WkQ3T2NlTWtaR2xYOGtWLXBSZ21JUFZf?oc=5
 
 ### green card
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
+- **Uma permanência irregular, uma informação incorreta em um pedido de visto ou até mesmo uma deportação podem impedir o retorno aos Estados Unidos. Mas será que existe uma possibilidade legal de superar essas restrições? Na coluna USA Fácil de ho**
+  - Fonte: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQnVra0E2OTRtX3UwT1JEeG1wUDJiUVJlLUpNaWNtQWc3YkthLVJlMngtYmhDYmlYYjQ5VFozZjI3MkVPSGFtTGVJb3B4SGMtRF9TUVBR?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Visto americano: espera por entrevista chega a cinco meses em São Paulo; veja prazos e como tentar antecipar**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUcxTkVTeVQwcTJ3Yk1DUkg4alBybkE4NXg5VlNWNC1TOVlPRjRuSmh2YWJvLVZHc2RyWVdSRVVnbTlTX2tsRm96RzBCUmY3Z1QxcHIwc0E1Q0VDUHgzRm9EVmdDR1JobFFzZDlxeUduVnBiUnBMLXlFNk9YaVpUa0pUS2ZhZnRVc1I3ODc4dGpEemhjaUNFM2ZXcjdJWjAzemw4cGdYVmljUmdodC1HZ1E5WUtfb2hnNTZpU0tjUDUyMkpTSDBCQ0x6N0dlMHVqMEFpaGY3UUdiNlU1OEdjSE1LZW1QeVFkQzM2MkNaTmpxbHRhemfSAYQCQVVfeXFMT2NBbDZxWmNZZEpXOEVCV2ZJUlhOREoySW1oLWZob3lOZkE4OWd4TVlLcDNBaGh5TDF5RGZEekFTNnpvd3ZNVkY5QnRUdzE2dkFIeHg4VFh5RUJ1WVhwLVluOGw5N3VLYUh4LXZxSEFMX3VSOVNhTzR6bXVNMzd1RE14R0dqTjJ4QS1WQkFteFQ4UFBSUkRxTlYxaTVHZXVPMU4tUDJ0WUZMekRJZjZqYl9tQ0Y2eXVJUER4dEhiY2M5SHVUcDk4RTNITlRoaF9KdDZaU1RGRzNBbWZXVC0wT0ZMSzV3NkxiUW9yWnZfaUdOeFZwNW44bVV2a1ZxN2V3RTEyRkw?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb0NDSEFpRjkwaFJrS1ZlNXRmNjd6UXRQU1RUTk90aEQwZDU2NUdyTXdxcHdJTVBwaEZKRUF3ZmNKcFBVMlN1TXhTY0NpcHZ3MEREZUF0Vkt1c2ZKdmJ1SXlnY0FUYVhlVWx6b0t1NVM5ZXl2cGNhNVY1bkEtWkEzdUZGTzJqWGZRRUtPSFdtbThsNlZRaFhuU0JLc2Z1LUFreVBGSW9DZ1FFZGVQQVVnRE4yUk0yZzYwd3NR?oc=5
-- **Lula embarca para o G20, nos Estados Unidos, neste domingo (13)**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkhWdmcxV3BIa21LcGVYcTZsbGxxdXZGd1hnM3JmVG5XN1ZRWFo3QmxxRGpFZS03c2NlcWtGZm5GcnRYOGl3TUxVemJ3eVpVemFwZGh5OXkza3FfUW1YeFpsTjdJUzB6akVpQ0hkUzV3U2x3bWVwdHMtell0TW9vaXlTUjNmRWhVdGoxaXdVY1htamdPcUlSLVI1YnBOZzg?oc=5
+- **Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMzhZQWdjb1JLbnF2bUhIU2t4bi1EcDYzZzloZ21iSF8xeEM4eTVIc3hpMmt4MnpSbnFLeEt3Ti1BeTJSNldXQldZcnRJbmFmNkdQRVhQc0pKR1hLVTlnaDNJWE1UbnZIVVBqV1hTak9CYkZpMnlGSk1UcWg5OURBTlQtNk9ueFhfQmdLRll6SERVUWRfbEJnc0JoN1BJMVNPTXJocGx5QU0waEF6M2VYQ0MtUXBCWFJ6bTNUYTJ1bklKVjAyZThfZkVkSXdTRk4wZ1VWTWs2VmstR3R2LUlOczZ1Ni04alNtNE5jaHpzTdIB_gFBVV95cUxQR2JlM1BDQVU1YVcyWjlEM0xjTTBmRWtUV2tyYXpSSGlCdHJ2WThwSzZ0OHZCNzhrSGI0ZE5oTHBrektLRXhrbnJfQWhxTVBXb0ZQcUR1SlkwbkctUG9vaEl0c2lNNE5OMHNnOEFpQ2FReEFrbmNZZTE4TXNJVnpDWmRaNGZHaTAxT2J3bERtOU45RUNIbThEQjZqd0s2ZVdsZmRZd2Q0WDNTYjhCekV1NHdmR3RIMGVGT3ctOVkyXzd4WU9PTW92ckhnNnlOMFlJYjFlRGFXamlnejM2NFlsNDM4WjgtNzAweVpUaE1Ka3BtU29LbnExWElRSmZIZw?oc=5
 
 ### asilo nos EUA
 
@@ -105,9 +105,6 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Memorando dá ao ICE prioridade para investigar disparos de próprios agentes nos EUA**
   - Fonte: Opera Mundi
   - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3pyVTBfdmJIcnNULUlIbkVnM01ZNTZQcndNcEFaNktMUVJnNzRQeS01UlVIRDRNRHVmWURDd3VMbGFjNml6aTI0WktHclBidjBWRXBQTjAwc0NKa1B6eHdIeXNfME9XRTRKRjRUWFpMd1NXWjYwWU5zZDdxWGhoNURacUJ1NmtKMGNWSVJydVBwbFlrbEpBTDVWSlBmOG9ELU82VnE0VzdjWmNUdlFwaEJ2SQ?oc=5
-- **Brasileiro detido pelo ICE na Califórnia é deportado após mais de 100 dias preso**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdkpUSzRvWWN1bHUzMC1MeTYzQ2dTSlRSVHN4WmhGUUxMSy1CMHExblFmSVFSQXljQTlpUG5ucVBnQUlITlNFNGN0WWFXeGZnYWxLaEd2TXpURTIzUl96WlZLcEpnOTdoZ2Y5ZmdacmtyX3pIV2ZvYmRWLUl1eHBFWUZ1WERBSXMxZWdUaGtpRC1VQV80WXFtbHBtSWk1Y1R5VS13UGQzbUxQNWJUdEZTNGFyaWpvZ0JQaWFKZ0lR?oc=5
 
 
 ## Termos monitorados
