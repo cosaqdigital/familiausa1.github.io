@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-15 05:03 EST
+Gerado em: 2026-12-15 08:53 EST
 
-Arquivo original: `2026-12-15-05-03-tendencias-imigracao.md`
+Arquivo original: `2026-12-15-08-53-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Brasileiros poderão enfrentar mais dificuldades para conseguir visto americano após nova ordem assinada por Trump**
-  - Fonte: Brazilian Times
-  - Link: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREpGVV9CbXdoTlIzcDVtcDVjX3ZuUnlITktWYjF5ZHZCemNkLUdjY3ZqNUV1OWJMdmpxanV6ZFhER0VZT1Z5a2JjTVY3TW1GQmNqWTFwM3VNM1V5ak1nM3VwaUljTFlsaE1uYUZ4ZHJyRTBXcFNwU3hvOHdGdWYtcmZmSXl3OVJQUXpjenNkS0VrR0JZT1NfUnRpazU0V0w3MS1udXlaRUR5NVE5THdGYVpSeFg4QUZRRkhTZVE3WE03UjBIQXdVenlwVmdtMWpvTkY2enN2VFZiVkxyRWhoZmFnTTBENHRWZkRGNUZVcXJneHM0?oc=5
+- **Trump amplia análise de condutas e opiniões de estrangeiros em pedidos de visto**
+  - Fonte: Jornal Nossa Gente
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXRIRG54TU5HSG5RMzRZODZBM2U3VERhaElwM0ZfTUdjR0trNDJaTE9yb2ZTMmhiZUJzR2xxU1VoamdzS3N2RW1ZbktmVXBDZTNvYXIwYzVCc09PT1BlRzhjN29CeGFCUzZyakxpMTNXT25rZWRrYW56bnR4eThrMEhuMTZFRWdrZUpSb01YUG90YV94LTV1M3pBMXppUHg3aG9tTmtrVjFsNXc?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
+- **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
 - **Brasil é Top 3 mercado overseas de turistas para os EUA em setembro**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTFNtTEVWTEZoNjNRcmhhUVE3LXliTmtxYWZsSFlnTmxuejlTeTZnTHFXOUVCQVBRV2UzUF9MUE5TOUhZOURneDBPakx0T2ZvcWY0RWdqWlFKeVNIVWZ1U2x5NnZzU3oydU5vNGlIcnFmZ1MyeXBvWm5BNXRPam5UTHBQTG05TUJxSWpKcHdiMXZuNUwteDRNQXZCa1QtUzV2bHVUSnJOd2hiZkQ1dWlKV2VfUklPdkk3QXBqdFFrbW9obmpXSmZ2SnNRZm5xX044dW9oZGF0WWt0SWlGMjhYZ0xkSQ?oc=5
-- **Trump não disse que Brasil vai receber ‘presentão’ após Ano Novo**
-  - Fonte: Aos Fatos
-  - Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE5vRzA3UHZlaWtFSEE2Q0daZXF2Snpmdk84NU41RlYxTEZTRE5PYUlqNUZIYkhuTGh5Y1o1aW01bW9UaTlaM2k2MV9xeGVrbjRERWNaUnNVS3JBckhlRjFMb3pUamkyX1lyMDBIVndycGttanZr?oc=5
 
 ### asilo nos EUA
 
