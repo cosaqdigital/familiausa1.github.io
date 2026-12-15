@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-15 08:53 EST
+Gerado em: 2026-12-15 14:29 EST
 
-Arquivo original: `2026-12-15-08-53-tendencias-imigracao.md`
+Arquivo original: `2026-12-15-14-29-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
+1. **Agentes relatam detenções de imigrantes com aval por emoji nos EUA**
+   - Fonte: UOL Notícias
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2pRb3FQSGJJTjVxaTZPMFg2MzVwWmVYQ3c0djI3N1NrcUl0NldLbkxVSFlBYTU3bDFkdFppQlNSTmkxNmRaNGhacmhDbFVKWVNNanBiZ0NXeHB1cEF0UFN3VDc1Y0FZVUl1QkxvOExjN25NNWJuZHFmMi1RZ2xtZm4zSE94eXd4SlpaV1UwUEZuZE01cGZRZU5MMnJIUFJEOS1jdG5MaFY2WVNtQVdPZ2pGZ1dhMmNPQ0l2YXdiMUx2VkNwNGhDZWZkcnNlM280Q0hiUWRTdTk?oc=5
+
+2. **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
 
-2. **ICE usa Papai Noel de IA para pressionar imigrantes**
+3. **ICE usa Papai Noel de IA para pressionar imigrantes**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjJnbF9LNW9JMFhUdFF6OEJqX1NpN1YzN0kydVhiRG53VlNscW9xc1IwWEhzV21nTU1JejVpYU5EWU43UHlXN3pKZ0NKNTl6cmRjR3hfTElIbkRRSEZHS3ZKSWlKaGZiYlJidzRsQW5IbXdUTWF0bzVmcldqc01janAzRVU4TmdUYkxOS1M5amxpMXFzWEtLQ1NnUWJSTTBWWlBZ?oc=5
 
-3. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
+4. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
-
-4. **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
-   - Fonte: Gazeta do Povo
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -48,21 +48,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Agentes relatam detenções de imigrantes com aval por emoji nos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2pRb3FQSGJJTjVxaTZPMFg2MzVwWmVYQ3c0djI3N1NrcUl0NldLbkxVSFlBYTU3bDFkdFppQlNSTmkxNmRaNGhacmhDbFVKWVNNanBiZ0NXeHB1cEF0UFN3VDc1Y0FZVUl1QkxvOExjN25NNWJuZHFmMi1RZ2xtZm4zSE94eXd4SlpaV1UwUEZuZE01cGZRZU5MMnJIUFJEOS1jdG5MaFY2WVNtQVdPZ2pGZ1dhMmNPQ0l2YXdiMUx2VkNwNGhDZWZkcnNlM280Q0hiUWRTdTk?oc=5
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
-- **ICE usa Papai Noel de IA para pressionar imigrantes**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjJnbF9LNW9JMFhUdFF6OEJqX1NpN1YzN0kydVhiRG53VlNscW9xc1IwWEhzV21nTU1JejVpYU5EWU43UHlXN3pKZ0NKNTl6cmRjR3hfTElIbkRRSEZHS3ZKSWlKaGZiYlJidzRsQW5IbXdUTWF0bzVmcldqc01janAzRVU4TmdUYkxOS1M5amxpMXFzWEtLQ1NnUWJSTTBWWlBZ?oc=5
 
 ### USCIS
 
 - **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3NpdWNIM2EzWnBaeWxaX2ZYM291NVczTFhDQmtxMU5tc05saWRYUjktZnB1aGJSVS01NWRWMEF3al9tbnZXUFJVLVR4YW15aUVsUXMtTlhZWUxrSGNhYTNxUkk2T2dBcGQ5TldwQmRNdzYzQ1hsSG9HQ1JUR29QeTFGdEFYd2pERl9FSFJVSHkzZVExVHN4OUhnMFFlZjlnXzRxZ0p3VGNrU0xqVDRjZ3VsUHR4VEswNl9RdlZSSk1kaGczZFl5cDBn?oc=5
-- **Imigrantes terão 10 dias para comunicar mudança de endereço ao USCIS; descumprimento pode levar à deportação**
-  - Fonte: Jornal Nossa Gente
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGxBNDdiUGNvRzBsaW1LSTVBQUllNTYxSXd1ZnZLRmFMcjhydTU1aG12a0N5SFFCWEw1ck9PQXFwZ1VfN3pzSlZsZ3lDNG1FSXVFSXo2LU5NaXk3Qi1halNZMXBSbDNQbmNXSFo0ZHZ1VFUzWk5tbHExTFozN3E4WFZuYlc4ME5nZ3ZMcnE5REFUbkVGS2pwdklmdmZUTE5PZEx0a2haTHFfRFlRN19HMkFETzRfNy04WkQ3T2NlTWtaR2xYOGtWLXBSZ21JUFZf?oc=5
+- **Do papel ao digital: USCIS exige e-filing obrigatório**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
 
 ### green card
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Trump amplia análise de condutas e opiniões de estrangeiros em pedidos de visto**
-  - Fonte: Jornal Nossa Gente
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXRIRG54TU5HSG5RMzRZODZBM2U3VERhaElwM0ZfTUdjR0trNDJaTE9yb2ZTMmhiZUJzR2xxU1VoamdzS3N2RW1ZbktmVXBDZTNvYXIwYzVCc09PT1BlRzhjN29CeGFCUzZyakxpMTNXT25rZWRrYW56bnR4eThrMEhuMTZFRWdrZUpSb01YUG90YV94LTV1M3pBMXppUHg3aG9tTmtrVjFsNXc?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Trump amplia análise de condutas e opiniões de estrangeiros em pedidos de visto**
+  - Fonte: Jornal Nossa Gente
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXRIRG54TU5HSG5RMzRZODZBM2U3VERhaElwM0ZfTUdjR0trNDJaTE9yb2ZTMmhiZUJzR2xxU1VoamdzS3N2RW1ZbktmVXBDZTNvYXIwYzVCc09PT1BlRzhjN29CeGFCUzZyakxpMTNXT25rZWRrYW56bnR4eThrMEhuMTZFRWdrZUpSb01YUG90YV94LTV1M3pBMXppUHg3aG9tTmtrVjFsNXc?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
-- **Brasil é Top 3 mercado overseas de turistas para os EUA em setembro**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTFNtTEVWTEZoNjNRcmhhUVE3LXliTmtxYWZsSFlnTmxuejlTeTZnTHFXOUVCQVBRV2UzUF9MUE5TOUhZOURneDBPakx0T2ZvcWY0RWdqWlFKeVNIVWZ1U2x5NnZzU3oydU5vNGlIcnFmZ1MyeXBvWm5BNXRPam5UTHBQTG05TUJxSWpKcHdiMXZuNUwteDRNQXZCa1QtUzV2bHVUSnJOd2hiZkQ1dWlKV2VfUklPdkk3QXBqdFFrbW9obmpXSmZ2SnNRZm5xX044dW9oZGF0WWt0SWlGMjhYZ0xkSQ?oc=5
+- **Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump: 'Não estamos apenas chorando pelo que perdemos'**
+  - Fonte: BBC
+  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3dnZEt5Ql9YLUx4ODhDLXI4X28xVXRPZXgyNWVUWG15VkJTTHd3TlNOa0dNR0tPQ2JzMGtIX2h3d1F2QURaWGcwSWpBVmM3M0pKcWI5RXBreFZqTHZCcW4yMNIBaEFVX3lxTFBrdG5VLW5mUnpSaFRraTVEdUNiZEVGMXJ2d2F0c0oyTTQ0MzUzVjRDSE9XbXBublJOX1dKZHN6ZWI4d3Z0c3Rhc3V3cjRqWXZTMmRQWGd1aU54dm90VGlSSzRNTmNxeDc1?oc=5
+- **Análise: Brasil e EUA disputam o futuro da energia no G20**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHdZbGw5YWJudzdJeWg0SklhM2NXd3RXT3oybUtNdmV3aEFfN1ZPU0RUNVNTOGlnZVBTcXRSM1RqcFktYWJYN0xFNEtOa191UEg5WUo5Q2lib0RVbUliLTliMDV5UTBYLXZOSDVORDcyNE1uY3Nld0sxWU1NVnYxWGw5MnJ2Sl9MaFJwSTR3Y3FITlBSOG1zWWszRzR6d2FlNXhIWHI2c01UYzBKS1lCQ3B5WkVtZUpHVU1lY29QbTgwc1BqRF92ZS1sVHlVdTg?oc=5
 
 ### asilo nos EUA
 
@@ -102,9 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
-- **ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’**
-  - Fonte: InfoMoney
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnVra2RqbmQtQnRHNEQzanBKM0EtYlE0OXBOelE0R1ozLW5tLWVpNlF1dnRNdlYydkkxVllOaHdNSXQ4SW1Zaks2TXE4ZG80NnBPZ1RnUkJwajVaQ0xacnY2WWU2WGFlMy00emVqeWF4YmxEd0ZBVXJtVWRhNHk4Q0F4UGFsa1NyVHpqQ0JDc29GeU5WU1hBTWk2NU5kdGJFaDN3UjE0RDNmaTFERGVZ0gG0AUFVX3lxTFBhb09WVEozLXMtdk8zWk1wTVFPeGxKRktoRWNIWlBneFpsUnl6QWxZZHVGUGhKNi1Td09pbFg1RndSSEVTTTlvcmFVQ09Sclh0ZDJsVFR4Z2NiUUhPb3dKSU8tQWNEVkhzWkRFbVNob0laNVJKa0J0MmlvNVZDNzBfZE5Uc21yQllJclNtUk9POFp6RnpUM2hUMHNiSWRJOFJObG92bUpPbHpYZm9UdUdhTWg3bA?oc=5
+- **Cidades da Flórida discutem encerrar acordos de cooperação com o ICE**
+  - Fonte: AcheiUSA
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjRReWNtVDVKZGhuRW5uYmY0Nlc4ekk5dzNoTFZ2SGJ5WXVpd3ViWTc1MmNvYUxObnNKZC1MRHRRbDJTSkppZ1A1d3ptQUxtUkFYOE9wNm11am5WODhaQVVwVGtPQlpCV1ozdTZITUNEWWZmN3plRTdHSWpJaXFkTUM0UmNwTU4xbi1GM0ZGeXEyb1JGZW9WNnVlYll0MXRHSlJWZDdGMExNbHc?oc=5
+- **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
+  - Fonte: Gazeta do Povo
+  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
 
 
 ## Termos monitorados
