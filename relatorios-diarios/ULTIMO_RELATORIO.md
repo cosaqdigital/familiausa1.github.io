@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-15 14:29 EST
+Gerado em: 2026-12-16 00:56 EST
 
-Arquivo original: `2026-12-15-14-29-tendencias-imigracao.md`
+Arquivo original: `2026-12-16-00-56-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -25,10 +25,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjJnbF9LNW9JMFhUdFF6OEJqX1NpN1YzN0kydVhiRG53VlNscW9xc1IwWEhzV21nTU1JejVpYU5EWU43UHlXN3pKZ0NKNTl6cmRjR3hfTElIbkRRSEZHS3ZKSWlKaGZiYlJidzRsQW5IbXdUTWF0bzVmcldqc01janAzRVU4TmdUYkxOS1M5amxpMXFzWEtLQ1NnUWJSTTBWWlBZ?oc=5
 
-4. **EUA usam imagem de "Papai Noel do ICE" para ameaçar imigrantes irregulares**
-   - Fonte: CNN Brasil
+4. **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
+   - Fonte: Gazeta do Povo
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXFfYTBmZTZHSHVFV21sQVItVkx3aG9SYzdZdHp6ejF1eUZxRFlYOXBqUWdmRTdOZGNCRG1QTFkyOEVIdkFFUWNhZXBtWUN1THVsSVdla2VmOERtZW5famVFV0J0S1dwUEQwR29wWWtsZkZmQUpad2ZWd0VueUdDZ3pvYUl1UGFPZEF2Mld1QTh5M1lhdEtOeEozaHRzSHgybjZpZ2o3dXpvSDV3ZDlZemVnd2hkMUk?oc=5
+   - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -78,36 +78,36 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Trump amplia análise de condutas e opiniões de estrangeiros em pedidos de visto**
-  - Fonte: Jornal Nossa Gente
-  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXRIRG54TU5HSG5RMzRZODZBM2U3VERhaElwM0ZfTUdjR0trNDJaTE9yb2ZTMmhiZUJzR2xxU1VoamdzS3N2RW1ZbktmVXBDZTNvYXIwYzVCc09PT1BlRzhjN29CeGFCUzZyakxpMTNXT25rZWRrYW56bnR4eThrMEhuMTZFRWdrZUpSb01YUG90YV94LTV1M3pBMXppUHg3aG9tTmtrVjFsNXc?oc=5
+- **Brasileiros poderão enfrentar mais dificuldades para conseguir visto americano após nova ordem assinada por Trump**
+  - Fonte: Brazilian Times
+  - Link: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREpGVV9CbXdoTlIzcDVtcDVjX3ZuUnlITktWYjF5ZHZCemNkLUdjY3ZqNUV1OWJMdmpxanV6ZFhER0VZT1Z5a2JjTVY3TW1GQmNqWTFwM3VNM1V5ak1nM3VwaUljTFlsaE1uYUZ4ZHJyRTBXcFNwU3hvOHdGdWYtcmZmSXl3OVJQUXpjenNkS0VrR0JZT1NfUnRpazU0V0w3MS1udXlaRUR5NVE5THdGYVpSeFg4QUZRRkhTZVE3WE03UjBIQXdVenlwVmdtMWpvTkY2enN2VFZiVkxyRWhoZmFnTTBENHRWZkRGNUZVcXJneHM0?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump: 'Não estamos apenas chorando pelo que perdemos'**
-  - Fonte: BBC
-  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3dnZEt5Ql9YLUx4ODhDLXI4X28xVXRPZXgyNWVUWG15VkJTTHd3TlNOa0dNR0tPQ2JzMGtIX2h3d1F2QURaWGcwSWpBVmM3M0pKcWI5RXBreFZqTHZCcW4yMNIBaEFVX3lxTFBrdG5VLW5mUnpSaFRraTVEdUNiZEVGMXJ2d2F0c0oyTTQ0MzUzVjRDSE9XbXBublJOX1dKZHN6ZWI4d3Z0c3Rhc3V3cjRqWXZTMmRQWGd1aU54dm90VGlSSzRNTmNxeDc1?oc=5
-- **Análise: Brasil e EUA disputam o futuro da energia no G20**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHdZbGw5YWJudzdJeWg0SklhM2NXd3RXT3oybUtNdmV3aEFfN1ZPU0RUNVNTOGlnZVBTcXRSM1RqcFktYWJYN0xFNEtOa191UEg5WUo5Q2lib0RVbUliLTliMDV5UTBYLXZOSDVORDcyNE1uY3Nld0sxWU1NVnYxWGw5MnJ2Sl9MaFJwSTR3Y3FITlBSOG1zWWszRzR6d2FlNXhIWHI2c01UYzBKS1lCQ3B5WkVtZUpHVU1lY29QbTgwc1BqRF92ZS1sVHlVdTg?oc=5
+- **Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEloUTdTTWFDM0UtWGVlUl9SeU9sakVZZUI3ODBLcVZRSjFrUjBmZkJlTHI3Y3Q3Qk83MDd2UlUzXzU4Q1FzRGNaMy1ETmVGck5ZSHlqcEhadzNRUVRFX1lmbXZTVEt0U0RmcXBIeG9BSUFnNnM4NFZqZjgxdTJEOWNKMFpPTmY2U1B2X1dvU3gyLTNpME5uTTZLM2F0dmg3QjlPMGcwSkpoSDN5VTNqTUhwd2xveHRGbEdWMjNRTmxUQzhNUm1pMTBlVGs?oc=5
+- **Brasil não assina declaração do G20 e diz que governo Trump omitiu 'temas relevantes'**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGpsMmo1aVdjckVINEVBbXp3UnREb0cwbVJKRXhQSDU1ZGtfdXVkYi0ybDFqcWxHdnV0VTBWYXdtdlNuUkdzRmpyY0ozVFFNWE5PQ0NTSTZCOTBLcGNsTDJvS25kZjdacnJoODlKWG9uOHAyYVNtNlREaUZrbS10TUwwSGI3dXRxVE5aVERVa01XWFdqQUHSAaQBQVVfeXFMTlFyeENUN2lkRHhPcGQ5NEo0WGZ2QlRsbnR6TFkzMXRVV2h0NXYyX0dIZUZVS0h5NFNmdUFmNGdrZ1N3NVp5aG9PWTRFZ0lNUEk4ZUpEMzBWWjA0U3poN1cxem95WFpKeW5lRldBMlF1QUEwWXlfaS1FNU1WdWltN09kREQ3MmVvSHgzQ1AwYlVVcEhsbjRwelRlcm8tQWs4LW84M1M?oc=5
 
 ### asilo nos EUA
 
+- **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
 - **Taxa de rejeição de pedidos de asilo nos EUA chega a 94%**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxPM29iRFJyNnRSTlhQTEVmWF9KVVBkenJ1VHBEeEtzWlhDLXpWQlBwU05DeVEybV8xV3NEMDJMS0VwTEk3RDZhYXVldGhDZ0FETDZEcFdSdmFIS2I2Q3U5bjJOTWFlYXZjRTNIX255cWduWV9DdVRBQnlJdFVkS0RGRVV6Um95dXBuX21UOTNTcWc4Yl9sRXBCZ1JCNlRfRWVPMnRCdHZYUEJkalh3eWJsNVlB?oc=5
-- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
 
 ### ICE immigration
 
+- **Agente do ICE que matou manifestante em Minneapolis é formalmente acusado de homicídio**
+  - Fonte: Folha de S.Paulo
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXpfV2pzeFdNdktKUHNkRDNZTE1xWktxdUdpMHlKaGM4SzMzT3JIaXNHOVVGMWx3d09IUVpHLTRpOUFJd1h3Rno5YWVsa1FyTzFNWG1qeDVpaFlsOW5XN0llajdkQ3ZoWktFMkJMX2JCVDJELTdfQ3RfTXAyMGhsSGdyaWRpdU4yLU42TlFyZi1TX21YZC1ySE1UQm85NFFIenp1bXJieC0yOUI4Z0N1S2RFeW1acS02OG5SWTRDMkNNb1hQandmczNPV0pYZG1QakE?oc=5
 - **Cidades da Flórida discutem encerrar acordos de cooperação com o ICE**
   - Fonte: AcheiUSA
   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjRReWNtVDVKZGhuRW5uYmY0Nlc4ekk5dzNoTFZ2SGJ5WXVpd3ViWTc1MmNvYUxObnNKZC1MRHRRbDJTSkppZ1A1d3ptQUxtUkFYOE9wNm11am5WODhaQVVwVGtPQlpCV1ozdTZITUNEWWZmN3plRTdHSWpJaXFkTUM0UmNwTU4xbi1GM0ZGeXEyb1JGZW9WNnVlYll0MXRHSlJWZDdGMExNbHc?oc=5
-- **Governo Trump alerta imigrantes ilegais com “Papai Noel do ICE”: “Entrem na lista dos bonzinhos”**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHMtT1VWQUY4WFVTYlgwSEVKSmkxSEtZQ0VadEZ0WHBIakk2X2hRa0RUWjVuQVliSzRNTkFXZHdCSEpNX3BuMjNMeERYSlE1ZnNfOTAtclEtZ0l5MWxiQjVKRGZRZmpWUThqWk44aTduelpIRDZNU21pN0FVSS1peTJXYU1yR1pzVnBZTTBxbVBhM2FaZG9Ncg?oc=5
 
 
 ## Termos monitorados
