@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-16 00:56 EST
+Gerado em: 2026-12-16 03:30 EST
 
-Arquivo original: `2026-12-16-00-56-tendencias-imigracao.md`
+Arquivo original: `2026-12-16-03-30-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -78,9 +78,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Brasileiros poderão enfrentar mais dificuldades para conseguir visto americano após nova ordem assinada por Trump**
-  - Fonte: Brazilian Times
-  - Link: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREpGVV9CbXdoTlIzcDVtcDVjX3ZuUnlITktWYjF5ZHZCemNkLUdjY3ZqNUV1OWJMdmpxanV6ZFhER0VZT1Z5a2JjTVY3TW1GQmNqWTFwM3VNM1V5ak1nM3VwaUljTFlsaE1uYUZ4ZHJyRTBXcFNwU3hvOHdGdWYtcmZmSXl3OVJQUXpjenNkS0VrR0JZT1NfUnRpazU0V0w3MS1udXlaRUR5NVE5THdGYVpSeFg4QUZRRkhTZVE3WE03UjBIQXdVenlwVmdtMWpvTkY2enN2VFZiVkxyRWhoZmFnTTBENHRWZkRGNUZVcXJneHM0?oc=5
+- **Helinho de Souza capacita assessores de visto americano**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3l3Nmx0U0pTU1B4N2tMdkZXQ3JpbFl2OTVmcllmaTJvckg2eGpyUTVkVmJ3LUNRUTZhSFpSbVhxRTlrUVhYNEIzZkRFVVFabEpUU19Wc2FGSC1XNEdFNzBXeWZ4eFphbGdXeHk4NkNZUHFqT0F3cmFVYkl4dkhRQXpYajdQVVhic2hyQ2NpVVVwb0VsWm1ONVdvdGR2OHM1NFZnblNYbWp5LWM3TEZDSWdIRmM2ZHZlWGo0RjVlU3DSAc8BQVVfeXFMTm0zUFlYcS1LeHJUZHVocWVNZ0kzNmpwcWNBZkdXRnU0QjFEZ3JpcXdGeEFBWHVEbl9jSFFaWEhXc2hlTmRaLWRhWmxPSm9YdzZhOVFVNWlOdjNraXhmMmdaQkVZUllWemZZcmVaMkpKdTd3R2RiQk96el9KWUE0QVV6dEs2Rmk2dnR2ZlctdkRPdW1UNVl0dF9ra0ZnWkZUc2gwWDR1RXJxSktRSXIyR195YVA5NzRicEhGMXBlUjcydGtCMnpmVnN0b21jRDg4?oc=5
 
 ### brasileiros nos Estados Unidos
 
@@ -102,9 +102,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
-- **Agente do ICE que matou manifestante em Minneapolis é formalmente acusado de homicídio**
+- **Mais de 190 mil crianças tiveram ao menos um dos pais deportado nos EUA**
   - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXpfV2pzeFdNdktKUHNkRDNZTE1xWktxdUdpMHlKaGM4SzMzT3JIaXNHOVVGMWx3d09IUVpHLTRpOUFJd1h3Rno5YWVsa1FyTzFNWG1qeDVpaFlsOW5XN0llajdkQ3ZoWktFMkJMX2JCVDJELTdfQ3RfTXAyMGhsSGdyaWRpdU4yLU42TlFyZi1TX21YZC1ySE1UQm85NFFIenp1bXJieC0yOUI4Z0N1S2RFeW1acS02OG5SWTRDMkNNb1hQandmczNPV0pYZG1QakE?oc=5
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUctQ3dBa2VjWXdGQ3pZaVJ4Q2E3QjVsQV95dTBSUzRIZERLRnptcXlvLTFjUjdrTEtDODhqY3kzUkZxVnFMV2Ixc19McGw1cUVGRmFXY1VWajNWZ2FicVJmX3E5Vm85QnhxdWo2NFVYNE50dnZLakkyYXBMTVRDa2xoRmUzUXRxc1NQWnE1NzJQcGxJMUtoX3p5WHgtbVJ6aDJ4bEc0Mm5wajl6QkFYYjNVaktfZTZEeEdnb29n?oc=5
 - **Cidades da Flórida discutem encerrar acordos de cooperação com o ICE**
   - Fonte: AcheiUSA
   - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjRReWNtVDVKZGhuRW5uYmY0Nlc4ekk5dzNoTFZ2SGJ5WXVpd3ViWTc1MmNvYUxObnNKZC1MRHRRbDJTSkppZ1A1d3ptQUxtUkFYOE9wNm11am5WODhaQVVwVGtPQlpCV1ozdTZITUNEWWZmN3plRTdHSWpJaXFkTUM0UmNwTU4xbi1GM0ZGeXEyb1JGZW9WNnVlYll0MXRHSlJWZDdGMExNbHc?oc=5
