@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-17 00:47 EST
+Gerado em: 2026-12-17 12:54 EST
 
-Arquivo original: `2026-12-17-00-47-tendencias-imigracao.md`
+Arquivo original: `2026-12-17-12-54-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Agente do ICE é acusado de assassinar enfermeiro durante protesto anti-imigração nos EUA**
+1. **População dos EUA tem menor crescimento da história após queda na imigração**
+   - Fonte: InfoMoney
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkVMRktiX3NOYmpIbURsanJRWTh1a3NLTHI2TEEwMFZhQjVyUEl5azZLNUFRTFNZQURxUDBmMFVTZ0V6dUNOY3dFTF9ZdjlPWTlpUHE0RkM3Uk5iS0F0anQwaEVycEhmLWdSU0RlcUZpWDBqQjhCWEtFSkgweEI5RHdHUC1sZThSOHJDUWVLOU5oT2xOSWVpeXdiTzU0MnRITzhCSEVYSXIySGV0OTlFb9IBtgFBVV95cUxORzFGc3BjVXhlTGc0dW5MRkZTeVF3UWhWWWlYYTVkWGlaOEJhTU1hc0R2eG1FZFEyTUprRWUyVGJLSXZpZ3ViSjVhYThIVWJzN3BYVTktTm44YldTekh5bkFZeXc3NjU1SUV1ZnpUemR4LVBxMmVNTTJfNVFSb2hudnR3SHN1cDVFNEg0SVFrY0xqYXdRenN5b1p3TGZLSlhKN3ZISHJIcUR2a1M3MkJLOER1MjdtZw?oc=5
+
+2. **Agente do ICE é acusado de assassinar enfermeiro durante protesto anti-imigração nos EUA**
    - Fonte: VEJA
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnhSblBxZEVmRWZ1bTBRRTFHajBoVUduOXF1SVU3UFlDS1cwT0Q1X2k2VGNTemRqSExvOG1POEZPdWg3N3lhZmhMSUExcTR0Y2Fsb3BoNE56VjVSaUVvV1lfZjBBY25RQ3ZrWWE1a2N1cUhONXYxdFdzQlZ2eE14MmpEVXFTYjJxWTY1QjVMSGsteEtha2ZyZ0ZzckREUTFkTjEzTy1MRW5sbmFxU2FuVnJfV1JjbHNnOEhMcEhn?oc=5
-
-2. **Juízes de imigração agora precisam do aval do governo para pausar processos de deportação**
-   - Fonte: AcheiUSA
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxONUQzNmJSQ3dPQk15WUl0aWdXUXBrUVowbC11VjgxM0h3UnNTbE95M3VkQ3FLNnRWQy1ETzdDMWhGalhFRjZLeDhleUlxU0FCTHNRT2dQbVdpTG9yemFKb1l2bmNoM0RxTm8wZEtHQW1wQlVtdFBVeURPTHBRSDNES1B1bG5XeDJQN0UyNWhwZU9YaHB4aV9NcU1HNTV0RmRrY0RzTGVZNTUxR1g5WWdBMWcyX1Q0cHZnbmp4eWNuWV9sMGRvbkJ5TmV3?oc=5
 
 3. **Agentes relatam detenções de imigrantes com aval por emoji nos EUA**
    - Fonte: UOL Notícias
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2pRb3FQSGJJTjVxaTZPMFg2MzVwWmVYQ3c0djI3N1NrcUl0NldLbkxVSFlBYTU3bDFkdFppQlNSTmkxNmRaNGhacmhDbFVKWVNNanBiZ0NXeHB1cEF0UFN3VDc1Y0FZVUl1QkxvOExjN25NNWJuZHFmMi1RZ2xtZm4zSE94eXd4SlpaV1UwUEZuZE01cGZRZU5MMnJIUFJEOS1jdG5MaFY2WVNtQVdPZ2pGZ1dhMmNPQ0l2YXdiMUx2VkNwNGhDZWZkcnNlM280Q0hiUWRTdTk?oc=5
 
-4. **Agente de imigração dos EUA é acusado pela morte do enfermeiro Alex Pretti em Minneapolis**
-   - Fonte: Estadão
+4. **Juízes de imigração agora precisam do aval do governo para pausar processos de deportação**
+   - Fonte: AcheiUSA
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3plRFI1WWtLcktSQ3kwSkJJajBtTmt0dlM1N0RJMXoxaElQd0Myb0FuWVNoeHRBOG9oYWVBOGtkcVp1RnZ3ZTAzU1FhYjVCVWlIakxyQjZ4WkFfMnplUjFPdnlIV0Nsc0xia0lCR1lRNDY4S0wyYUpXNUdCdTNyN3VCd3h4YTIwN3k3Um5VTVRSekREWDl4MWtxV3F2aEpzS2xKNE9aODBidUNtcnhRSmtMTm5aQdIBuwFBVV95cUxOaTRWeUFhX0lTcXJYY3UwYmRHWUdpQkV6amd4WFRjWjRxOTRVM1NLaE5jakI4dGQ4Y1JOdU5kU2NEM0xNQXFKc0NueWUzbDBHTHRkRjFtelA4M3ZiaDRmdE5naWMtMUpDTGI2MkJreE1FZnFiUDVlN285Y2E5aVROU0dkQzdCY2w5SzdlVk1ieXpPWUJ4S3NVQTBPdndGQzlxcmJmWXFRY3ZTVW1RNFJXWDJPM2hYV0xwOGFN?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxONUQzNmJSQ3dPQk15WUl0aWdXUXBrUVowbC11VjgxM0h3UnNTbE95M3VkQ3FLNnRWQy1ETzdDMWhGalhFRjZLeDhleUlxU0FCTHNRT2dQbVdpTG9yemFKb1l2bmNoM0RxTm8wZEtHQW1wQlVtdFBVeURPTHBRSDNES1B1bG5XeDJQN0UyNWhwZU9YaHB4aV9NcU1HNTV0RmRrY0RzTGVZNTUxR1g5WWdBMWcyX1Q0cHZnbmp4eWNuWV9sMGRvbkJ5TmV3?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **População dos EUA tem menor crescimento da história após queda na imigração**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkVMRktiX3NOYmpIbURsanJRWTh1a3NLTHI2TEEwMFZhQjVyUEl5azZLNUFRTFNZQURxUDBmMFVTZ0V6dUNOY3dFTF9ZdjlPWTlpUHE0RkM3Uk5iS0F0anQwaEVycEhmLWdSU0RlcUZpWDBqQjhCWEtFSkgweEI5RHdHUC1sZThSOHJDUWVLOU5oT2xOSWVpeXdiTzU0MnRITzhCSEVYSXIySGV0OTlFb9IBtgFBVV95cUxORzFGc3BjVXhlTGc0dW5MRkZTeVF3UWhWWWlYYTVkWGlaOEJhTU1hc0R2eG1FZFEyTUprRWUyVGJLSXZpZ3ViSjVhYThIVWJzN3BYVTktTm44YldTekh5bkFZeXc3NjU1SUV1ZnpUemR4LVBxMmVNTTJfNVFSb2hudnR3SHN1cDVFNEg0SVFrY0xqYXdRenN5b1p3TGZLSlhKN3ZISHJIcUR2a1M3MkJLOER1MjdtZw?oc=5
 - **Agente do ICE é acusado de assassinar enfermeiro durante protesto anti-imigração nos EUA**
   - Fonte: VEJA
   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnhSblBxZEVmRWZ1bTBRRTFHajBoVUduOXF1SVU3UFlDS1cwT0Q1X2k2VGNTemRqSExvOG1POEZPdWg3N3lhZmhMSUExcTR0Y2Fsb3BoNE56VjVSaUVvV1lfZjBBY25RQ3ZrWWE1a2N1cUhONXYxdFdzQlZ2eE14MmpEVXFTYjJxWTY1QjVMSGsteEtha2ZyZ0ZzckREUTFkTjEzTy1MRW5sbmFxU2FuVnJfV1JjbHNnOEhMcEhn?oc=5
-- **Juízes de imigração agora precisam do aval do governo para pausar processos de deportação**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxONUQzNmJSQ3dPQk15WUl0aWdXUXBrUVowbC11VjgxM0h3UnNTbE95M3VkQ3FLNnRWQy1ETzdDMWhGalhFRjZLeDhleUlxU0FCTHNRT2dQbVdpTG9yemFKb1l2bmNoM0RxTm8wZEtHQW1wQlVtdFBVeURPTHBRSDNES1B1bG5XeDJQN0UyNWhwZU9YaHB4aV9NcU1HNTV0RmRrY0RzTGVZNTUxR1g5WWdBMWcyX1Q0cHZnbmp4eWNuWV9sMGRvbkJ5TmV3?oc=5
 
 ### USCIS
 
@@ -69,27 +69,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados**
-  - Fonte: VEJA
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVVGdExjMksydVU5Zk0xd294VmRuVmlRNWpXUTRfRUNKNVFMVHlHeUtDNHJTSzlRbmtmZWVYUWR1NENfUmFzaW01WHZUSGNMQUtlOFc5aE84UGdlcHZYU2NGOHJKYlc5ZjRFYWJEZFF3SXc5TGVOVDJabzUxSHZFVDFaS3hnMk5NMG16YlJQWkx2MkF5dVhyUTZDUk9ZS1Y5LWZmYVBxUHdDMjFLaVVWQURXWGE4eGlKRWVEOGtDQUpUYUdzTHR6bGJZQmp5dkVqdXIzX2JaZw?oc=5
+- **Green card de talentos fica mais seletivo, e previdência vira ponto cego**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxObW9vRXlTTjhMS2VQVTl6R3FIS3VJQU92SVh0UTFzanZmT2tJUTZMVzdTYm9LSFlpcTZ1MDd2Q0NxclE2Z283dnZJa2VmMnBmRjdPbGMwVG9GM2xRb2ZtSW94M0k3VXcwSmV5eko1RE5uVURuQWpfS3VhV25nbmxjQnB5VlBLU3R3Q3p2THphdnBPX3pDeWVLSHBEOWFSSHY0a3A2VF9lTXdiOTBtZ3hDcFJvS0dodUt5dEhaMTVNTW5FWG1LLUtaMG0ycmNNcEZDWUZla2JpMmttYTNzdF9J0gHuAUFVX3lxTE9aSVBYMzAwek9sWDdXdjBJeHdzS05SQzRMTWpkVWRVTU5Jd21feUpaZzJnY1FhRmloQUtGVUFWT2YtVXJmZ0lhdms5bnNsZU5WaDd0M0lCME9OZVUzVWRGUEdHdTVMNVBnZ1N2Zl83dU1xNWt4cEhBbWppY21uSmVKdWhUZktCbGQ0emJOeGNIdXVZdXBmd1JyNXNoREcwTEtiOFhMY3JsVTZPOGR1bnFxSE80eFdRakIybHIwMzdudjJsc1RWQ1lTUlNPSUxrd1BJV05Zc3M4TlhOZ05LWkVmTGZYZVBMcUIyU1ZyNFE?oc=5
 
 ### visto americano
 
-- **Trump endurece regras de vistos para quem hostiliza americanos ou defende violência contra policiais**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzRiZHMwaVd5X3NodmhhelZtRXFreTN5TUVldkpuX3NjMTZFeGVBX2lnZG1SRHh4UEFrdXNDVXVaaGQzUDRYV211cEJjWmlPZEJVRzByNDdyM2FVQ1RNeGdCSDJEU0F2N0ZTQ2xDck1YMVRqdWZWSVlJeHB3VHVKdk1KV3dxUC1CV3M2cXdpWE1tOVA5ei1iSDRDRGV2Q1lsVlJQQndfTFFGd0hlWDJVSDUyZUtKMjhZMzhHeEpVZU5wN2pJV2FYcWVHbzRqQ0tNbW1zel9B?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Visto Americano: quando é a melhor hora pra solicitar?**
+  - Fonte: Folha de Pernambuco
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDZrTEVrbmVFZ0pFcEZjR19kekFBMF9vbV9Ma21mV09mRE0tVHliSjdQN3B2QU5tRmxPcDNqREZ6T2UxM01LcWl3TXFXZ19BV0c3aTV2MXRfcWdLZGpsY2tqcUdVTnlnMDBZNFB6Njkzc2kxU2FiMkdfS3FaSXVIdGdvcHQ1NTVTMTV1Y2VhUUxnblkzZHBZODF4N1FPR2haanhTaTVPUnh6YzQ3eDg2Vw?oc=5
+- **ALERTA DE SEGURANÇA: SERVIÇOS CONSULARES SUSPENSOS - Embaixada e Consulados dos EUA no Brasil**
+  - Fonte: U.S. Embassy & Consulates in Brazil (.gov)
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTI2eEFadXB3cVcxU3I0dTNYZXdnSWZVd2QtNEdVWVNWRTJJbklmUWZDeEQ3MU05Q1g0REhaVXc2bGRDWVV4NnFHQlV4WVktUU41dVluT2gxbm1LZkRFN2hCSV96MEVfeklDM1RPTnh5Rnk2UDNfa00wR3RrTi15V05YNWk?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Parceria entre USP e Comissão Fulbright amplia cooperação acadêmica entre Brasil e Estados Unidos**
-  - Fonte: Jornal da USP
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXVwb2Z3aWhTVG9yNXpHNGVyY29zQjFFMzZlVjdYb1dJSlJ3c185bHZvMmFSSVRsaHc1ZDVsV3VmNE1zampkUHRXWGZtc1ozZU9UT0JkTWVGbUxzMEF0X0swZV81V3VYQUhvX2ZLcmpqN3hUZVpuTFdQeFAzM2ViR2tKMG9meno4UXM2OUluWG13V0l3bXJPVDJuT3djMGhvTWFMY0Y5LTZDcWkxRkVrRGlGYlJDQVdkVTE5Qk1UNWU1YzNhZm1vcHV3SEtJdw?oc=5
-- **Governo Lula contesta na OMC ameaça de novas tarifas dos EUA contra o Brasil**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTN1Y1lETk9hNGNYdGV2NzNjbllxWGIwbkFfTHFMcm5BVmt6a0N1M0RORlBZaTh2amEwZU1DUG13a2tPbTc1UVJUbEhvcy1iY3lZSHVXQXBlR3BSSUZZWm9nZkpuT015SFVVNmZJZEljbXVoVzhJTlVzTGh6RGNJN0xPNXVJZExCdVE4TExFVjFrMGV2ZlNVRXFLNVRvUzBVZnpVZTRielRkNUJ0dmJxdDYxV1lJRW5sSHNsSW5fdE85Rl9iUUozbnBzZTRORHhT0gHfAUFVX3lxTE0zbVowY0xnMTNhYUdwUC14bm5zOGJGZzNCVTBWb0NkSkc5b3ZFcUJCUGxqaUt1M2xxVHJ0Z0N2YnNydTBwTUdVNUpDQ3NGUWc4LW5ZQmtZX1A0c3VVa2psUnRxTUs1Q0NKWE81Rkl4OVR1cUhmQlh6WUFiTGhDc0tZOVNIR3pRaDZfclFhT0xIYmE2NzZFS1FIejJJUFo1ZmM4eWJfeURhaWE1WlNpUk42Y3dfbkJrU1RSRkI2aTlZX2JvRlJlR0NFZDBQMWhPV0xoSHVkakNaUEVXcFNZcG8?oc=5
+- **OMC cria painel para examinar tarifas dos EUA de 25% e 12,5% sobre produtos brasileiros**
+  - Fonte: ISTOÉ DINHEIRO
+  - Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV3ZRNUNmblo2YWVVVjIzWkNnbVRUaDF4bVRHZWNZSUhnemV6ZktQNG5ib0xzdk1Xc1JUbVNsS2ptaWVHTERBOVdXanpxczFyeG41Z191VE1wN0xUTGw2LXhFZUhreUswUmpZRF9hOHlIRUk?oc=5
+- **Painel da OMC examinará tarifas adicionais dos EUA sobre produtos brasileiros**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2xvc3FfLU1YQ2dwbXJ1VHBHRkM1Z3NFSUQ1MXpnNzFwMVZBaERycW5EVnRoaVBwSE95ZEM0TEF2Ym5ld015WDU5SjRTc1ZyS3RRdHlxOERrWFhxOWRnY2VDSlpuZUlueE93VkozTURxZzhwamFDang4eTd5My1UaG54c0VDX3BHWHJsdmd5aVlJZVlLTWtvTHJhY3VIVHBRbEJZLUkzcHQzMjkxZFJaMVNUONIBuAFBVV95cUxQS3l3MVo3LTJMSU01VGNrRU91T1l1ZnVueDk5T3l1bVpDenVYTkVvcTBDQW1FSGhiby13WUxPajZHNkFTVGhfNWQxR3dOc2NyTGExM2R0cUJseVYtVlhIUDlQSUx6UVlxUXNfdHFwRVNHN0lLR1lOczR6NjJsemNNcHFReFdaaUhQdTJ6eEN0bjZCcHJYY2pKbHNjZDFDVUl5bzVVb1BBLUlzdG82c1lRZU5TN3JLU1pT?oc=5
 
 ### asilo nos EUA
 
