@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-16 16:02 EST
+Gerado em: 2026-12-16 19:02 EST
 
-Arquivo original: `2026-12-16-16-02-tendencias-imigracao.md`
+Arquivo original: `2026-12-16-19-02-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
+- **ALERTA DE SEGURANÇA: SERVIÇOS CONSULARES SUSPENSOS - Embaixada e Consulados dos EUA no Brasil**
+  - Fonte: U.S. Embassy & Consulates in Brazil (.gov)
+  - Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTI2eEFadXB3cVcxU3I0dTNYZXdnSWZVd2QtNEdVWVNWRTJJbklmUWZDeEQ3MU05Q1g0REhaVXc2bGRDWVV4NnFHQlV4WVktUU41dVluT2gxbm1LZkRFN2hCSV96MEVfeklDM1RPTnh5Rnk2UDNfa00wR3RrTi15V05YNWk?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
-- **Brasileiros poderão enfrentar mais dificuldades para conseguir visto americano após nova ordem assinada por Trump**
-  - Fonte: Brazilian Times
-  - Link: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREpGVV9CbXdoTlIzcDVtcDVjX3ZuUnlITktWYjF5ZHZCemNkLUdjY3ZqNUV1OWJMdmpxanV6ZFhER0VZT1Z5a2JjTVY3TW1GQmNqWTFwM3VNM1V5ak1nM3VwaUljTFlsaE1uYUZ4ZHJyRTBXcFNwU3hvOHdGdWYtcmZmSXl3OVJQUXpjenNkS0VrR0JZT1NfUnRpazU0V0w3MS1udXlaRUR5NVE5THdGYVpSeFg4QUZRRkhTZVE3WE03UjBIQXdVenlwVmdtMWpvTkY2enN2VFZiVkxyRWhoZmFnTTBENHRWZkRGNUZVcXJneHM0?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Governo Lula contesta na OMC ameaça de novas tarifas dos EUA contra o Brasil**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTN1Y1lETk9hNGNYdGV2NzNjbllxWGIwbkFfTHFMcm5BVmt6a0N1M0RORlBZaTh2amEwZU1DUG13a2tPbTc1UVJUbEhvcy1iY3lZSHVXQXBlR3BSSUZZWm9nZkpuT015SFVVNmZJZEljbXVoVzhJTlVzTGh6RGNJN0xPNXVJZExCdVE4TExFVjFrMGV2ZlNVRXFLNVRvUzBVZnpVZTRielRkNUJ0dmJxdDYxV1lJRW5sSHNsSW5fdE85Rl9iUUozbnBzZTRORHhT0gHfAUFVX3lxTE0zbVowY0xnMTNhYUdwUC14bm5zOGJGZzNCVTBWb0NkSkc5b3ZFcUJCUGxqaUt1M2xxVHJ0Z0N2YnNydTBwTUdVNUpDQ3NGUWc4LW5ZQmtZX1A0c3VVa2psUnRxTUs1Q0NKWE81Rkl4OVR1cUhmQlh6WUFiTGhDc0tZOVNIR3pRaDZfclFhT0xIYmE2NzZFS1FIejJJUFo1ZmM4eWJfeURhaWE1WlNpUk42Y3dfbkJrU1RSRkI2aTlZX2JvRlJlR0NFZDBQMWhPV0xoSHVkakNaUEVXcFNZcG8?oc=5
-- **Brasil avalia retaliação aos EUA com big techs e minerais críticos**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVnhYeGFscV8zcUoxZ3VPVk1EbFJ1NFdDdHpudElYdXFDRUhiZENDcDhoYVVDSEtQbDBxOWJpQndmQS1IMWJ4cjBSb0d0UjNxMFRhdVZEamtWNlpBNXZsOHMwaXVlUzROUzhYeTBnWmN1Zm1GX0hmRlRKUWpubTJQUHAzODYyaUlHM1dDQU9GbUJ4LVlmeHpGZUlyMVB3M3dFZlZnT0swSWFZZHlJSDIwQnAzTEhXclZtUUlVV2JPNTBhM2F6ZEJuQ0VMYjYyZ1l6TjJYUUd5TURSNlpFREJR?oc=5
+- **Parceria entre USP e Comissão Fulbright amplia cooperação acadêmica entre Brasil e Estados Unidos**
+  - Fonte: Jornal da USP
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXVwb2Z3aWhTVG9yNXpHNGVyY29zQjFFMzZlVjdYb1dJSlJ3c185bHZvMmFSSVRsaHc1ZDVsV3VmNE1zampkUHRXWGZtc1ozZU9UT0JkTWVGbUxzMEF0X0swZV81V3VYQUhvX2ZLcmpqN3hUZVpuTFdQeFAzM2ViR2tKMG9meno4UXM2OUluWG13V0l3bXJPVDJuT3djMGhvTWFMY0Y5LTZDcWkxRkVrRGlGYlJDQVdkVTE5Qk1UNWU1YzNhZm1vcHV3SEtJdw?oc=5
 
 ### asilo nos EUA
 
