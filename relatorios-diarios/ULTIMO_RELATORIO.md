@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-18 00:16 EST
+Gerado em: 2026-12-18 12:42 EST
 
-Arquivo original: `2026-12-18-00-16-tendencias-imigracao.md`
+Arquivo original: `2026-12-18-12-42-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,20 +20,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-3. **Agente do ICE é acusado de assassinar enfermeiro durante protesto anti-imigração nos EUA**
-   - Fonte: VEJA
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnhSblBxZEVmRWZ1bTBRRTFHajBoVUduOXF1SVU3UFlDS1cwT0Q1X2k2VGNTemRqSExvOG1POEZPdWg3N3lhZmhMSUExcTR0Y2Fsb3BoNE56VjVSaUVvV1lfZjBBY25RQ3ZrWWE1a2N1cUhONXYxdFdzQlZ2eE14MmpEVXFTYjJxWTY1QjVMSGsteEtha2ZyZ0ZzckREUTFkTjEzTy1MRW5sbmFxU2FuVnJfV1JjbHNnOEhMcEhn?oc=5
-
-4. **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
+3. **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
    - Fonte: Estadão
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPVy01SUlZbXlNbldtREJBQ2tJWU9pM2J6c0MxM002M1huREtIMEF1UHJxeVJNaFFpN0FXTDg3TlNVa00zWmRRMUJ0ak9HT2RKcEx5b05va2U2VTkySDNvSHl3YWdfdElSX1RGbHR1ZE1ZMXFwdGN0NUtfTTFFWUFHdVRSdDNLQ1VrU3BOVlFsVGh1ZWk3QVowbWNwWG9iZVA4R05JR0JsSWFYMlhFREHSAbMBQVVfeXFMTThIMXd5X052Z1luTzJBRVR6X2pFdENKRDdzWGtoV05mWnEyZFR2aTNtMEZROGZqVXJpaDNZb01nNFNQQ181NEhIeGFVV21TcEpzRkR6YVJNNTJIVDVTeDI4NHZzWjN0djlacTN1Q05oVElNUzlxV2FrQlBrZ1FSN012eXRJNnNJOHg1dERqV0JLMXVJLWRTR3ZRODFEZjM4Q2JSMm1kMzktZ0Rld3d0MVBDRVE?oc=5
 
-5. **Do papel ao digital: USCIS exige e-filing obrigatório**
-   - Fonte: Migalhas
+4. **Imigrantes nos EUA: mais estrangeiros deixam o país e saídas superam entradas após 100 anos**
+   - Fonte: Terra
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMihwJBVV95cUxQa0RFRWxsWUI5clRSUU1wcndDSGlUTFB0YzNGZ2E5N3BlVGFiZ3pkV0xXcDFXeTVvaFhaMW5sRWR3VEpjV3VmbHBhcXlpMjNSTkVFQUw3QmFsTXQxZDFVWGQ0a1IxSmM5WXV6U2t6ckVFYXViUTVMZmZ0UVhQX2MyQmhaUGdBRFlhVktPMmJUcWdvY2hVT0NNZzdpS1d5bW5EclV2T252Y2M2RmhJLXhuYlFmbFM2azZRYXB5NDZkQjQ0c1JDV0ZfY1RYRzA2Y3VQaGtLcGxybzVjOW9HazczZDhlRkFEb2tSZnRKMFVrTVpCdmpaSVZHQjVqTEVJOThoYUpmdXdXYw?oc=5
+
+5. **EUA vão exigir histórico de cinco anos nas redes sociais de quem pedir cidadania**
+   - Fonte: AcheiUSA
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
+   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQTy1kWWFJNDFDRUo4bzdYN1laLWhjNERvUi1tbEgxTUJEZWRDaExPbXJhRFBETDM0NzFtdzBveE9QU1Jkb01LNDR6eFV1MGw2akE0dElZdjZsZjhvXzlwNXRtYmFFXzRMT0E2N0hweDdtZlVOaG9Wb1BLX3M3WnZGMlAxQ0dIVFFKbmJXZmxxdFJwa3VOaFZQel9NUTRCcGRuaGFHTGx3c3NkVjMyVDZkM1A1YlhkZ3lIeHZuWW53?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -57,12 +57,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### USCIS
 
-- **Do papel ao digital: USCIS exige e-filing obrigatório**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
-- **USCIS muda endereços de envio de formulários e cria regra temporária**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemVTNlB5OEwwanhpdE8yM0tpbkIxdkNSODZGWkZDQmZHVUtvaVdZTzhWanoyVVBDTUdpeW1aTUVfRmxmWExaeEoyaFdHR190anFOZkxzZVdHbVd0djF4akZJV1ZRTHlNXzNRX1VKajYxcnktZWlwRy16M1NTb3poam1acldhMXJ2ZVJjLVRZWXgyMDhUQUxkUURlMDExZ0NOSlpvaF9JZ1Z2RllpR1dHSWJxRkFZdEtYZnAtN1FJTnBnSVU?oc=5
+- **EUA vão exigir histórico de cinco anos nas redes sociais de quem pedir cidadania**
+  - Fonte: AcheiUSA
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQTy1kWWFJNDFDRUo4bzdYN1laLWhjNERvUi1tbEgxTUJEZWRDaExPbXJhRFBETDM0NzFtdzBveE9QU1Jkb01LNDR6eFV1MGw2akE0dElZdjZsZjhvXzlwNXRtYmFFXzRMT0E2N0hweDdtZlVOaG9Wb1BLX3M3WnZGMlAxQ0dIVFFKbmJXZmxxdFJwa3VOaFZQel9NUTRCcGRuaGFHTGx3c3NkVjMyVDZkM1A1YlhkZ3lIeHZuWW53?oc=5
+- **USCIS vai exigir declarar redes sociais nos últimos 5 anos no pedido de cidadania**
+  - Fonte: bra1.com.br
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxaUGJ3ZVN6Y0hiblFSNHJjaWZKTUJoY0xhVkhPbFNaUFNEWEx6VVVDVmlrWmc3VHNISm5ZTWdsakJ6eDVpcVk4aWhTSUJhd2FYd1AxQnV2Mnk5QnVvYVUycWxDRlQ2U0NaeEJJSG9aNWVYbGNXbUtERXZFQm1kNENvNmE3MWFqUjhWdjZaTkJzM0hYVkI2c1ZDd0hjTldkN0JaQnUwdW80cVpNdXFMQmZ4U0pYcHo3THFNNzdB?oc=5
 
 ### green card
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Visto Americano: quando é a melhor hora pra solicitar?**
-  - Fonte: Folha de Pernambuco
-  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDZrTEVrbmVFZ0pFcEZjR19kekFBMF9vbV9Ma21mV09mRE0tVHliSjdQN3B2QU5tRmxPcDNqREZ6T2UxM01LcWl3TXFXZ19BV0c3aTV2MXRfcWdLZGpsY2tqcUdVTnlnMDBZNFB6Njkzc2kxU2FiMkdfS3FaSXVIdGdvcHQ1NTVTMTV1Y2VhUUxnblkzZHBZODF4N1FPR2haanhTaTVPUnh6YzQ3eDg2Vw?oc=5
+- **Visto de turista não permite trabalho remoto nos EUA**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHpxZVlHUm4zbjM5MkZYa0pUUkx4bVpzSERDN29LbGFQNHlZWEJKN29VdXpCX29Kck1hUkNPM0oydEZKVHltcE93d2UzSVlzUm11MGhyMjNBUVR4U1ZZSjQ0RzdPc1BtN3Yxam9EN0JleEhzYUs3NnBWYUZNTV81ZHRHZEU5aDNWb0V5WFZmVHBpN3I0QzlKcE56MGMzUDI3allJVjJLODdrTnZzQnZMZWR0U1B3VDlmLUQ4aTJB0gHMAUFVX3lxTE1KeFNfU29KZVJKY3ZMcFpqZld4eVpBMHd1Y3Z3c3J3aTRJYXN0RXFEeTdXcFNqUzNUemduN0NNN0VCQnhMRk1rNXNBemhpU25Cc01sSFdnZ0lVV3FteGFaaVQ1MUQ4Nk5lRVFOWGhvd3lyNE1VZHJVLUpwblRTQ1c2WjR3UG15bHVjWk9oY1ZNNUVLTzVCblh6S2RFTExSVXdXTnVjOEY4RTFYZVZUSFh2bHFlZXdxVkwzdVY0NExjZ3dxZnhsaHVUdEJqaA?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
-- **OMC vai examinar tarifas dos EUA sobre produtos brasileiros**
-  - Fonte: O Presente Rural
-  - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1N4cVpuV3pvZURjXzJ1V0ktUk11cTQtcDEwLU1RMEJNald5dVpINHlyT2poSWYtTkN2UUtkQkhjak15Z3Fob2piWFByR0cxMVJqNFBPelJYZ3pKb19OSkJpU3JMUXp5Q1dLRlZ1ZnFtLTVzeFlVUWJuMkN3dUxJTlN6Q1hZUHI2U3FJYm1xekQxYmdp?oc=5
+- **OMC vai analisar tarifas adicionais impostas pelos EUA ao Brasil | Repórter Brasil | TV Brasil | Notícias**
+  - Fonte: TV Brasil |
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3loNm5rTjNYZGtkUk9waTlDekR6bC03aWU4VzUxbkdXaGl6Mm9IQ19fX2JTbGNRbk1kTmRHYnBLZjVBVkVka0ppU0VYYWxBVGJ6XzU4bnA3M1Q1OGZrMGczRlpHaHdleHpKRmthWGcxZ1JRc0V1YXY3SkxucVpsSTcyQmdSaTNzbjlBUHdnaVg3bzFzX3FRMUNpRFlqR0ZVUU5ybnkxYTZzOU1nSmJNcTlSM0hxS1ZpSENRclZn?oc=5
+- **OMC Cria Painel para Analisar Sobretaxas dos EUA sobre Produtos Brasileiros**
+  - Fonte: Forbes Brasil
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTNZeWZEU0I2Qm9yOGVtWGwzWHVJWmpVcnZZQjBleGN5UW1QTEtQeDVseXpNQVBpVDBTUkJlOXJwekcxZnpCMnptU2YzQlo4RUVZSjFyT0hHMDZPZmdoaGJRRE55WkZUUUR4M05Dd1lMZ3R6TE9YNkJsNHpHTTNubU9YSThxeGYwcjRmOVEzS2lJTDJJc3hqS0dHME9GVTE3NXZKYkFIT2t3Y0EyeHBkd3QwMERfVmdZOGVJ?oc=5
 
 ### asilo nos EUA
 
