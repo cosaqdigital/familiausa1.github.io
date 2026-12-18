@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-18 12:42 EST
+Gerado em: 2026-12-18 16:57 EST
 
-Arquivo original: `2026-12-18-12-42-tendencias-imigracao.md`
+Arquivo original: `2026-12-18-16-57-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-   - Fonte: G1
+1. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+   - Fonte: SBT News
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
 
 2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-3. **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
-   - Fonte: Estadão
+3. **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
+   - Fonte: VEJA
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPVy01SUlZbXlNbldtREJBQ2tJWU9pM2J6c0MxM002M1huREtIMEF1UHJxeVJNaFFpN0FXTDg3TlNVa00zWmRRMUJ0ak9HT2RKcEx5b05va2U2VTkySDNvSHl3YWdfdElSX1RGbHR1ZE1ZMXFwdGN0NUtfTTFFWUFHdVRSdDNLQ1VrU3BOVlFsVGh1ZWk3QVowbWNwWG9iZVA4R05JR0JsSWFYMlhFREHSAbMBQVVfeXFMTThIMXd5X052Z1luTzJBRVR6X2pFdENKRDdzWGtoV05mWnEyZFR2aTNtMEZROGZqVXJpaDNZb01nNFNQQ181NEhIeGFVV21TcEpzRkR6YVJNNTJIVDVTeDI4NHZzWjN0djlacTN1Q05oVElNUzlxV2FrQlBrZ1FSN012eXRJNnNJOHg1dERqV0JLMXVJLWRTR3ZRODFEZjM4Q2JSMm1kMzktZ0Rld3d0MVBDRVE?oc=5
+   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
 
-4. **Imigrantes nos EUA: mais estrangeiros deixam o país e saídas superam entradas após 100 anos**
-   - Fonte: Terra
+4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
+   - Fonte: G1
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMihwJBVV95cUxQa0RFRWxsWUI5clRSUU1wcndDSGlUTFB0YzNGZ2E5N3BlVGFiZ3pkV0xXcDFXeTVvaFhaMW5sRWR3VEpjV3VmbHBhcXlpMjNSTkVFQUw3QmFsTXQxZDFVWGQ0a1IxSmM5WXV6U2t6ckVFYXViUTVMZmZ0UVhQX2MyQmhaUGdBRFlhVktPMmJUcWdvY2hVT0NNZzdpS1d5bW5EclV2T252Y2M2RmhJLXhuYlFmbFM2azZRYXB5NDZkQjQ0c1JDV0ZfY1RYRzA2Y3VQaGtLcGxybzVjOW9HazczZDhlRkFEb2tSZnRKMFVrTVpCdmpaSVZHQjVqTEVJOThoYUpmdXdXYw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
 5. **EUA vão exigir histórico de cinco anos nas redes sociais de quem pedir cidadania**
    - Fonte: AcheiUSA
@@ -48,9 +48,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
+- **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+  - Fonte: SBT News
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
 - **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
   - Fonte: Folha de S.Paulo
   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
@@ -84,12 +84,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **OMC vai analisar tarifas adicionais impostas pelos EUA ao Brasil | Repórter Brasil | TV Brasil | Notícias**
-  - Fonte: TV Brasil |
-  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3loNm5rTjNYZGtkUk9waTlDekR6bC03aWU4VzUxbkdXaGl6Mm9IQ19fX2JTbGNRbk1kTmRHYnBLZjVBVkVka0ppU0VYYWxBVGJ6XzU4bnA3M1Q1OGZrMGczRlpHaHdleHpKRmthWGcxZ1JRc0V1YXY3SkxucVpsSTcyQmdSaTNzbjlBUHdnaVg3bzFzX3FRMUNpRFlqR0ZVUU5ybnkxYTZzOU1nSmJNcTlSM0hxS1ZpSENRclZn?oc=5
 - **OMC Cria Painel para Analisar Sobretaxas dos EUA sobre Produtos Brasileiros**
   - Fonte: Forbes Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTNZeWZEU0I2Qm9yOGVtWGwzWHVJWmpVcnZZQjBleGN5UW1QTEtQeDVseXpNQVBpVDBTUkJlOXJwekcxZnpCMnptU2YzQlo4RUVZSjFyT0hHMDZPZmdoaGJRRE55WkZUUUR4M05Dd1lMZ3R6TE9YNkJsNHpHTTNubU9YSThxeGYwcjRmOVEzS2lJTDJJc3hqS0dHME9GVTE3NXZKYkFIT2t3Y0EyeHBkd3QwMERfVmdZOGVJ?oc=5
+- **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
 
 ### asilo nos EUA
 
