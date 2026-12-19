@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-19 12:02 EST
+Gerado em: 2026-12-19 16:15 EST
 
-Arquivo original: `2026-12-19-12-02-tendencias-imigracao.md`
+Arquivo original: `2026-12-19-16-15-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,20 +10,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
-   - Fonte: VEJA
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
-
-2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+1. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-3. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+2. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
    - Fonte: SBT News
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
+
+3. **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
+   - Fonte: VEJA
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
 
 4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
    - Fonte: G1
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
-  - Fonte: VEJA
-  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
 - **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
   - Fonte: Folha de S.Paulo
   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
+- **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+  - Fonte: SBT News
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
 
 ### USCIS
 
@@ -69,9 +69,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **EUA abrem caminho para deportar milhares de refugiados somalis sem green card**
-  - Fonte: InfoMoney
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlNYR19qNl90cGNEU0FiWk9vNndFRGltZnk3UjJ2cU12aGNFZHg0U05oV3IxNE9Va0EwWjdQU3J4cXNGR0hiNnJacFR2UmUydTROa0VqWWhpalhHXzdCSEZQZTBIUWM4ZWMyQVJYSXpkb3ZJbUJZR0FSM3NrVmNwc2FNckVRVERCamxwZ2lUUS11MjRLS2VuYnE1MW1jdDYxcWdldmd0cTRWMEFJRFV1TkpXOWtTSnhIeVZqdjZFcDTSAcYBQVVfeXFMTUVtM3R6Yk1NaENYMDNUc2xZVUlxdnFHUU9aN3ZDOVdSZWZlX2IxOTVzSS10Q3FqdFBxdThjTjVmcWhUakhHdUN3NlI5SEF2U2VRMVVIMXdMZmJsRHR1R0p6Z0c0VVZsS21GMmVoN3BBSHNFajdUYUhHNy1FaDY1MWFXeVNMbjVGaXdMUURvR1Q4SUpKSmxka1ZOX0FBclhiNFktNWM5Q1N2Z3RxdVM3X2Q0bG5PanZwU0VlbkU3MkVrd3BKS1Zn?oc=5
+- **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
 ### visto americano
 
@@ -84,7 +84,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Estados Unidos impõem restrições comerciais a 47 empresas, e inclui subsidiária brasileira**
+- **Estados Unidos impõem restrições comerciais a 47 empresas; lista inclui subsidiária brasileira**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTd0U1kwcXgwNFA4aDh5MTJJTERxZDdwNlpST19mSDlIVnh4WnBXa2FDSWFRX2p2cXY4LXY4cnFTd1h2ZHRiREhDejM3bktZLXpNV2tVT1RyN1J4ZXEzbC1sRXdsbjR6WllwcWFpZlBVTmRVUlZmZEl0c3U4MFB2TmdhR0ZrblZ6X2ZFQUZRMGY0ZkxTb0wtelBTWHBlMEkwS2pZS19hejl3c3cwdS1sV1laYW5LY3PSAcYBQVVfeXFMT2NvSlNEX2ViOG5xeGxScm9Fa3lobTJiU1F0NTNsZFZvcXZlT3ZrY1AzQ3ZZRTROaW9yWXUtZGU1ZWgtbnVyUmU3anFXaUFUSnhXbjRHOU1qR3BJaEs5dDdjN1BxdTJjVzg1NTBKbjl1VnR3Y1dVcjgtdDdvQkQ2X01JU3JXeWxrVDFUaGoxSzNScVh1NkVvZWVkOEFmajhSS2xJMmZfUWFlVkpWNG9IemZnV21naVJjYjF6VmN3TkZURmctT3Zn?oc=5
 - **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
