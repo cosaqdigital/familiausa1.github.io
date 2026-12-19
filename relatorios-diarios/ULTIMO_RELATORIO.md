@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-19 00:05 EST
+Gerado em: 2026-12-19 12:02 EST
 
-Arquivo original: `2026-12-19-00-05-tendencias-imigracao.md`
+Arquivo original: `2026-12-19-12-02-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-3. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-   - Fonte: G1
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
-
-4. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+3. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
    - Fonte: SBT News
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
+
+4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
+   - Fonte: G1
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
 5. **USCIS amplia exigência de dados no formulário N-400**
    - Fonte: Gazeta Brazilian News
@@ -69,9 +69,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Após receber o green card de Trump, Eduardo Bolsonaro diz se sentir “seguro” dos “abusos” de Alexandre de Moraes**
-  - Fonte: www.rdliberdade.com.br
-  - Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV1phaDV6UmF2TkFvMXM2TUNpVWZZZzUyNkRORm9yaFBOUjNCVXh4MS1aNHhIQzBxRHYxbVVQOEk0WEpjdXh4WVVaNlhBMFQzVHZ2YVFPdWJ5MThHemk5NV9CR25kNjVBN2pOUVNOaWtMdjlwSkVEOXAzQWo5OExaZzc3YUZZc2N1SjdiOFFDT2h4TWhUUktBSi04X2tISmh2X3prMnlJNmZsbV9sZWZvYms5Si1GRWFzNkMxMlBKZkxNVnpEXzB6Rm5Ocm5CN3pyLU5udEJB?oc=5
+- **EUA abrem caminho para deportar milhares de refugiados somalis sem green card**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlNYR19qNl90cGNEU0FiWk9vNndFRGltZnk3UjJ2cU12aGNFZHg0U05oV3IxNE9Va0EwWjdQU3J4cXNGR0hiNnJacFR2UmUydTROa0VqWWhpalhHXzdCSEZQZTBIUWM4ZWMyQVJYSXpkb3ZJbUJZR0FSM3NrVmNwc2FNckVRVERCamxwZ2lUUS11MjRLS2VuYnE1MW1jdDYxcWdldmd0cTRWMEFJRFV1TkpXOWtTSnhIeVZqdjZFcDTSAcYBQVVfeXFMTUVtM3R6Yk1NaENYMDNUc2xZVUlxdnFHUU9aN3ZDOVdSZWZlX2IxOTVzSS10Q3FqdFBxdThjTjVmcWhUakhHdUN3NlI5SEF2U2VRMVVIMXdMZmJsRHR1R0p6Z0c0VVZsS21GMmVoN3BBSHNFajdUYUhHNy1FaDY1MWFXeVNMbjVGaXdMUURvR1Q4SUpKSmxka1ZOX0FBclhiNFktNWM5Q1N2Z3RxdVM3X2Q0bG5PanZwU0VlbkU3MkVrd3BKS1Zn?oc=5
 
 ### visto americano
 
@@ -84,21 +84,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
+- **Estados Unidos impõem restrições comerciais a 47 empresas, e inclui subsidiária brasileira**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTd0U1kwcXgwNFA4aDh5MTJJTERxZDdwNlpST19mSDlIVnh4WnBXa2FDSWFRX2p2cXY4LXY4cnFTd1h2ZHRiREhDejM3bktZLXpNV2tVT1RyN1J4ZXEzbC1sRXdsbjR6WllwcWFpZlBVTmRVUlZmZEl0c3U4MFB2TmdhR0ZrblZ6X2ZFQUZRMGY0ZkxTb0wtelBTWHBlMEkwS2pZS19hejl3c3cwdS1sV1laYW5LY3PSAcYBQVVfeXFMT2NvSlNEX2ViOG5xeGxScm9Fa3lobTJiU1F0NTNsZFZvcXZlT3ZrY1AzQ3ZZRTROaW9yWXUtZGU1ZWgtbnVyUmU3anFXaUFUSnhXbjRHOU1qR3BJaEs5dDdjN1BxdTJjVzg1NTBKbjl1VnR3Y1dVcjgtdDdvQkQ2X01JU3JXeWxrVDFUaGoxSzNScVh1NkVvZWVkOEFmajhSS2xJMmZfUWFlVkpWNG9IemZnV21naVJjYjF6VmN3TkZURmctT3Zn?oc=5
 - **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
-- **OMC Cria Painel para Analisar Sobretaxas dos EUA sobre Produtos Brasileiros**
-  - Fonte: Forbes Brasil
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTNZeWZEU0I2Qm9yOGVtWGwzWHVJWmpVcnZZQjBleGN5UW1QTEtQeDVseXpNQVBpVDBTUkJlOXJwekcxZnpCMnptU2YzQlo4RUVZSjFyT0hHMDZPZmdoaGJRRE55WkZUUUR4M05Dd1lMZ3R6TE9YNkJsNHpHTTNubU9YSThxeGYwcjRmOVEzS2lJTDJJc3hqS0dHME9GVTE3NXZKYkFIT2t3Y0EyeHBkd3QwMERfVmdZOGVJ?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 - **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
   - Fonte: UOL Notícias
   - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
+- **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
+  - Fonte: Gazeta do Povo
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
 
 ### ICE immigration
 
