@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-19 23:55 EST
+Gerado em: 2026-12-20 12:20 EST
 
-Arquivo original: `2026-12-19-23-55-tendencias-imigracao.md`
+Arquivo original: `2026-12-20-12-20-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,15 +15,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
 
-2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
-   - Fonte: Folha de S.Paulo
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
-
-3. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+2. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
    - Fonte: SBT News
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
+
+3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+   - Fonte: Folha de S.Paulo
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
 4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
    - Fonte: G1
@@ -51,18 +51,18 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
   - Fonte: VEJA
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
-- **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
+- **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
+  - Fonte: SBT News
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
 
 ### USCIS
 
 - **USCIS amplia exigência de dados no formulário N-400**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkZVM09ocjBXZDRQRTJMOUNMWTVxRXV2VGl3ZXR1eHA4OUpzeUNGWE1fQW51TC13NG1mLWdfWVJjN0lWVmlaRGJXYTI5MEVqeThEaldna2VXZ3h6ZkFON09KdmMxMXloX2dwcVQ3SU9lRHk4dzY0OGVvVlFvaTEyTTllMURteExDRnVGNk9ZTHpSTFlWZVpwREtiZGpSVkZ5M2R3UU15bEhVV1RN?oc=5
-- **Do papel ao digital: USCIS exige e-filing obrigatório**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3lXOWsxRDdlbEh4anpHUmp2amh5SHpCaUlWVmtIa3VqWFpYTWZ0Ujh1NlV0d1N4TUw1cmN6cG5UdWZ1c0ZZdG1hMGV6eWY3STQ5SldkTmpudHhCcHlaZXZoTFRIdkdXRm5Za1NPRkd3LWs5dl93N1poWmZ3cm1fTFA1NHN4SllBWGlRRk12WTNtM2djNGw3VWtB?oc=5
+- **USCIS vai exigir declarar redes sociais nos últimos 5 anos no pedido de cidadania**
+  - Fonte: bra1.com.br
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxaUGJ3ZVN6Y0hiblFSNHJjaWZKTUJoY0xhVkhPbFNaUFNEWEx6VVVDVmlrWmc3VHNISm5ZTWdsakJ6eDVpcVk4aWhTSUJhd2FYd1AxQnV2Mnk5QnVvYVUycWxDRlQ2U0NaeEJJSG9aNWVYbGNXbUtERXZFQm1kNENvNmE3MWFqUjhWdjZaTkJzM0hYVkI2c1ZDd0hjTldkN0JaQnUwdW80cVpNdXFMQmZ4U0pYcHo3THFNNzdB?oc=5
 
 ### green card
 
@@ -78,18 +78,18 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Visto de turista não permite trabalho remoto nos EUA**
   - Fonte: O GLOBO
   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHpxZVlHUm4zbjM5MkZYa0pUUkx4bVpzSERDN29LbGFQNHlZWEJKN29VdXpCX29Kck1hUkNPM0oydEZKVHltcE93d2UzSVlzUm11MGhyMjNBUVR4U1ZZSjQ0RzdPc1BtN3Yxam9EN0JleEhzYUs3NnBWYUZNTV81ZHRHZEU5aDNWb0V5WFZmVHBpN3I0QzlKcE56MGMzUDI3allJVjJLODdrTnZzQnZMZWR0U1B3VDlmLUQ4aTJB0gHMAUFVX3lxTE1KeFNfU29KZVJKY3ZMcFpqZld4eVpBMHd1Y3Z3c3J3aTRJYXN0RXFEeTdXcFNqUzNUemduN0NNN0VCQnhMRk1rNXNBemhpU25Cc01sSFdnZ0lVV3FteGFaaVQ1MUQ4Nk5lRVFOWGhvd3lyNE1VZHJVLUpwblRTQ1c2WjR3UG15bHVjWk9oY1ZNNUVLTzVCblh6S2RFTExSVXdXTnVjOEY4RTFYZVZUSFh2bHFlZXdxVkwzdVY0NExjZ3dxZnhsaHVUdEJqaA?oc=5
-- **Como tirar visto americano: passo a passo, documentos e valor da taxa**
-  - Fonte: Conexão123
-  - Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LVnNDUl91LUhhZGV0b1otSzVKUEgzOVF2LUhuMXNTU2FuVGFDLVQyS3BIZm9TNHZTUkZLcWlQR2dJRnEwUGRaZWs1MkY2Q2NyLXViYjNZVGJxczRsbWJCSTZPRk0?oc=5
+- **Fila do visto americano chega a dois meses de espera; veja por cidade**
+  - Fonte: Panrotas
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
+- **Tarifas, juros e vistos: a nova conta dos empresários brasileiros para investir nos EUA**
+  - Fonte: Exame
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0RTTmdOM2U3Z2dTVDNNeC1sME8zQnZfUmtlRGhqakk0MmIwMTVTRkRPUy05TEE4am1seTJ6WllHNWNaN1BIREpSNG0xcVotZmNTbnlQUzhIa0tuWE82QmpaUTZxazZNRnhMV1paYktkS2JYT0RVNzBpZWEtT3BqQ2RVRm9XNTQtTDl5V2lXRVQwVnI5dzBtTVhKTUNsNXJ3TkdoUEdKNExSblBEUDZ3?oc=5
 - **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
-- **Estados Unidos impõem restrições comerciais a 47 empresas; lista inclui subsidiária brasileira**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTd0U1kwcXgwNFA4aDh5MTJJTERxZDdwNlpST19mSDlIVnh4WnBXa2FDSWFRX2p2cXY4LXY4cnFTd1h2ZHRiREhDejM3bktZLXpNV2tVT1RyN1J4ZXEzbC1sRXdsbjR6WllwcWFpZlBVTmRVUlZmZEl0c3U4MFB2TmdhR0ZrblZ6X2ZFQUZRMGY0ZkxTb0wtelBTWHBlMEkwS2pZS19hejl3c3cwdS1sV1laYW5LY3PSAcYBQVVfeXFMT2NvSlNEX2ViOG5xeGxScm9Fa3lobTJiU1F0NTNsZFZvcXZlT3ZrY1AzQ3ZZRTROaW9yWXUtZGU1ZWgtbnVyUmU3anFXaUFUSnhXbjRHOU1qR3BJaEs5dDdjN1BxdTJjVzg1NTBKbjl1VnR3Y1dVcjgtdDdvQkQ2X01JU3JXeWxrVDFUaGoxSzNScVh1NkVvZWVkOEFmajhSS2xJMmZfUWFlVkpWNG9IemZnV21naVJjYjF6VmN3TkZURmctT3Zn?oc=5
 
 ### asilo nos EUA
 
@@ -102,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
+- **Argentina relata drama de sete semanas sob custódia do ICE nos EUA**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW11a2FEYy1nQmI0MXR4TVlubV9taFQ4VkU1Unl4V0JnTmNFNjM3WS01bVZyVFMzRDgwZmx0ZGRaa0ZDS1F5OU1fOHRzTlhPLU91R1Zfb1NPSnhDM3lNWlRZa0lPZzRORU5iQWxJeFYyVEI0cXVHZjRlY1RZMEpjY2RwOU0xUm1SN216RmVmTGxKbkNtTEZ1NlU2am1JRlJDQ19TcDFoZ0Q1ZzZ1WGZN?oc=5
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
-- **Agente do ICE que matou manifestante em Minneapolis é formalmente acusado de homicídio**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXpfV2pzeFdNdktKUHNkRDNZTE1xWktxdUdpMHlKaGM4SzMzT3JIaXNHOVVGMWx3d09IUVpHLTRpOUFJd1h3Rno5YWVsa1FyTzFNWG1qeDVpaFlsOW5XN0llajdkQ3ZoWktFMkJMX2JCVDJELTdfQ3RfTXAyMGhsSGdyaWRpdU4yLU42TlFyZi1TX21YZC1ySE1UQm85NFFIenp1bXJieC0yOUI4Z0N1S2RFeW1acS02OG5SWTRDMkNNb1hQandmczNPV0pYZG1QakE?oc=5
 
 
 ## Termos monitorados
