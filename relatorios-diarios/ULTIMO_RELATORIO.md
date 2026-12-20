@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-20 12:20 EST
+Gerado em: 2026-12-20 16:34 EST
 
-Arquivo original: `2026-12-20-12-20-tendencias-imigracao.md`
+Arquivo original: `2026-12-20-16-34-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,30 +10,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
-   - Fonte: VEJA
+1. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+   - Fonte: Agência Brasil
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
-2. **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
-   - Fonte: SBT News
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
-
-3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
+3. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
-5. **USCIS amplia exigência de dados no formulário N-400**
-   - Fonte: Gazeta Brazilian News
+4. **Agente de imigração dos EUA é acusado pela morte do enfermeiro Alex Pretti em Minneapolis**
+   - Fonte: Estadão
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbUZibTVPLWdNZ3JkLWhINXdoRjNyeHJCb09iVUFOemI2T0dzWno5Zkw1eHlzMmVSZzZZUzJsM2k4RndMTzJza0tSUk42aHJpcG92VlIwTVlKcEJFbWpTVFBIeGZMLUJMMXpaMnVTbG1fVDNWbm9Ja3ppeVZpdzFYaC1fNFo4a0o5WG5kS2g3N1JISG1LSHV1WEVFQVJGeFNDWW10YmY2aWVIUVRzTHBXbjBGbGdualpxcjE3T0hFQ3I?oc=5
+
+5. **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
+   - Fonte: Jornal Nossa Gente
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkZVM09ocjBXZDRQRTJMOUNMWTVxRXV2VGl3ZXR1eHA4OUpzeUNGWE1fQW51TC13NG1mLWdfWVJjN0lWVmlaRGJXYTI5MEVqeThEaldna2VXZ3h6ZkFON09KdmMxMXloX2dwcVQ3SU9lRHk4dzY0OGVvVlFvaTEyTTllMURteExDRnVGNk9ZTHpSTFlWZVpwREtiZGpSVkZ5M2R3UU15bEhVV1RN?oc=5
+   - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -48,30 +48,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA**
-  - Fonte: VEJA
-  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFMzWHgyM1ZyZ1ZKV0t5Nms4Z05YX0JrRFZiVEVlTElkZHRBNjNPUGhJWVA5REM5NzZOQnJheWx3N2F4dmpVaG9zRlV1WC1zSC1vOU1UT0YwRnJ4YmlZSm5JczB1MFVsVEJUT0VqcG93SnZvYU85SDZNa2VXTjZ3Z2Q3bnlqeTBZSlNKeV9Qa1BYdU93NldVM2F4ZG55eThaVXJCYlhSTEM2VVBtc2hXamtLajduempmMlBvaHYtQkdaU1lKaC0wYWo5ZzVoMm8?oc=5
-- **Justiça proíbe uso de Guantánamo para deter imigrantes do ICE**
-  - Fonte: SBT News
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVloQUc2NkN2ampXLU9xdmxSaGlVWVNPVTRYbFRibnZ0OUtFRTBJbGlrVERaQlhSN18zOHJRVS1mbUQ1Y0dLeS0wSmFvSzU0RG9EVHdmMHZLdTFFeUdTNDhkWGZNNjRkODZmd19RM2VkWEZhVmQwckJLN09WSU9nWnBaSVBtYWFpZkh1aDYtN0YwcDNBU2dsQ1NuRXpfd0dDY2dsWXB0TFhxV2IxUlNj?oc=5
+- **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+- **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+  - Fonte: Folha de S.Paulo
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
 ### USCIS
 
+- **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
+  - Fonte: Jornal Nossa Gente
+  - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
 - **USCIS amplia exigência de dados no formulário N-400**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkZVM09ocjBXZDRQRTJMOUNMWTVxRXV2VGl3ZXR1eHA4OUpzeUNGWE1fQW51TC13NG1mLWdfWVJjN0lWVmlaRGJXYTI5MEVqeThEaldna2VXZ3h6ZkFON09KdmMxMXloX2dwcVQ3SU9lRHk4dzY0OGVvVlFvaTEyTTllMURteExDRnVGNk9ZTHpSTFlWZVpwREtiZGpSVkZ5M2R3UU15bEhVV1RN?oc=5
-- **USCIS vai exigir declarar redes sociais nos últimos 5 anos no pedido de cidadania**
-  - Fonte: bra1.com.br
-  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxaUGJ3ZVN6Y0hiblFSNHJjaWZKTUJoY0xhVkhPbFNaUFNEWEx6VVVDVmlrWmc3VHNISm5ZTWdsakJ6eDVpcVk4aWhTSUJhd2FYd1AxQnV2Mnk5QnVvYVUycWxDRlQ2U0NaeEJJSG9aNWVYbGNXbUtERXZFQm1kNENvNmE3MWFqUjhWdjZaTkJzM0hYVkI2c1ZDd0hjTldkN0JaQnUwdW80cVpNdXFMQmZ4U0pYcHo3THFNNzdB?oc=5
 
 ### green card
 
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Estados Unidos preparam deportação de 4.400 somalis refugiados**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+- **EUA abrem caminho para deportar milhares de refugiados somalis sem green card**
+  - Fonte: InfoMoney
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlNYR19qNl90cGNEU0FiWk9vNndFRGltZnk3UjJ2cU12aGNFZHg0U05oV3IxNE9Va0EwWjdQU3J4cXNGR0hiNnJacFR2UmUydTROa0VqWWhpalhHXzdCSEZQZTBIUWM4ZWMyQVJYSXpkb3ZJbUJZR0FSM3NrVmNwc2FNckVRVERCamxwZ2lUUS11MjRLS2VuYnE1MW1jdDYxcWdldmd0cTRWMEFJRFV1TkpXOWtTSnhIeVZqdjZFcDTSAcYBQVVfeXFMTUVtM3R6Yk1NaENYMDNUc2xZVUlxdnFHUU9aN3ZDOVdSZWZlX2IxOTVzSS10Q3FqdFBxdThjTjVmcWhUakhHdUN3NlI5SEF2U2VRMVVIMXdMZmJsRHR1R0p6Z0c0VVZsS21GMmVoN3BBSHNFajdUYUhHNy1FaDY1MWFXeVNMbjVGaXdMUURvR1Q4SUpKSmxka1ZOX0FBclhiNFktNWM5Q1N2Z3RxdVM3X2Q0bG5PanZwU0VlbkU3MkVrd3BKS1Zn?oc=5
 
 ### visto americano
 
@@ -84,12 +84,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Tarifas, juros e vistos: a nova conta dos empresários brasileiros para investir nos EUA**
-  - Fonte: Exame
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0RTTmdOM2U3Z2dTVDNNeC1sME8zQnZfUmtlRGhqakk0MmIwMTVTRkRPUy05TEE4am1seTJ6WllHNWNaN1BIREpSNG0xcVotZmNTbnlQUzhIa0tuWE82QmpaUTZxazZNRnhMV1paYktkS2JYT0RVNzBpZWEtT3BqQ2RVRm9XNTQtTDl5V2lXRVQwVnI5dzBtTVhKTUNsNXJ3TkdoUEdKNExSblBEUDZ3?oc=5
 - **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
+- **Tarifas, juros e vistos: a nova conta dos empresários brasileiros para investir nos EUA**
+  - Fonte: Exame
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0RTTmdOM2U3Z2dTVDNNeC1sME8zQnZfUmtlRGhqakk0MmIwMTVTRkRPUy05TEE4am1seTJ6WllHNWNaN1BIREpSNG0xcVotZmNTbnlQUzhIa0tuWE82QmpaUTZxazZNRnhMV1paYktkS2JYT0RVNzBpZWEtT3BqQ2RVRm9XNTQtTDl5V2lXRVQwVnI5dzBtTVhKTUNsNXJ3TkdoUEdKNExSblBEUDZ3?oc=5
 
 ### asilo nos EUA
 
