@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-20 16:34 EST
+Gerado em: 2026-12-21 00:33 EST
 
-Arquivo original: `2026-12-20-16-34-tendencias-imigracao.md`
+Arquivo original: `2026-12-21-00-33-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+1. **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
+   - Fonte: Estadão
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1pNY3ZfYk5faklBUlJ1c2MwYVdlbmlVTlZ1ZDBOa1o0UUhTZkRCNXA0aWZOVGdaOXg5RGdGUkhnTlBjU1RtY2NaV3N1WFBna05MNGo5SWFXNURERmV0QmF2Tm00NWZnd3NodkVOeDYtVnBsVjVMZS1PZGMtSmNSREdZR19pNDhpcXFEUUFybS13QU45cFV1NEIxczJnTVh6UXN4cVBUcnJxR1R4MEtUNzFGRERManVo?oc=5
+
+2. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
    - Fonte: Agência Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
-2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-3. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
+4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
-
-4. **Agente de imigração dos EUA é acusado pela morte do enfermeiro Alex Pretti em Minneapolis**
-   - Fonte: Estadão
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbUZibTVPLWdNZ3JkLWhINXdoRjNyeHJCb09iVUFOemI2T0dzWno5Zkw1eHlzMmVSZzZZUzJsM2k4RndMTzJza0tSUk42aHJpcG92VlIwTVlKcEJFbWpTVFBIeGZMLUJMMXpaMnVTbG1fVDNWbm9Ja3ppeVZpdzFYaC1fNFo4a0o5WG5kS2g3N1JISG1LSHV1WEVFQVJGeFNDWW10YmY2aWVIUVRzTHBXbjBGbGdualpxcjE3T0hFQ3I?oc=5
 
 5. **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
    - Fonte: Jornal Nossa Gente
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
+  - Fonte: Estadão
+  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1pNY3ZfYk5faklBUlJ1c2MwYVdlbmlVTlZ1ZDBOa1o0UUhTZkRCNXA0aWZOVGdaOXg5RGdGUkhnTlBjU1RtY2NaV3N1WFBna05MNGo5SWFXNURERmV0QmF2Tm00NWZnd3NodkVOeDYtVnBsVjVMZS1PZGMtSmNSREdZR19pNDhpcXFEUUFybS13QU45cFV1NEIxczJnTVh6UXN4cVBUcnJxR1R4MEtUNzFGRERManVo?oc=5
 - **Estados Unidos preparam deportação de 4.400 somalis refugiados**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
-- **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
 ### USCIS
 
