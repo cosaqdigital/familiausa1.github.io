@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-21 00:33 EST
+Gerado em: 2026-12-21 16:02 EST
 
-Arquivo original: `2026-12-21-00-33-tendencias-imigracao.md`
+Arquivo original: `2026-12-21-16-02-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,10 +10,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
-   - Fonte: Estadão
+1. **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+   - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1pNY3ZfYk5faklBUlJ1c2MwYVdlbmlVTlZ1ZDBOa1o0UUhTZkRCNXA0aWZOVGdaOXg5RGdGUkhnTlBjU1RtY2NaV3N1WFBna05MNGo5SWFXNURERmV0QmF2Tm00NWZnd3NodkVOeDYtVnBsVjVMZS1PZGMtSmNSREdZR19pNDhpcXFEUUFybS13QU45cFV1NEIxczJnTVh6UXN4cVBUcnJxR1R4MEtUNzFGRERManVo?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
 2. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
    - Fonte: Agência Brasil
@@ -48,9 +48,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Imigração entra em declínio acentuado nos EUA pela primeira vez desde a década de 1930**
-  - Fonte: Estadão
-  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1pNY3ZfYk5faklBUlJ1c2MwYVdlbmlVTlZ1ZDBOa1o0UUhTZkRCNXA0aWZOVGdaOXg5RGdGUkhnTlBjU1RtY2NaV3N1WFBna05MNGo5SWFXNURERmV0QmF2Tm00NWZnd3NodkVOeDYtVnBsVjVMZS1PZGMtSmNSREdZR19pNDhpcXFEUUFybS13QU45cFV1NEIxczJnTVh6UXN4cVBUcnJxR1R4MEtUNzFGRERManVo?oc=5
+- **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+  - Fonte: Consultor Jurídico
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 - **Estados Unidos preparam deportação de 4.400 somalis refugiados**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
@@ -76,20 +76,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 ### visto americano
 
 - **Visto de turista não permite trabalho remoto nos EUA**
-  - Fonte: O GLOBO
-  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHpxZVlHUm4zbjM5MkZYa0pUUkx4bVpzSERDN29LbGFQNHlZWEJKN29VdXpCX29Kck1hUkNPM0oydEZKVHltcE93d2UzSVlzUm11MGhyMjNBUVR4U1ZZSjQ0RzdPc1BtN3Yxam9EN0JleEhzYUs3NnBWYUZNTV81ZHRHZEU5aDNWb0V5WFZmVHBpN3I0QzlKcE56MGMzUDI3allJVjJLODdrTnZzQnZMZWR0U1B3VDlmLUQ4aTJB0gHMAUFVX3lxTE1KeFNfU29KZVJKY3ZMcFpqZld4eVpBMHd1Y3Z3c3J3aTRJYXN0RXFEeTdXcFNqUzNUemduN0NNN0VCQnhMRk1rNXNBemhpU25Cc01sSFdnZ0lVV3FteGFaaVQ1MUQ4Nk5lRVFOWGhvd3lyNE1VZHJVLUpwblRTQ1c2WjR3UG15bHVjWk9oY1ZNNUVLTzVCblh6S2RFTExSVXdXTnVjOEY4RTFYZVZUSFh2bHFlZXdxVkwzdVY0NExjZ3dxZnhsaHVUdEJqaA?oc=5
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
 - **Fila do visto americano chega a dois meses de espera; veja por cidade**
   - Fonte: Panrotas
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5
-- **Tarifas, juros e vistos: a nova conta dos empresários brasileiros para investir nos EUA**
-  - Fonte: Exame
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0RTTmdOM2U3Z2dTVDNNeC1sME8zQnZfUmtlRGhqakk0MmIwMTVTRkRPUy05TEE4am1seTJ6WllHNWNaN1BIREpSNG0xcVotZmNTbnlQUzhIa0tuWE82QmpaUTZxazZNRnhMV1paYktkS2JYT0RVNzBpZWEtT3BqQ2RVRm9XNTQtTDl5V2lXRVQwVnI5dzBtTVhKTUNsNXJ3TkdoUEdKNExSblBEUDZ3?oc=5
+- **Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdS1XTldxdjhGV0VQdFlFUU9wWmNVZDNpX0VZdGgyTUZZSnpzN3NpMXhFdDYtMkVrSDAxbDZlQ3FnMlpFME9xZTRqVzE2bEdtVEdrN3J2T0JaWVVYVnZILTNfNktZY0J3MXd3c0tKVGFIVnZudUFIRTJjU2VlVXRkWDA5cWk1Y0NYU2llelBRZXV5ZUVpZlJTUmlyclJOOGdtZ2NFWi0wb21YUjlyc0M3WW90bTFNT2ZPT1hZSS1YWnVNaFk2S2RvZi0teUpvQ2xsc3NtOGdoRjh1RkU?oc=5
+- **Brasil deve vencer disputa contra tarifaço na OMC, mas sem efeito prático, diz Roberto Azevêdo**
+  - Fonte: Times Brasil | CNBC
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxON2F1TThhRUFlSTZsM2Rfb2Q4eWpTR2IwV2hFX3BTemFVLVFsZ3U2WDZGSERPS05UaWlBSUNVbk52a2F0VWdRM0xpcm9yTmpHRmVoaTFRcUZYWUcxbTBjb2xxTkVERW1HV0xON3FkYTNVNF9GQTB2N2pfTXlFQV93eWVVOHg5WUV5Yk95b3pfTlM0enZ1Ri1lSjNKT3Q5LU51M2o5YzdNRml0c295MVdBSWlEVWIzc1h6SHZaeA?oc=5
 
 ### asilo nos EUA
 
@@ -102,9 +102,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
-- **Argentina relata drama de sete semanas sob custódia do ICE nos EUA**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxQZW11a2FEYy1nQmI0MXR4TVlubV9taFQ4VkU1Unl4V0JnTmNFNjM3WS01bVZyVFMzRDgwZmx0ZGRaa0ZDS1F5OU1fOHRzTlhPLU91R1Zfb1NPSnhDM3lNWlRZa0lPZzRORU5iQWxJeFYyVEI0cXVHZjRlY1RZMEpjY2RwOU0xUm1SN216RmVmTGxKbkNtTEZ1NlU2am1JRlJDQ19TcDFoZ0Q1ZzZ1WGZN?oc=5
+- **Imigrante mexicano morre sob custódia do ICE; mortes passam de 30 no ano**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1Z6akNKX1lmRGRjdUVTaTN6dThEM2NETHlic2JYNHcyQzZCaGd3ODRJNmM3N1hJLXh4X2pZREZhWTExRzJDdTBNWlNZV0x5blU2b1VjTzhDS0dOcUxQUkF3aUtrTXpSVFhPSmVHd001eU1mTGZ5R2tjVVVNaEVDMEpWRGI2bEw2UDVWQ3g3d2NpMUxvWWd6LTQzSm5EWWItT05UVTRDUFhQd2FfQUt0eXEteDZNbEliZ0tNMGdvX0kwMDBUZ1FabTIwemIxUThL?oc=5
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
