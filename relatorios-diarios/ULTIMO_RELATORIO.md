@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-22 01:40 EST
+Gerado em: 2026-12-22 14:18 EST
 
-Arquivo original: `2026-12-22-01-40-tendencias-imigracao.md`
+Arquivo original: `2026-12-22-14-18-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
+1. **Juízes militares negam refúgio e deportam imigrantes nos EUA**
    - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
-2. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
-   - Fonte: Agência Brasil
+2. **Simone Mendes barrada na imigração dos EUA; entenda o caso**
+   - Fonte: iG Turismo
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
 
-3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
-   - Fonte: Folha de S.Paulo
+3. **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
+   - Fonte: UOL Notícias
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
 
-4. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-   - Fonte: G1
+4. **Green Card para brasileiros soma 1.431 pedidos nos EUA**
+   - Fonte: Portal ABC do ABC
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9xSEZmSmZxemlhN3UzXzZzYVViSWdvV19GNlZvSnhlVURKS3ZqSk1sbUpMZFZkZ191QmU2bEROYUg2UjU4V1ZiYW1kbDktSjJUY25MdURmNk9VemJCb3NENDNxOXlrbThmczFncS1rWmhrUnhISkRRT1ZPMkdIQQ?oc=5
 
 5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
    - Fonte: Gazeta Brazilian News
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
+- **Juízes militares negam refúgio e deportam imigrantes nos EUA**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
-- **Estados Unidos preparam deportação de 4.400 somalis refugiados**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+- **Simone Mendes barrada na imigração dos EUA; entenda o caso**
+  - Fonte: iG Turismo
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
 
 ### USCIS
 
@@ -69,27 +69,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
+- **EUA ampliam o rigor na concessão de vistos: Até suas opiniões poderão ser avaliadas**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPZk5ReDl4TkJwTEl2R2NHRU8telhueUJuN09GZ3Y2NXVrRHh6YlFjd3h5U0p5Wng3ejVSajVmWTdXaWljbEk5a0tIUmdzN1hXTldtRjZFd2cwd3UxN0xLRjY5VlQwSjQ2aW8tVjZNWjFweTBlUTJ3VWxfckJqR1BaNnpYcXo0S0tibjNnQ0lTdFk4YUduSV9vWTNNNE1KVzU1OHYxbVI5enRIVDljZGpZ?oc=5
 
 ### visto americano
 
-- **Visto de turista não permite trabalho remoto nos EUA**
-  - Fonte: Valor Econômico
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **Simone Mendes e família têm entrada negada nos EUA por problema com visto**
+  - Fonte: UOL
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0ZORmVqMnRtNmVTT3lPeXZYTTNGeVcyTmo4OUVvU2d1MTlXaVhaTkcyUGR1LWJTVi05WldoSVA1em5uYWI5UmtUcG4yaDM0YzZzX3VwbEh5dmd0VXpqNmlOaXpKOG10WlA4T3BiNHczRWhnRG5OMnJQZWx4WnVaMUxtY3hSQ2J1Vm1JMTNkOUxybzhlUlVCS1VWclZpWGdQYzNjTjZ5V01ZalZSemlMSEZHV1pjelpCRks1eTdlM3FmRUFlTVpZb25KZGhLZw?oc=5
+- **China cobra que EUA não prejudiquem laços com a América Latina após revogação de vistos**
+  - Fonte: Estadão
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDN2TEdxZU5uMnh0bGttR0NlN0FWamZvUGZLM3Vnd2R0V3BfRkdGS3ZoS1pBZWlWZUNCaGhKbGxVaUlCVVZGZm8wNmZNSGF1ZGVXd181OFVuTFRpeHQ4SXJ2cV9RSnJmUUc2LUdkcmZnbUJ2V3k1VTRvcFM5UmhETVdjVW04cFpDNnE4V2VfaFc5dklPdlU2YlhRbHNieUpZQ1gxNUF1UDR5a2pqOWpNZkszV2pOQU80d2lUM3dKNXBzU2FwYW5YcDJjdW1MQdIB0wFBVV95cUxQV2RLVUJlWEpLTVpZSHRSNkdhck5vcVhhbThhOV81WU1id21TV3RVWlplZlNCdDZtQ3V1TTlUN3dWejJBak9QMmZabEU1c3J1LXJRaE1kUC1aMFF0MnJqV2w3MmUyX3VsY3RPMG5iekhRQXNpNTBNX3NfU2dVZUM2M3ZIcFdpTS1Fa1pvcVRXQnVQSGg2eHFlVElLQ0N3azlEQVhfcTYzNnRxMEVncER4SmtLYUt6VjJsYjc5czNlUHBjRDJzOHdGNVFtVWtMQzU5ZTNj?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdS1XTldxdjhGV0VQdFlFUU9wWmNVZDNpX0VZdGgyTUZZSnpzN3NpMXhFdDYtMkVrSDAxbDZlQ3FnMlpFME9xZTRqVzE2bEdtVEdrN3J2T0JaWVVYVnZILTNfNktZY0J3MXd3c0tKVGFIVnZudUFIRTJjU2VlVXRkWDA5cWk1Y0NYU2llelBRZXV5ZUVpZlJTUmlyclJOOGdtZ2NFWi0wb21YUjlyc0M3WW90bTFNT2ZPT1hZSS1YWnVNaFk2S2RvZi0teUpvQ2xsc3NtOGdoRjh1RkU?oc=5
-- **Deputados brasileiros manifesta solidariedade a Cuba e critica sanções dos Estados Unidos**
-  - Fonte: Vero Notícias
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbl8wZVdSSnVKeHc1OXBXMFJfZndhZUJxVGZuUkVRSjVnUXp3V0dqcl9aYVVrSTQxR01UbndERHFOZzcxWl9PTk1tRHhvR3pCRzc5TjVkWEM2aFE2NHhKNEp2ell0M2lQZElpaHlheV9pRWdoWlNCeXE5WEZOV1NNZW1xcmkzb1M3WVpuUFlqVDdRUkdnVTBFdzlKSU5Sbzk2SmptZXhucHA4YnVaTGJzTjZ4TkRXNTYxanFmbDZLSHZwQQ?oc=5
+- **Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia**
+  - Fonte: BBC
+  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKb1JHVFpQN3JacFZpUGF2Q19WZEZTcGp2MWRfVkMwSlRBR21felF6UHQtd2dKc3ZyYXVySTNnUkxsSlhUQk1XR1dxc2NGZjFaZHJhU3czX3Y0bGVZcEIyc1Rpd9IBaEFVX3lxTE5mMncwa0RxM0xTN1VsXzlqT0VtX3M2QnU2MTJLZ1g4dUhnUTRSSURWaTE4aHkxVXVtWWtIOVQ1Rm04U2xsdzVYMGF3SHdGT3FWc2FaWEZWWTEzR2VuSXBmZHU0dTZqMW50?oc=5
+- **O alerta de deputados brasileiros sobre colapso em Cuba e risco de intervenção dos EUA**
+  - Fonte: CartaCapital
+  - Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JnbE00dERWdjFtR0RHb1BWY0E0YkNUMUJrZ24xSnVuSTRlQkFyalJaYzRCbEwzUGRaX2hXclNhamdSc2dIekJzSzBPRnFnbTlvYS1RQVphOVJiWjQ5MGRvNXQ1b2lIS2dBMWZJNjZfRl9qTnZLTWlhZ0NNTV9ENEl4N2EtSllZbXVyZ1BfbWU0SWZ0YThEYzJIY2k0OGc2TTNQLS02Qi1faWJNemcxclV1U3BrbVRZU0lFNmFqYVBlSENwX1ow?oc=5
 
 ### asilo nos EUA
 
