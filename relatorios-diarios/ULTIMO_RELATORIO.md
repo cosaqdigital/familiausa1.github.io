@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-21 19:32 EST
+Gerado em: 2026-12-22 01:40 EST
 
-Arquivo original: `2026-12-21-19-32-tendencias-imigracao.md`
+Arquivo original: `2026-12-22-01-40-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -69,27 +69,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **EUA abrem caminho para deportar milhares de refugiados somalis sem green card**
-  - Fonte: InfoMoney
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNlNYR19qNl90cGNEU0FiWk9vNndFRGltZnk3UjJ2cU12aGNFZHg0U05oV3IxNE9Va0EwWjdQU3J4cXNGR0hiNnJacFR2UmUydTROa0VqWWhpalhHXzdCSEZQZTBIUWM4ZWMyQVJYSXpkb3ZJbUJZR0FSM3NrVmNwc2FNckVRVERCamxwZ2lUUS11MjRLS2VuYnE1MW1jdDYxcWdldmd0cTRWMEFJRFV1TkpXOWtTSnhIeVZqdjZFcDTSAcYBQVVfeXFMTUVtM3R6Yk1NaENYMDNUc2xZVUlxdnFHUU9aN3ZDOVdSZWZlX2IxOTVzSS10Q3FqdFBxdThjTjVmcWhUakhHdUN3NlI5SEF2U2VRMVVIMXdMZmJsRHR1R0p6Z0c0VVZsS21GMmVoN3BBSHNFajdUYUhHNy1FaDY1MWFXeVNMbjVGaXdMUURvR1Q4SUpKSmxka1ZOX0FBclhiNFktNWM5Q1N2Z3RxdVM3X2Q0bG5PanZwU0VlbkU3MkVrd3BKS1Zn?oc=5
+- **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
 
 ### visto americano
 
 - **Visto de turista não permite trabalho remoto nos EUA**
   - Fonte: Valor Econômico
   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
-- **EUA restringem vistos de ativistas pró-Palestina presos no Reino Unido**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXNMX3cxdmJLSkdLcndqQXA0TE1vSnZ4cjdKYnZTTlRUSTRwN2lzSHBQZjhhZWNMWlAxaklfbkxlbl9GRHJodTlUNGh2MVRXaXpNZ1IwbTIyTEZwOHlBVE83NjBqeWhVUGNsSXpOUEdCYllncC04QjNLZW1Cd3h1cGNyUXd5bG5XTV9IckNnRTNVUlhoOTRVZm5RM1locVd3ZUtJaFNmNUdtdzYtTGNYS1V2Ykp3Smk4UDg1Mg?oc=5
+- **Fila do visto americano chega a dois meses de espera; veja por cidade**
+  - Fonte: Panrotas
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo**
   - Fonte: CNN Brasil
   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdS1XTldxdjhGV0VQdFlFUU9wWmNVZDNpX0VZdGgyTUZZSnpzN3NpMXhFdDYtMkVrSDAxbDZlQ3FnMlpFME9xZTRqVzE2bEdtVEdrN3J2T0JaWVVYVnZILTNfNktZY0J3MXd3c0tKVGFIVnZudUFIRTJjU2VlVXRkWDA5cWk1Y0NYU2llelBRZXV5ZUVpZlJTUmlyclJOOGdtZ2NFWi0wb21YUjlyc0M3WW90bTFNT2ZPT1hZSS1YWnVNaFk2S2RvZi0teUpvQ2xsc3NtOGdoRjh1RkU?oc=5
-- **Brasil deve vencer disputa contra tarifaço na OMC, mas sem efeito prático, diz Roberto Azevêdo**
-  - Fonte: Times Brasil | CNBC
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxON2F1TThhRUFlSTZsM2Rfb2Q4eWpTR2IwV2hFX3BTemFVLVFsZ3U2WDZGSERPS05UaWlBSUNVbk52a2F0VWdRM0xpcm9yTmpHRmVoaTFRcUZYWUcxbTBjb2xxTkVERW1HV0xON3FkYTNVNF9GQTB2N2pfTXlFQV93eWVVOHg5WUV5Yk95b3pfTlM0enZ1Ri1lSjNKT3Q5LU51M2o5YzdNRml0c295MVdBSWlEVWIzc1h6SHZaeA?oc=5
+- **Deputados brasileiros manifesta solidariedade a Cuba e critica sanções dos Estados Unidos**
+  - Fonte: Vero Notícias
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbl8wZVdSSnVKeHc1OXBXMFJfZndhZUJxVGZuUkVRSjVnUXp3V0dqcl9aYVVrSTQxR01UbndERHFOZzcxWl9PTk1tRHhvR3pCRzc5TjVkWEM2aFE2NHhKNEp2ell0M2lQZElpaHlheV9pRWdoWlNCeXE5WEZOV1NNZW1xcmkzb1M3WVpuUFlqVDdRUkdnVTBFdzlKSU5Sbzk2SmptZXhucHA4YnVaTGJzTjZ4TkRXNTYxanFmbDZLSHZwQQ?oc=5
 
 ### asilo nos EUA
 
