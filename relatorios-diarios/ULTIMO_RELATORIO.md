@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-21 16:02 EST
+Gerado em: 2026-12-21 19:32 EST
 
-Arquivo original: `2026-12-21-16-02-tendencias-imigracao.md`
+Arquivo original: `2026-12-21-19-32-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,7 +10,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+1. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
    - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
@@ -30,10 +30,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
-5. **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
-   - Fonte: Jornal Nossa Gente
+5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
+   - Fonte: Gazeta Brazilian News
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -48,7 +48,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+- **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 - **Estados Unidos preparam deportação de 4.400 somalis refugiados**
@@ -57,12 +57,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### USCIS
 
+- **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
+  - Fonte: Gazeta Brazilian News
+  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
 - **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
   - Fonte: Jornal Nossa Gente
   - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
-- **USCIS amplia exigência de dados no formulário N-400**
-  - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkZVM09ocjBXZDRQRTJMOUNMWTVxRXV2VGl3ZXR1eHA4OUpzeUNGWE1fQW51TC13NG1mLWdfWVJjN0lWVmlaRGJXYTI5MEVqeThEaldna2VXZ3h6ZkFON09KdmMxMXloX2dwcVQ3SU9lRHk4dzY0OGVvVlFvaTEyTTllMURteExDRnVGNk9ZTHpSTFlWZVpwREtiZGpSVkZ5M2R3UU15bEhVV1RN?oc=5
 
 ### green card
 
@@ -78,9 +78,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Visto de turista não permite trabalho remoto nos EUA**
   - Fonte: Valor Econômico
   - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
-- **Fila do visto americano chega a dois meses de espera; veja por cidade**
-  - Fonte: Panrotas
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQcktUWXRJVWl3d2Z3NzROOHNqaTFVOTlVYS1vWHFTVTFSOHN1dzFsdjRaY1hnRmdzRTAxYVRBdE1VbUZ1MzVKZDBaRVVweHlZZUdoTVIyN2lzaWJURkFMQUdmZ2tnTzgwSEJsaHdOOGJTRFRRTjlDdnVHYzhlWWJ0RmlFYWlsT0xQTWZ2ZDdqbXZERnRndDQzSExHb2NIVUN3WFJMQVB2dlFLWGV5dDN3bFczNmhPR1QzZ0RsalRuTWliVUV3eEFLNUtMdHNKZw?oc=5
+- **EUA restringem vistos de ativistas pró-Palestina presos no Reino Unido**
+  - Fonte: Opera Mundi
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXNMX3cxdmJLSkdLcndqQXA0TE1vSnZ4cjdKYnZTTlRUSTRwN2lzSHBQZjhhZWNMWlAxaklfbkxlbl9GRHJodTlUNGh2MVRXaXpNZ1IwbTIyTEZwOHlBVE83NjBqeWhVUGNsSXpOUEdCYllncC04QjNLZW1Cd3h1cGNyUXd5bG5XTV9IckNnRTNVUlhoOTRVZm5RM1locVd3ZUtJaFNmNUdtdzYtTGNYS1V2Ykp3Smk4UDg1Mg?oc=5
 
 ### brasileiros nos Estados Unidos
 
