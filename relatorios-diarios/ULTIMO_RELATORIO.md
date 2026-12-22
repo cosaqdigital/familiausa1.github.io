@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-22 14:18 EST
+Gerado em: 2026-12-22 18:02 EST
 
-Arquivo original: `2026-12-22-14-18-tendencias-imigracao.md`
+Arquivo original: `2026-12-22-18-02-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,7 +10,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+1. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
    - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
@@ -30,10 +30,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9xSEZmSmZxemlhN3UzXzZzYVViSWdvV19GNlZvSnhlVURKS3ZqSk1sbUpMZFZkZ191QmU2bEROYUg2UjU4V1ZiYW1kbDktSjJUY25MdURmNk9VemJCb3NENDNxOXlrbThmczFncS1rWmhrUnhISkRRT1ZPMkdIQQ?oc=5
 
-5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
-   - Fonte: Gazeta Brazilian News
+5. **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
+   - Fonte: Brazilian Times
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0dnZXRrM3hRU2owTWtKUE8xUFI1M2g3bGVQcDI0RUpnLXYxZ1FYMFpCblR1OTd3TU1lXzl3V1BlVGp2NTViS1hfZll2dUY2TF9iWUhBNi1IbWxWQkJZbTJmb0hGMF8zMmhMY1NJMVlfNkNxUlFDa1hwQWF4SEZCZGlsYnpGUkFpVGxGVFlxWm51QU5OWFVPX1ZxZFVOczJ3cUl1dFFNUTIzLWM3VDMyRXJPY0RIMmoxazJWRWVHRXJhUUg1bFN3Snl2bTFrWk1F?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -48,7 +48,7 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Juízes militares negam refúgio e deportam imigrantes nos EUA**
+- **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 - **Simone Mendes barrada na imigração dos EUA; entenda o caso**
@@ -57,12 +57,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### USCIS
 
+- **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
+  - Fonte: Brazilian Times
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0dnZXRrM3hRU2owTWtKUE8xUFI1M2g3bGVQcDI0RUpnLXYxZ1FYMFpCblR1OTd3TU1lXzl3V1BlVGp2NTViS1hfZll2dUY2TF9iWUhBNi1IbWxWQkJZbTJmb0hGMF8zMmhMY1NJMVlfNkNxUlFDa1hwQWF4SEZCZGlsYnpGUkFpVGxGVFlxWm51QU5OWFVPX1ZxZFVOczJ3cUl1dFFNUTIzLWM3VDMyRXJPY0RIMmoxazJWRWVHRXJhUUg1bFN3Snl2bTFrWk1F?oc=5
 - **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
-- **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
-  - Fonte: Jornal Nossa Gente
-  - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
 
 ### green card
 
@@ -75,30 +75,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
+- **Flávio ataca Moraes e diz que operação busca dificultar visto americano**
+  - Fonte: Metrópoles
+  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNczgxdXRuQkZjRDBja29XMHFyTzE1VkREX2NYbWY4WnlGdTFQWmR6SThCRjNPaVcwejBGbzRxN05pSnFKMENIZHN3RnJsS3MwRTVkTWVpU0F6RUtIQS1xY0pYOHVYdjNjQ2cxM016ZXlJY19MOEpMSDhETjJTWXdkaFVmdUFvUXFidjVTU1lQdlVHWUFaVFMxdmxTNEJlVHRzRGd2M1Nn?oc=5
 - **Simone Mendes e família têm entrada negada nos EUA por problema com visto**
   - Fonte: UOL
   - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQN0ZORmVqMnRtNmVTT3lPeXZYTTNGeVcyTmo4OUVvU2d1MTlXaVhaTkcyUGR1LWJTVi05WldoSVA1em5uYWI5UmtUcG4yaDM0YzZzX3VwbEh5dmd0VXpqNmlOaXpKOG10WlA4T3BiNHczRWhnRG5OMnJQZWx4WnVaMUxtY3hSQ2J1Vm1JMTNkOUxybzhlUlVCS1VWclZpWGdQYzNjTjZ5V01ZalZSemlMSEZHV1pjelpCRks1eTdlM3FmRUFlTVpZb25KZGhLZw?oc=5
-- **China cobra que EUA não prejudiquem laços com a América Latina após revogação de vistos**
-  - Fonte: Estadão
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDN2TEdxZU5uMnh0bGttR0NlN0FWamZvUGZLM3Vnd2R0V3BfRkdGS3ZoS1pBZWlWZUNCaGhKbGxVaUlCVVZGZm8wNmZNSGF1ZGVXd181OFVuTFRpeHQ4SXJ2cV9RSnJmUUc2LUdkcmZnbUJ2V3k1VTRvcFM5UmhETVdjVW04cFpDNnE4V2VfaFc5dklPdlU2YlhRbHNieUpZQ1gxNUF1UDR5a2pqOWpNZkszV2pOQU80d2lUM3dKNXBzU2FwYW5YcDJjdW1MQdIB0wFBVV95cUxQV2RLVUJlWEpLTVpZSHRSNkdhck5vcVhhbThhOV81WU1id21TV3RVWlplZlNCdDZtQ3V1TTlUN3dWejJBak9QMmZabEU1c3J1LXJRaE1kUC1aMFF0MnJqV2w3MmUyX3VsY3RPMG5iekhRQXNpNTBNX3NfU2dVZUM2M3ZIcFdpTS1Fa1pvcVRXQnVQSGg2eHFlVElLQ0N3azlEQVhfcTYzNnRxMEVncER4SmtLYUt6VjJsYjc5czNlUHBjRDJzOHdGNVFtVWtMQzU5ZTNj?oc=5
 
 ### brasileiros nos Estados Unidos
 
+- **Félix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcmN3ZUtIUDAxWHBULWhuME9FdVlsZS1OTTYwS1pQTjhWSW9XX2V5SGgwY0hSOUhUcFF1MnN0b2htTUx4WXRJMEprRkVwb3pEcE5PTWsxZ1VydmRkRmc2V1JDWDJVRTRiV3RERTFpOW1xUW1vZlhOYnRFU0hjbUVaQlI1WnVOVGV0WW5aWHZfM0NFSDNsRnhkUUZZV1d6UDZOV0Faa1BqZnpHXzZYOUJEVXhkT3JOWi1YREUySllkZ09oUTI5MVhWbHd5eUdyUGRYWVNkWjFDUGFmX0pPd3NpVWVNUkk3LVZNMTNJSUhPblB2WHR1cFRFbmowbXpnd9IBjAJBVV95cUxNeEcyeUp2MnNTSkZ5MXFNdlhqcExNekRJZ0xXM3pxYnlUUlF5VHVBZmsyUFA5ZXN1TEsxd2w5bUFmTTM5Yzh0dU5NMVNIemFOTm1rVDdyTDA1RTM3U1QzWnd3UGlxWjRYNWJ3a3VKRWhYa0pJQ2g4eWtSbkttYXNZcGpXTUlXNlB5Sks1Um8ycUNZQ2JlLVBYUHBSNDJRWFhzNjE4WDdWLTZqc2laT2x6SlFhT1RvV2xuMjJFTmJFQWlWNUkwTUc3RDQtV0ZkdHZ6N0l6d0ZhNURuM2NXLU9Fa09wUU1aTFB3M2RJUG9hcFJyemM2TlQzSUxPZENydXBoMERyT2Jua2xMNWg4?oc=5
 - **Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia**
   - Fonte: BBC
   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKb1JHVFpQN3JacFZpUGF2Q19WZEZTcGp2MWRfVkMwSlRBR21felF6UHQtd2dKc3ZyYXVySTNnUkxsSlhUQk1XR1dxc2NGZjFaZHJhU3czX3Y0bGVZcEIyc1Rpd9IBaEFVX3lxTE5mMncwa0RxM0xTN1VsXzlqT0VtX3M2QnU2MTJLZ1g4dUhnUTRSSURWaTE4aHkxVXVtWWtIOVQ1Rm04U2xsdzVYMGF3SHdGT3FWc2FaWEZWWTEzR2VuSXBmZHU0dTZqMW50?oc=5
-- **O alerta de deputados brasileiros sobre colapso em Cuba e risco de intervenção dos EUA**
-  - Fonte: CartaCapital
-  - Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1JnbE00dERWdjFtR0RHb1BWY0E0YkNUMUJrZ24xSnVuSTRlQkFyalJaYzRCbEwzUGRaX2hXclNhamdSc2dIekJzSzBPRnFnbTlvYS1RQVphOVJiWjQ5MGRvNXQ1b2lIS2dBMWZJNjZfRl9qTnZLTWlhZ0NNTV9ENEl4N2EtSllZbXVyZ1BfbWU0SWZ0YThEYzJIY2k0OGc2TTNQLS02Qi1faWJNemcxclV1U3BrbVRZU0lFNmFqYVBlSENwX1ow?oc=5
 
 ### asilo nos EUA
 
-- **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
 - **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
+- **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
 
 ### ICE immigration
 
