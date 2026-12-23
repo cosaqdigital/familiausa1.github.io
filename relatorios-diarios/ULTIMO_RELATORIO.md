@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-23 13:58 EST
+Gerado em: 2026-12-23 17:54 EST
 
-Arquivo original: `2026-12-23-13-58-tendencias-imigracao.md`
+Arquivo original: `2026-12-23-17-54-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,15 +15,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
-2. **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
-   - Fonte: UOL Notícias
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
-
-3. **Simone Mendes barrada na imigração dos EUA; entenda o caso**
+2. **Simone Mendes barrada na imigração dos EUA; entenda o caso**
    - Fonte: iG Turismo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
+
+3. **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
+   - Fonte: UOL Notícias
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
 
 4. **Simone Mendes e família são barrados pela imigração dos EUA e retornam ao Brasil**
    - Fonte: AcheiUSA
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
-- **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
+- **Simone Mendes barrada na imigração dos EUA; entenda o caso**
+  - Fonte: iG Turismo
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
 
 ### USCIS
 
@@ -96,9 +96,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
-- **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 
 ### ICE immigration
 
