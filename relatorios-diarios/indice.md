@@ -1,5 +1,6 @@
 # Índice de relatórios diários
 
+- 2026-12-23 13:58 EST — [2026-12-23-13-58-tendencias-imigracao.md](2026-12-23-13-58-tendencias-imigracao.md)
 - 2026-12-23 00:56 EST — [2026-12-23-00-56-tendencias-imigracao.md](2026-12-23-00-56-tendencias-imigracao.md)
 - 2026-12-22 18:02 EST — [2026-12-22-18-02-tendencias-imigracao.md](2026-12-22-18-02-tendencias-imigracao.md)
 - 2026-12-22 14:18 EST — [2026-12-22-14-18-tendencias-imigracao.md](2026-12-22-14-18-tendencias-imigracao.md)
