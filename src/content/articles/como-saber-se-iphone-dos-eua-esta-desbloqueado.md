@@ -17,6 +17,7 @@ image: "https://familiausa1.com/assets/images/familiausa1-share.svg"
 excerpt: "O passo a passo para conferir o bloqueio de operadora antes de pagar por um iPhone americano."
 relatedSlugs:
   - "iphone-comprado-nos-eua-funciona-no-brasil"
+  - "pode-trazer-iphone-dos-eua-para-o-brasil"
   - "esim-iphone-americano-funciona-no-brasil"
   - "iphone-dos-eua-ou-do-brasil-diferencas"
 affiliate:

@@ -24,6 +24,7 @@ excerpt: "Compare Apple Store, Best Buy e Amazon antes de comprar iPhone nos EUA
 relatedSlugs:
   - "iphone-nos-eua-vale-a-pena-2026"
   - "iphone-comprado-nos-eua-funciona-no-brasil"
+  - "pode-trazer-iphone-dos-eua-para-o-brasil"
   - "vale-a-pena-fazer-compras-nos-eua-2026"
   - "o-que-nao-comprar-nos-eua-2026"
 faq:

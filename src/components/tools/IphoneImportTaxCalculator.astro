@@ -1,0 +1,274 @@
+<section class="import-tax-calculator" data-import-tax-calculator aria-labelledby="calculadora-imposto-iphone">
+  <div class="calculator-heading">
+    <p class="calculator-kicker">Ferramenta gratuita</p>
+    <h2 id="calculadora-imposto-iphone">Calculadora estimada de imposto da bagagem</h2>
+    <p>
+      Simule bagagem acompanhada sem enviar dados. A ferramenta aplica 50% sobre o excedente da cota informada;
+      o cálculo oficial deve ser feito na e-DBV.
+    </p>
+  </div>
+
+  <div class="calculator-form">
+    <div class="calculator-fields">
+      <label>
+        <span>Valor do iPhone (US$)</span>
+        <input name="iphoneValue" type="text" inputmode="decimal" placeholder="0,00" aria-describedby="calculadora-formato-valor" />
+      </label>
+
+      <label>
+        <span>Outras compras tributáveis (US$)</span>
+        <input name="otherTaxablePurchases" type="text" inputmode="decimal" placeholder="0,00" aria-describedby="calculadora-formato-valor" />
+      </label>
+
+      <label>
+        <span>Modalidade de chegada ao Brasil</span>
+        <select name="arrivalMode">
+          <option value="air-sea">Aérea ou marítima</option>
+          <option value="land-river-lake">Terrestre, fluvial ou lacustre</option>
+        </select>
+      </label>
+    </div>
+    <p class="calculator-help" id="calculadora-formato-valor">
+      Use vírgula ou ponto para os centavos, sem separador de milhar. Deixe em branco se não houver compra.
+    </p>
+
+    <fieldset class="calculator-options">
+      <legend>Condições da simulação</legend>
+      <label class="calculator-check">
+        <input name="quotaAvailable" type="checkbox" checked />
+        <span>Minha cota está disponível neste intervalo de 30 dias.</span>
+      </label>
+      <label class="calculator-check">
+        <input name="personalUseExemption" type="checkbox" />
+        <span>Este é meu único celular e atende às condições oficiais de uso pessoal.</span>
+      </label>
+      <p class="calculator-help">
+        Marque a isenção pessoal apenas se o aparelho for efetivamente de uso próprio, estiver em uso e for
+        compatível com as circunstâncias da viagem. Abrir a caixa, ativar ou inserir um chip não garante isenção.
+      </p>
+      <label class="calculator-check">
+        <input name="withinBaggageLimits" type="checkbox" aria-describedby="calculadora-limites-bagagem" />
+        <span>Confirmei que os bens são de bagagem acompanhada, sem finalidade comercial e dentro dos limites de quantidade.</span>
+      </label>
+      <p class="calculator-help" id="calculadora-limites-bagagem">
+        A ferramenta não verifica quantidades nem prevê o enquadramento pela fiscalização.
+        Se exceder os limites ou não souber se seus bens se enquadram, consulte as
+        <a href="#mais-de-um-aparelho-ou-iphone-para-presente">regras de quantidade</a> e a Receita Federal.
+      </p>
+    </fieldset>
+
+    <p class="calculator-error" data-calculator-status role="status">Confirme as condições da bagagem para simular.</p>
+    <noscript><p>A simulação requer JavaScript. Consulte a orientação oficial da e-DBV logo abaixo.</p></noscript>
+  </div>
+
+  <div class="calculator-results" aria-live="polite" aria-atomic="true">
+    <div><span>Total tributável</span><strong data-result="taxableTotal">—</strong></div>
+    <div><span>Cota aplicada</span><strong data-result="applicableQuota">—</strong></div>
+    <div><span>Valor excedente</span><strong data-result="excess">—</strong></div>
+    <div class="calculator-result-emphasis"><span>Imposto estimado</span><strong data-result="estimatedTax">—</strong></div>
+    <div><span>Valor das compras + imposto</span><strong data-result="totalWithTax">—</strong></div>
+  </div>
+
+  <p class="calculator-disclaimer">
+    Estimativa informativa. Um resultado de US$ 0 não confirma isenção nem dispensa declaração.
+    Não inclui multa, conversão cambial, cota adicional de free shop nem outros regimes.
+    Quando a declaração for exigida, use a <a href="#quando-e-como-declarar-pela-e-dbv">e-DBV para o cálculo oficial</a>.
+  </p>
+</section>
+
+<script>
+  import { calculateImportTax } from "../../lib/importTaxCalculator.mjs";
+
+  const currency = new Intl.NumberFormat("pt-BR", {
+    style: "currency",
+    currency: "USD",
+    minimumFractionDigits: 2
+  });
+
+  document.querySelectorAll("[data-import-tax-calculator]").forEach((calculator) => {
+    if (!(calculator instanceof HTMLElement)) return;
+
+    const iphoneInput = calculator.querySelector<HTMLInputElement>('[name="iphoneValue"]');
+    const otherInput = calculator.querySelector<HTMLInputElement>('[name="otherTaxablePurchases"]');
+    const arrival = calculator.querySelector<HTMLSelectElement>('[name="arrivalMode"]');
+    const quota = calculator.querySelector<HTMLInputElement>('[name="quotaAvailable"]');
+    const personalUse = calculator.querySelector<HTMLInputElement>('[name="personalUseExemption"]');
+    const scope = calculator.querySelector<HTMLInputElement>('[name="withinBaggageLimits"]');
+    const status = calculator.querySelector("[data-calculator-status]");
+    const outputs = calculator.querySelectorAll<HTMLElement>("[data-result]");
+    if (!iphoneInput || !otherInput || !arrival || !quota || !personalUse || !scope || !status) return;
+
+    const update = () => {
+      const hasAmounts = Boolean(iphoneInput.value.trim() || otherInput.value.trim());
+      const result = hasAmounts && calculateImportTax({
+        iphoneValue: iphoneInput.value,
+        otherTaxablePurchases: otherInput.value,
+        arrivalMode: arrival.value,
+        quotaAvailable: quota.checked,
+        personalUseExemption: personalUse.checked,
+        withinBaggageLimits: scope.checked
+      });
+      const message = !scope.checked
+        ? "Confirme as condições da bagagem para simular."
+        : !hasAmounts
+          ? "Informe pelo menos um valor para simular."
+          : result ? "" : "Informe valores válidos, sem sinal negativo e com até duas casas decimais.";
+      if (status.textContent !== message) status.textContent = message;
+      outputs.forEach((output) => {
+        const value = result && result[output.dataset.result as keyof typeof result];
+        const formatted = typeof value === "number" ? currency.format(value) : "—";
+        if (output.textContent !== formatted) output.textContent = formatted;
+      });
+    };
+
+    calculator.addEventListener("input", update);
+    calculator.addEventListener("change", update);
+    update();
+  });
+</script>
+
+<style>
+  .import-tax-calculator {
+    margin: 36px 0;
+    border: 1px solid rgba(47, 92, 79, 0.28);
+    border-radius: 24px;
+    padding: clamp(22px, 4vw, 34px);
+    background: linear-gradient(145deg, #f5fbf7, #fffaf1);
+    box-shadow: 0 20px 55px rgba(17, 29, 46, 0.1);
+  }
+
+  .calculator-heading h2 {
+    margin: 4px 0 10px;
+    color: #14253d;
+  }
+
+  .calculator-kicker {
+    margin: 0;
+    color: #8b321e;
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .calculator-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 22px;
+  }
+
+  .calculator-fields label:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .calculator-fields label,
+  .calculator-options {
+    color: #302b25;
+    font-weight: 800;
+  }
+
+  .calculator-fields input,
+  .calculator-fields select {
+    width: 100%;
+    margin-top: 8px;
+    border: 1px solid rgba(20, 37, 61, 0.25);
+    border-radius: 12px;
+    padding: 12px 14px;
+    color: #14253d;
+    background: #fff;
+    font: inherit;
+  }
+
+  .calculator-fields input:focus-visible,
+  .calculator-fields select:focus-visible,
+  .calculator-check input:focus-visible {
+    outline: 3px solid rgba(194, 138, 44, 0.45);
+    outline-offset: 2px;
+  }
+
+  .calculator-options {
+    margin: 22px 0 0;
+    border: 0;
+    padding: 0;
+  }
+
+  .calculator-options legend {
+    margin-bottom: 10px;
+    color: #14253d;
+  }
+
+  .calculator-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 10px 0;
+    font-weight: 700;
+  }
+
+  .calculator-check input {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    accent-color: #2f5c4f;
+  }
+
+  .calculator-help,
+  .calculator-disclaimer {
+    color: #5c554c;
+    font-size: 0.92rem;
+  }
+
+  .calculator-error {
+    min-height: 1.4em;
+    margin: 12px 0 0;
+    color: #8b321e;
+    font-weight: 800;
+  }
+
+  .calculator-results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .calculator-results div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border: 1px solid rgba(20, 37, 61, 0.1);
+    border-radius: 14px;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.82);
+  }
+
+  .calculator-results span {
+    color: #5c554c;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .calculator-results strong {
+    color: #14253d;
+    font-size: 1.18rem;
+  }
+
+  .calculator-results .calculator-result-emphasis {
+    border-color: rgba(194, 138, 44, 0.55);
+    background: #fff4d8;
+  }
+
+  @media (max-width: 640px) {
+    .calculator-fields,
+    .calculator-results {
+      grid-template-columns: 1fr;
+    }
+
+    .calculator-fields label:last-child {
+      grid-column: auto;
+    }
+  }
+</style>

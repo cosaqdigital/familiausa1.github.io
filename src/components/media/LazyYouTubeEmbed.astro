@@ -1,0 +1,94 @@
+---
+interface Props {
+  videoId?: string;
+  title: string;
+  description?: string;
+}
+
+const { videoId = "", title, description = "" } = Astro.props;
+const validVideoId = /^[A-Za-z0-9_-]{11}$/.test(videoId) ? videoId : "";
+const watchUrl = validVideoId ? `https://www.youtube.com/watch?v=${validVideoId}` : "";
+---
+{validVideoId && (
+  <section class="lazy-youtube" data-lazy-youtube data-video-id={validVideoId} aria-label={title}>
+    <div class="lazy-youtube-copy">
+      <p class="lazy-youtube-kicker">Família USA1 no YouTube</p>
+      <h2>{title}</h2>
+      {description && <p>{description}</p>}
+    </div>
+    <div class="lazy-youtube-frame">
+      <button type="button" aria-label={`Carregar vídeo: ${title}`}>
+        <span aria-hidden="true">▶</span>
+        Carregar vídeo
+      </button>
+    </div>
+    <a href={watchUrl} target="_blank" rel="noopener">Assistir diretamente no YouTube</a>
+  </section>
+)}
+
+<script>
+  document.querySelectorAll("[data-lazy-youtube]").forEach((container) => {
+    if (!(container instanceof HTMLElement)) return;
+    const button = container.querySelector("button");
+    const frame = container.querySelector(".lazy-youtube-frame");
+    const videoId = container.dataset.videoId;
+    if (!(button instanceof HTMLButtonElement) || !frame || !videoId) return;
+
+    button.addEventListener("click", () => {
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
+      iframe.title = container.getAttribute("aria-label") || "Vídeo do Família USA1";
+      iframe.loading = "lazy";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      frame.replaceChildren(iframe);
+    }, { once: true });
+  });
+</script>
+
+<style>
+  .lazy-youtube {
+    margin: 36px 0;
+    border-radius: 22px;
+    padding: clamp(20px, 4vw, 32px);
+    color: #fffaf1;
+    background: #14253d;
+  }
+
+  .lazy-youtube-kicker {
+    color: #f4cb79;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  .lazy-youtube-frame {
+    display: grid;
+    aspect-ratio: 16 / 9;
+    margin: 20px 0 14px;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #09111f;
+  }
+
+  .lazy-youtube-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .lazy-youtube-frame button {
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 18px;
+    color: #14253d;
+    background: #f4cb79;
+    font: inherit;
+    font-weight: 900;
+    cursor: pointer;
+  }
+
+  .lazy-youtube a {
+    color: #fffaf1;
+  }
+</style>

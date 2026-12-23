@@ -13,6 +13,7 @@
     "validate:site-structure": "node scripts/validate-astro-site-structure-active.mjs",
     "validate:new-article": "node scripts/validate-new-article.mjs",
     "validate:affiliates": "node scripts/validate-affiliates.mjs",
+    "validate:import-tax-calculator": "node scripts/test-import-tax-calculator.mjs",
     "audit:internal-links": "node scripts/audit-rendered-internal-links.mjs",
     "audit:content-quality": "node scripts/audit-content-quality.mjs",
     "qa:batch": "node scripts/qa-astro-rendered-pages.mjs",
