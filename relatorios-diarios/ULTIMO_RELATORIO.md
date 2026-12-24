@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-24 13:43 EST
+Gerado em: 2026-12-24 17:50 EST
 
-Arquivo original: `2026-12-24-13-43-tendencias-imigracao.md`
+Arquivo original: `2026-12-24-17-50-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,15 +10,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
+1. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
+   - Fonte: G1
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
+
+2. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
    - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
-
-2. **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-   - Fonte: G1
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
 3. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
    - Fonte: Agência Brasil
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
+- **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
 - **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
-- **Mais imigrantes deixam os EUA do que entram no país pela 1ª vez em quase 100 anos**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEd2TnVSc2MzcFVlWFFEaW9fUUhtY3Jjc21kNEE3NVBYVVFsd0NsUW1hb09VOXFhZjFhc2VHMHZIRzNGdmVnRzItczJZd1ZuUGMtU04wUWMtN3Q0LUp1OFQzdHd1VDFUQ0txWGZOUjdzNXZzSjdyZlZhQ2loaXU4Z3dCZ1k1M0k5UTZKc0swM01QQW85eW5XbjVySWFJMDRzV2NhTlhGRG96WVBBV1JEVTZpeHNrQ3lxcjlGWkdtbEZyejdXem53NGM1RdIB2gFBVV95cUxOV1FNRnNHaEdKbUVfX0h6QzM5RzA0XzlEZ3VnSUhaNUZhR2JhU2hnb1hvUkNuek41S2E3QnQ3YWI3dXJRMl9NVkVGTmNqUFFKN2Nkdzdka2x0ZlpTczVNWFJsd1kyclB6X0RES01YU1hyckJJazBtWXVoYU90YlpaampsZDlKTW0wWkZKZlBBa0J3OVEzSGpaRmJITURSYk82ZHpoUTUzVDVmd0hnMlNQMHN3Vmc2V3hnWVp3dUg1SF9temhLRUNMSnJWc0dXYmhwdFdFVllZaTlSZw?oc=5
 
 ### USCIS
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Brasil dá aval a embaixador dos EUA, que devolvem visto a Maria Luiza Viotti**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxObmRhdFhHR0VURmxnd3FtUTA5S3dTOUJTT0lrcmU3WmYzQ2hndFBaX0JTdzZUcVVrVXhkbUt2c1VCRk5zRWYtQzBDeUt1UFZXMlRXSGdYUG1tRE9ObExlNzdPWG40ekJfMHlReklPdWUyYjZYN2MzV3Jpdmh4QUI2SVVmcW9vTmo5S0YwTTRmcFNLc0F0UDRfX0wwcG1aVDJHYmVSa2UtcTI5aGZTRUtqM3JJMXlmSmhsYWc?oc=5
+- **Após impasse, Brasil aceita embaixador de Trump e EUA devolvem visto a diplomata brasileira**
+  - Fonte: Gazeta do Povo
+  - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNVlPYWlFSEJkWDEybjZWaDRhamFFMVlYQmUwM0ZZMkw0dDJIUDJYTVBWODNfc0R5ZV8xT0ttNUZ1Z3NSV1ZnT1Frc0dMVzNaakdMSV80SkVKVU41alJVYUJncUVVY1FNSFlWTEp2OGVISXJ1LWsyb0p4aXlseVphRzhpY05xN0JJc2g2RktTQ2htUjN2MUIwQ1FEU2F5c0RfaHFpZ0QwVnUwUFlkaF9wMXFRbzVReUhMR2taRWc0RVdIWnRWX21TNg?oc=5
 - **Simone Mendes impedida de entrar nos EUA: entenda por que visto válido não garante entrada no país**
   - Fonte: Gshow
   - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0NoOURrVy10bW51THl4S3UxVHBKYlFwQkU0X2hGSkRJRC05anJuX0lvaTJzSTV0N0tvZGRkR0tVOVFEV3dwWEJ3bnZWS3hQbkZoOWNWV2xOcUo4OWhpVW1TMXFtekhhYlJ6NnNBQl9PV0Z3bzdJb3p2eXVCOTBzek96T2RXTGh3WjN5SUIzWE81Z1hpQjA2WnlvME85THU0SDBEZjN3N05PX3cxV005OUY1djIyekpNMmFhcld0dlJPMkdzaTVBcndINkVzdDc3WUR0b29ZeXFOWDJvazBZbU1RX1RVSENFVGhyc29LTFFDcE41NG0xYllianJhZjVpS1hSUjBVc3h5Z9IBmAJBVV95cUxPaE42N3RJa1Y5cEVJd2tndERWdVRiaVJSSWI0bWtXcVRFYXJYVzdhRXBheUZOa09kOWVxOUdEeXY1TFE0T2hrS1hLQjE5Ykoxdk9xek9HU2lDZ3lmcW5GXzJlaG1mY2hEcVVmV3RuaGlFMlI1QUx0RGNkMTJkazFSTnBoQ0hubWhWNzlUdExpLVZoYkZEd1lGZndFQU1CUlF1QUROdW95OTBEcVRvRDNOVDlUUXlNTDExS0pSd2lYaWNaZUZrdHVGUlZxV2U3RHZwMUNsS0RYb1BnUGdfYVp0S0x0YnZIVVVHMUlxLURpOWRJLTRmZm5QUlMwUVcwV1QxOHo3Sm5XRU1XS3ZpX0M0YTJiRDl3Q0I4?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Caso Simone Mendes expõe riscos migratórios para brasileiros que tiveram filhos nos EUA**
-  - Fonte: Mercado e Eventos
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmJpZzkwWjBUMmlpeW1XR1M0UEpFeF9PdktBV0h6NUJOSVJiRklKWnpDRk9fLW9qSWc4RmROQmhMMElCeldMYkJsU094ZFNMZ3lGRFRUQV9GV2Z3NHBmVUEwRDZyT2dyMGg4VDNMYmQ2bkE2Q3hwUFBDcElvZENOUG95TDNzVHhiSVlBaXduYXZVckpaNEEyZFpBdF92QVhSaHUwZ1BMcWU5Zjd6bkVOT0Y0NWJTN2dpb3F4RDBlRW1tdjlfZkN0d3N3VEhKZmlaMmZhUUZsTFg4TzFTeXZ0c3NSN00?oc=5
 - **Brasil repudia ameaças dos Estados Unidos contra Cuba**
   - Fonte: Opera Mundi
   - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVVUX3c4VXh4TUFuSjN4ZWpiNWhDdnRQVlhGb2l4VmRRV3ZDbXlReGFCS0RaZDRjN0NEc2xSamoyZ1g5SF90azNuRllkR19pNnU0QlZ6MldWLVJ1WWpBMmNxRXRuWUhvS3Z5V2Q1SndwM2VSRXBEb1QtQ1R6MHNHeU9vbVUwdU0yUjN4MHBoV08xU0FCZ2t0QUFBQ25VYzhM?oc=5
+- **Caso Simone Mendes expõe riscos migratórios para brasileiros que tiveram filhos nos EUA**
+  - Fonte: Mercado e Eventos
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmJpZzkwWjBUMmlpeW1XR1M0UEpFeF9PdktBV0h6NUJOSVJiRklKWnpDRk9fLW9qSWc4RmROQmhMMElCeldMYkJsU094ZFNMZ3lGRFRUQV9GV2Z3NHBmVUEwRDZyT2dyMGg4VDNMYmQ2bkE2Q3hwUFBDcElvZENOUG95TDNzVHhiSVlBaXduYXZVckpaNEEyZFpBdF92QVhSaHUwZ1BMcWU5Zjd6bkVOT0Y0NWJTN2dpb3F4RDBlRW1tdjlfZkN0d3N3VEhKZmlaMmZhUUZsTFg4TzFTeXZ0c3NSN00?oc=5
 
 ### asilo nos EUA
 
