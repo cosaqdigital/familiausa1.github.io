@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-23 17:54 EST
+Gerado em: 2026-12-24 00:58 EST
 
-Arquivo original: `2026-12-23-17-54-tendencias-imigracao.md`
+Arquivo original: `2026-12-24-00-58-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,25 +15,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
-2. **Simone Mendes barrada na imigração dos EUA; entenda o caso**
-   - Fonte: iG Turismo
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
-
-3. **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
+2. **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
    - Fonte: UOL Notícias
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
+
+3. **Simone Mendes barrada na imigração dos EUA; entenda o caso**
+   - Fonte: iG Turismo
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
 
 4. **Simone Mendes e família são barrados pela imigração dos EUA e retornam ao Brasil**
    - Fonte: AcheiUSA
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPb1B4dWF0UDdxUWZrYkI5MzlDMXIwNUtuZWxDWnJTU2JWaTExaXNHZVJDUU0wT1N3dEtNQkZqYU5DRUhkeWdZUlFxWWp1LUZ1QWJaaWRncEI1X2RwM0pFU1pUNS16SjNnVGluRTBRcEUzLXpsTlJDOE9fcVNORmloQWRzZ0VZZWdmZlhhdGQyaURqblZGZ3FSNnNWV3JVd1A2Zk1NOUswTjktbGozVDhMdFhfYXM4dXhFSFZkZDVB?oc=5
 
-5. **USCIS fecha centros de biometria na véspera de Natal e remarca atendimentos**
-   - Fonte: estadomaior.com.br
+5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
+   - Fonte: Gazeta Brazilian News
    - Termo monitorado: USCIS
-   - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenY3a0Y4NDJiVDNlR3NnZ1lodkRVaFlFbWxhNzVJeWFOMk4wLTA5RWpiZktXYVFmaEp6YzRpdDNCcWhPNXVOZzZmZFFPcXpqbFlFT2oyQmN0ZlNlVzNRM0dWd2NQakZDUjViaWlwVEM4TGFZWVU5bjN4TVhFcjZfaWx0c0VyZ2U1QTZ0Um1uU1haUFMxT3dBSFhBalIwWExiZ1Z4dkszVmViVU5EOFlMamU0Vm5abVJN?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
 
 
 ## Sugestões de artigos para publicar
@@ -51,18 +51,18 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
   - Fonte: Consultor Jurídico
   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
-- **Simone Mendes barrada na imigração dos EUA; entenda o caso**
-  - Fonte: iG Turismo
-  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdqVU9qOUhta2VFSGZNNGp3NlktTVA1Z3NHU25SUHF0clhDYjFheC1ZcFFzVzY4bThZQk1neHBIMkxOU0FJZi11U3VlVlNLa0dsNE9RUU1JWUlCbTRSbURpajNZNW4teUI3Y09jRlJEQ0NXTWJfVDVpU2IyVnBsWE9BZV9fWVNJaGxZdTRiUzV5OWNXYUE5enpLcFJaU1pKZXJWNG9DTGJoa2h4M1RnQ2FQcDc1T1MzZ3p0Y0RR0gHDAUFVX3lxTE56TENBM2lPbE5EMVpaN1dQYk1vUS12Wi12dEZxa2toVU0xanFObWxXc25iazVsREZiNXQzR1VuMHVYRWlteS1IdXBNbk9Cd2JnNkJTdndqaDJsenZIazVOR0E5cmgyb0ljN2NWTmxZWUhqRWtTN3ptRF9pQ0ROR0U4OTZNVXh3XzJYWWEtOHNCQXhhOFZLZHlQRk53b3NoaWZucnlKT216VTNpZ2Q1U3VyTnJTY2N4ZzlaNGU3c1FqWG1Gaw?oc=5
+- **Mais de 4.000 refugiados somalis enfrentam ameaça de deportação nos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0lnak1MZTA1QzFtdW5pTWc1T2JtVWJZMkEyUDVJdTRLUGNNVi03aTQxN0NpZ2ZaMWdFU3VGMU5uVjUtSS1rcHhiSTBOYmlnZUQ1dG8xM21yeFJrX01Gb0gxZHg5SXhSelVEQTlsckQyMURfVlJpNWNCN0tWRTV0TWZRbjJXWDVjM1ZuWUZqdTdNVllUWlFnTlF3SjEzSHRObkpKNlhvRFktRmx3eTZ5Q19BTjNLeVJtYW9iWEFLN0pQNElnQWdYZXd2eW9iR3RvcTRieUgtV09jSjg4bkE?oc=5
 
 ### USCIS
 
-- **USCIS fecha centros de biometria na véspera de Natal e remarca atendimentos**
-  - Fonte: estadomaior.com.br
-  - Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenY3a0Y4NDJiVDNlR3NnZ1lodkRVaFlFbWxhNzVJeWFOMk4wLTA5RWpiZktXYVFmaEp6YzRpdDNCcWhPNXVOZzZmZFFPcXpqbFlFT2oyQmN0ZlNlVzNRM0dWd2NQakZDUjViaWlwVEM4TGFZWVU5bjN4TVhFcjZfaWx0c0VyZ2U1QTZ0Um1uU1haUFMxT3dBSFhBalIwWExiZ1Z4dkszVmViVU5EOFlMamU0Vm5abVJN?oc=5
 - **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
+- **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
+  - Fonte: Brazilian Times
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0dnZXRrM3hRU2owTWtKUE8xUFI1M2g3bGVQcDI0RUpnLXYxZ1FYMFpCblR1OTd3TU1lXzl3V1BlVGp2NTViS1hfZll2dUY2TF9iWUhBNi1IbWxWQkJZbTJmb0hGMF8zMmhMY1NJMVlfNkNxUlFDa1hwQWF4SEZCZGlsYnpGUkFpVGxGVFlxWm51QU5OWFVPX1ZxZFVOczJ3cUl1dFFNUTIzLWM3VDMyRXJPY0RIMmoxazJWRWVHRXJhUUg1bFN3Snl2bTFrWk1F?oc=5
 
 ### green card
 
@@ -75,21 +75,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Brasil dá aval a embaixador dos EUA, que devolvem visto a Maria Luiza Viotti**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxObmRhdFhHR0VURmxnd3FtUTA5S3dTOUJTT0lrcmU3WmYzQ2hndFBaX0JTdzZUcVVrVXhkbUt2c1VCRk5zRWYtQzBDeUt1UFZXMlRXSGdYUG1tRE9ObExlNzdPWG40ekJfMHlReklPdWUyYjZYN2MzV3Jpdmh4QUI2SVVmcW9vTmo5S0YwTTRmcFNLc0F0UDRfX0wwcG1aVDJHYmVSa2UtcTI5aGZTRUtqM3JJMXlmSmhsYWc?oc=5
-- **Simone Mendes, o marido Kaká Diniz, filhos e babá são impedidos de entrar nos Estados Unidos**
+- **EUA restaurarão visto de Viotti após aval do Brasil a Perez**
+  - Fonte: SBT News
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPWDR4czlscGQwLWZ0amVBRENIa3Uyb1RkQzZFWTczWERUbzRFMF8yWU9mXzlHUjJ2eUUyLXNnSTc3bWY4WGw2bkZpNVIxYVR2NkFzUDdNclU3bHcyb1JJLUMwZTM4cXR5RWtxSUpVcmYwcXRkUlhfNEN1bVlOcDZJUTZXRmNkNTB1bkR4ZzRDV2VXRnFNNFE0VXBKdHNjdWNLUXRZMFZfNGh1TjdWOVpJ?oc=5
+- **Simone Mendes impedida de entrar nos EUA: entenda por que visto válido não garante entrada no país**
   - Fonte: Gshow
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2NYbndsMk4xZEJLaWViYkRHdm5CQ3Q2TmRiTGtXd1RfdHRvZng3MzNYZExrWWZxRTlRWEp5RGYyRWl4XzVsNndsU2tCeF9nQUdEX3NPT0Y5MDItaWhHT1NMZkxSeFUybUY5LTduUmlNR2ppaXFnUjh0Q0dJN0ZXSEJMT2hKbF9fN3dZZXo3endJOHBpRHpJYlgtcjQtU1VvVWZ2WklXTi13d1JtU1oxUzBXX2xteEhPUHNaYmY2N1JJOW9Vd0dLaUlRcjVFQXBpYXNrYW9lWdIB5gFBVV95cUxOS2VnQUhWZkFCdmUyTmRQQWp0YVNldkVTVm15cDU4eGxfZ1JsUUoxaUgweDg1YVNCODNvQ0xFbmJtQlFwdnA2c3QyTG12MTY4cURtOHZ5ODNCTmhTRWxtRmV5NlBzU3dDdTE1dk81Z0xfMy1pQ1hSRC0zLVNJd21vRjhqNFBBYUdNUnRYTmw4Q0ZCeU5BU0NQc2VyV3FIam9GX1pCYmRWQzd0N0hWQlE0TXBEc3RGSlkzYUhnY1VMejFmSlY0bG9VQ0JwTG4tMWw3bktRXy1fX2dEcXUweEgyMGE1Z002Zw?oc=5
+  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0NoOURrVy10bW51THl4S3UxVHBKYlFwQkU0X2hGSkRJRC05anJuX0lvaTJzSTV0N0tvZGRkR0tVOVFEV3dwWEJ3bnZWS3hQbkZoOWNWV2xOcUo4OWhpVW1TMXFtekhhYlJ6NnNBQl9PV0Z3bzdJb3p2eXVCOTBzek96T2RXTGh3WjN5SUIzWE81Z1hpQjA2WnlvME85THU0SDBEZjN3N05PX3cxV005OUY1djIyekpNMmFhcld0dlJPMkdzaTVBcndINkVzdDc3WUR0b29ZeXFOWDJvazBZbU1RX1RVSENFVGhyc29LTFFDcE41NG0xYllianJhZjVpS1hSUjBVc3h5Z9IBmAJBVV95cUxPaE42N3RJa1Y5cEVJd2tndERWdVRiaVJSSWI0bWtXcVRFYXJYVzdhRXBheUZOa09kOWVxOUdEeXY1TFE0T2hrS1hLQjE5Ykoxdk9xek9HU2lDZ3lmcW5GXzJlaG1mY2hEcVVmV3RuaGlFMlI1QUx0RGNkMTJkazFSTnBoQ0hubWhWNzlUdExpLVZoYkZEd1lGZndFQU1CUlF1QUROdW95OTBEcVRvRDNOVDlUUXlNTDExS0pSd2lYaWNaZUZrdHVGUlZxV2U3RHZwMUNsS0RYb1BnUGdfYVp0S0x0YnZIVVVHMUlxLURpOWRJLTRmZm5QUlMwUVcwV1QxOHo3Sm5XRU1XS3ZpX0M0YTJiRDl3Q0I4?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Empresários esperam melhora no diálogo com EUA após acordo sobre embaixadores**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQenQzTVRWUC1ZaXdBTXhnZ2hKQVJhTVBVLVVmYXVtWHlEd3ZyNlRuWERLR25LUEFiYkJKZEVyUXB2dENfZTJDNTQ1TFNYak5qbFg3VXFuaTVRR254Uk0tSWhlSm9uWVdFNnB4cjdHNDFfRUNjLWdRRGhCV25INEpKMEhrMFcyYzcyLTNUcUkxS2p5eHdDV0hsd2tiTEtBcnhxY0o4Q2pNUG9HbHFwUVMyMzZHTkc2cnZ2RHJULUQ1WFJOY1RqdXlfb18tNHhsSG9FbXc?oc=5
-- **Estados Unidos preparam deportação de 4.400 somalis refugiados**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+- **Brasil repudia declarações de autoridades dos EUA que sugerem intervenção em Cuba**
+  - Fonte: O GLOBO
+  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS3piMzJjazNXNmRlY3UyLS1ub3ZEbFpBSjY5aDFWalVxdDBsUmVxZnRNMjRid05YNU1kS1pWUE1UMkU3WUNqVFY3N1RQa0ZGZ3VpSUtjUGFIR3hBOVR4VE9pamdWa0xkT1VXWTVIWl9DRlpCWjF0dzEwVmtxR3VUSzhuU3RKM0RVeHdUZnJ1ejhlTW5RdkRUa1V1ZGZRSFB2ZlVKM0ZsM2k3TDRKUmpXakNRMjJtX2dzT2s1d0xnRVg1SzVVQ24xNURHUmVEUTE5VTRz0gHiAUFVX3lxTE1TV3VReDBXTzZsU3R1ejc3bFBjRW9EVzJCSHB1QU5UUU5iT2Z1bEtvTDhKWjVmcDRZYmZCQ0FYVDNUZlgxVDN1WlhqdmVMN1hkd01vVThPVm10YmVlRHFCMTM5bTk4UWZNRC1GUDZJdWx0SjA0LTRnMVUyY2lJbExfR0RYbHdrX2RLX2VxQ21GQ2JSYjZJeXZCTndjOXlZUTdBeDZhX1VmS05nQnB2ZGJBc3pET0pMRmVDTi1aZWtLNm1MWWRhbFhlakJGN2ZqdnVXX0FETnpzdjR1NHJKSk5QcHc?oc=5
+- **Brasil e Estados Unidos chegam a acordo diplomático e retomam diálogo após meses de tensão**
+  - Fonte: Revista Soberana
+  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxONWxwR2liN29xZ3hOd1J2Y0xTWkJyTUFpcjVYYTBHM0xwQU5WSVU0QmhKVm1uWFNMUzRxVnVWWl9rWHJfQVdLR0VoYlRJVzEwc09DZVBFcnFXb0g1ay1oYng1NXBqbWo1ck5yWkZzZUlQNlYyWURycjJrZkljS0xoQnBCY0dDT2g2SVlpaXJZNUNueGpRZmdoRU0wZklna3MwbHVnZHg5ZkxvOTJ1bDRSZzhXejQ0X1dqY0xiYktqQ2V4dFFFcjI4R09QT1BGUQ?oc=5
 
 ### asilo nos EUA
 
@@ -105,9 +105,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Imigrante mexicano morre sob custódia do ICE; mortes passam de 30 no ano**
   - Fonte: UOL Notícias
   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1Z6akNKX1lmRGRjdUVTaTN6dThEM2NETHlic2JYNHcyQzZCaGd3ODRJNmM3N1hJLXh4X2pZREZhWTExRzJDdTBNWlNZV0x5blU2b1VjTzhDS0dOcUxQUkF3aUtrTXpSVFhPSmVHd001eU1mTGZ5R2tjVVVNaEVDMEpWRGI2bEw2UDVWQ3g3d2NpMUxvWWd6LTQzSm5EWWItT05UVTRDUFhQd2FfQUt0eXEteDZNbEliZ0tNMGdvX0kwMDBUZ1FabTIwemIxUThL?oc=5
-- **ICE passa a usar placas de carros para localizar imigrantes em tempo real**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEViZGVKWk9Vb29TS2NNTjhQeXFkLXlmcGUxTHdHZFV1bllsbFBUOFltQTdNTERkRnIyRzFTdW5vbW15MnRnbmxGeExHT191NHhvSG5nclhka2dldTRLOEtaSGdTWTY1bS1kaXFHbGhaWGg2WkRwWV8tV09ranJkTW9VaHYzdlZSWV9CLWFpTnZHcVZ0WnEyMzRUTE1RUkhfRUZsWktmNEpzWnZnTzBkLXhYY2o?oc=5
+- **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
 
 
 ## Termos monitorados
