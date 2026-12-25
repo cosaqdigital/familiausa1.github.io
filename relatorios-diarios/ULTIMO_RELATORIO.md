@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-25 13:42 EST
+Gerado em: 2026-12-25 17:51 EST
 
-Arquivo original: `2026-12-25-13-42-tendencias-imigracao.md`
+Arquivo original: `2026-12-25-17-51-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
 
-3. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
-   - Fonte: UOL
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
-
-4. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+3. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
    - Fonte: Agência Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
+
+4. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
+   - Fonte: UOL
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
 
 5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
    - Fonte: Gazeta Brazilian News
@@ -105,9 +105,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Justiça dos EUA manda ICE voltar a divulgar onde estão detentos com ordem de deportação**
   - Fonte: Rádio Metrópole
   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMENUSndEbWZ1ZDNzMEpIdFpSZV8yYUxVZm9vZzdUalVpcnhKWlVWYnROcVlneGVaYUNVTnppS2xnZzZjT1hwRjFCb09DVzRNN1hNQ0ZTQWNRdEQ2QXdRNjJLSHlBLTBpQlh2Sk1SNk03Y0gwWW5URzBRWW5iUlZxYnhkbGdIRlQ1TG9WYVA5N2RYVWpWdm9aRVN0aHdBTTJoMWE4U1hFNWVIZVhacjNQM2daS19IdkxsR1ktbFhjcHJncTNXbkZvTE1pci1GZXJzSkc0UmJUd0ZHSnc?oc=5
-- **Juíza dos EUA manda ICE voltar a mostrar onde estão detidos com ordem de deportação**
-  - Fonte: Espaço do Povo
-  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE1YRFpQeEw4M2ZqRFYycjBGR1pqT25XZ2p4WlBGamNVd0dYMW84empzOXIzR1BJaldyQzVVV3gtM0M5bHVrSWRUa25ReHJtd09xdkR4OWdzMFdOWGp3ellhN0lkWmNMRDJNREJpd3BvX2g?oc=5
+- **Imigrante mexicano morre sob custódia do ICE; mortes passam de 30 no ano**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1Z6akNKX1lmRGRjdUVTaTN6dThEM2NETHlic2JYNHcyQzZCaGd3ODRJNmM3N1hJLXh4X2pZREZhWTExRzJDdTBNWlNZV0x5blU2b1VjTzhDS0dOcUxQUkF3aUtrTXpSVFhPSmVHd001eU1mTGZ5R2tjVVVNaEVDMEpWRGI2bEw2UDVWQ3g3d2NpMUxvWWd6LTQzSm5EWWItT05UVTRDUFhQd2FfQUt0eXEteDZNbEliZ0tNMGdvX0kwMDBUZ1FabTIwemIxUThL?oc=5
 
 
 ## Termos monitorados
