@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-25 00:55 EST
+Gerado em: 2026-12-25 13:42 EST
 
-Arquivo original: `2026-12-25-00-55-tendencias-imigracao.md`
+Arquivo original: `2026-12-25-13-42-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
 
-2. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
-   - Fonte: Consultor Jurídico
+2. **Imigração nos EUA: os gráficos que mostram impacto do 2º mandato de Trump**
+   - Fonte: BBC
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
 
-3. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
-   - Fonte: Agência Brasil
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
-
-4. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
+3. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
    - Fonte: UOL
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
+
+4. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+   - Fonte: Agência Brasil
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
 5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
-- **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
-  - Fonte: Consultor Jurídico
-  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
+- **Imigração nos EUA: os gráficos que mostram impacto do 2º mandato de Trump**
+  - Fonte: BBC
+  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
 
 ### USCIS
 
@@ -75,39 +75,39 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **Após impasse, Brasil aceita embaixador de Trump e EUA devolvem visto a diplomata brasileira**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNVlPYWlFSEJkWDEybjZWaDRhamFFMVlYQmUwM0ZZMkw0dDJIUDJYTVBWODNfc0R5ZV8xT0ttNUZ1Z3NSV1ZnT1Frc0dMVzNaakdMSV80SkVKVU41alJVYUJncUVVY1FNSFlWTEp2OGVISXJ1LWsyb0p4aXlseVphRzhpY05xN0JJc2g2RktTQ2htUjN2MUIwQ1FEU2F5c0RfaHFpZ0QwVnUwUFlkaF9wMXFRbzVReUhMR2taRWc0RVdIWnRWX21TNg?oc=5
-- **Simone Mendes impedida de entrar nos EUA: entenda por que visto válido não garante entrada no país**
-  - Fonte: Gshow
-  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0NoOURrVy10bW51THl4S3UxVHBKYlFwQkU0X2hGSkRJRC05anJuX0lvaTJzSTV0N0tvZGRkR0tVOVFEV3dwWEJ3bnZWS3hQbkZoOWNWV2xOcUo4OWhpVW1TMXFtekhhYlJ6NnNBQl9PV0Z3bzdJb3p2eXVCOTBzek96T2RXTGh3WjN5SUIzWE81Z1hpQjA2WnlvME85THU0SDBEZjN3N05PX3cxV005OUY1djIyekpNMmFhcld0dlJPMkdzaTVBcndINkVzdDc3WUR0b29ZeXFOWDJvazBZbU1RX1RVSENFVGhyc29LTFFDcE41NG0xYllianJhZjVpS1hSUjBVc3h5Z9IBmAJBVV95cUxPaE42N3RJa1Y5cEVJd2tndERWdVRiaVJSSWI0bWtXcVRFYXJYVzdhRXBheUZOa09kOWVxOUdEeXY1TFE0T2hrS1hLQjE5Ykoxdk9xek9HU2lDZ3lmcW5GXzJlaG1mY2hEcVVmV3RuaGlFMlI1QUx0RGNkMTJkazFSTnBoQ0hubWhWNzlUdExpLVZoYkZEd1lGZndFQU1CUlF1QUROdW95OTBEcVRvRDNOVDlUUXlNTDExS0pSd2lYaWNaZUZrdHVGUlZxV2U3RHZwMUNsS0RYb1BnUGdfYVp0S0x0YnZIVVVHMUlxLURpOWRJLTRmZm5QUlMwUVcwV1QxOHo3Sm5XRU1XS3ZpX0M0YTJiRDl3Q0I4?oc=5
+- **EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFhT0cyVFhrTWhQMkVWSTVHSXlOVloyMjBnS08yeFRRZlVKcmNsYVZQYXFiSzBWVHJUQnJaNzJfc3FmRWdDQ3o5cWt2LVZ1WHdCdlpWdjJMU1lXZ3hLLXlXUEw5Y2JVcWtLVzNFd2puVUNQNm9VdzRJNE1SZDJ2Ty1HSUVDUGc4ZThHV1F1MGpZMFYydVl2NlVuSHlFUVBubjdTOEd3bXRyOTdiRTJQVFJnYmN3YXNxN0hIUHU2TnhMTWtsai1peFNIdWxXcGZCemIyUnpsYmZUeUFRX3YwUnF30gHwAUFVX3lxTFA3ZHYtc2habC02aWxoemdBYmQzMXUyUDI0MUtpUE05S2txN0FwNFVUeEpLTmJSbHVBTVNZMlZfdmpyR3BhemRJLU9Hb1RRSDVKSXVPSFBqaFlIWURidWFZbHFYc3lMZjE3NkdwN2pkQlNqdU9FeXNzdkdrZXA5bWhqRUZpaHNiSEllQWstQWNKODMzRzBKZG15R1RNYmRZa291Y1VYYnBPYWZGZmoyMVQyZ0dHLTl5aXpmU05CdFF6YlNfaUFreDhHdDhabDREQzFHLWxsR2Q3ZlNmeUtLci1Tb3N5U2JyOGJfWDZNYXdVRg?oc=5
+- **Por que Simone Mendes foi barrada nos EUA? Governo Trump responde sobre suspensão de vistos**
+  - Fonte: POPLine
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPUW1vVkV0eU03dE9xQ1lPNEdWWWtLTjRaOWNmWE1xRlV1Q2V5R3pkTGNGQy1lZDhKR0FJQWhhSHhZRVk3a0Exb0NEbWJRNGY0T25ZTzNJTVpQMWNudFdTOGdpdmRUd1FZSVNNMTd5MFdUZnZCRGJONUUzYnBfYTV4dFQtNE9EMUd4RTlsYllUVl9NVEMwWDk2cnZGaVc4Zw?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Brasil repudia ameaças dos Estados Unidos contra Cuba**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVVUX3c4VXh4TUFuSjN4ZWpiNWhDdnRQVlhGb2l4VmRRV3ZDbXlReGFCS0RaZDRjN0NEc2xSamoyZ1g5SF90azNuRllkR19pNnU0QlZ6MldWLVJ1WWpBMmNxRXRuWUhvS3Z5V2Q1SndwM2VSRXBEb1QtQ1R6MHNHeU9vbVUwdU0yUjN4MHBoV08xU0FCZ2t0QUFBQ25VYzhM?oc=5
 - **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
+- **Programa oferece apoio a brasileiros interessados em mestrado e doutorado nos Estados Unidos**
+  - Fonte: Diplomacia Business
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZGZSSnptRmh2Wm1tVWMzd1Y0NXZDaklLT2pPcDFLZkRIUmZqOTltM2tOZ1lBc0J6cEpXOFdPbVR5Q3ZNVERJLUliRDFYX2EtY0oyaG9JM2Z5bG1vLUE4YjJhdUtxVldiWDBFNkZ5MkM1RlAyVkNCSVlsZkRGRVZ5aWNVY20tYndQTXRpaTU5clRxVDM0dm9MbklGVF9ERy1GNHFnamp3MWdDR3ZzaUdRVzdtOTd5MG9wbnFiOXA5aklFOTJUel9ubXl5TjJZRlgz?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 - **Flávio reúne argumentos para pedir asilo nos EUA e mostrar que sofre perseguição**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWcwemd5LUZ3TUdJemJjT2pYcXo3QzhHbC1FRUQ4NjNQQzF0WnowSUtaMjF0YTM3cjFOMDZMYmNSV2V5eWNRVEhEM3Bvb3pObUJ2Qnc1NHo1NEtBYUJjVWZPRFlSVTM4VFY4VjhmY05wRzU5TFVMbExNWnl4aVhOTTZTck5jbEpEV1dPVTJSSGNFRmsycFRyNVZKbXJTRzIyOFZ4ZEpvZU1ZdjZIYVZwWi1VMDZhekV5RWk1X0NjRGc?oc=5
+- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 
 ### ICE immigration
 
-- **Imigrante mexicano morre sob custódia do ICE; mortes passam de 30 no ano**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1Z6akNKX1lmRGRjdUVTaTN6dThEM2NETHlic2JYNHcyQzZCaGd3ODRJNmM3N1hJLXh4X2pZREZhWTExRzJDdTBNWlNZV0x5blU2b1VjTzhDS0dOcUxQUkF3aUtrTXpSVFhPSmVHd001eU1mTGZ5R2tjVVVNaEVDMEpWRGI2bEw2UDVWQ3g3d2NpMUxvWWd6LTQzSm5EWWItT05UVTRDUFhQd2FfQUt0eXEteDZNbEliZ0tNMGdvX0kwMDBUZ1FabTIwemIxUThL?oc=5
-- **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
+- **Justiça dos EUA manda ICE voltar a divulgar onde estão detentos com ordem de deportação**
+  - Fonte: Rádio Metrópole
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMENUSndEbWZ1ZDNzMEpIdFpSZV8yYUxVZm9vZzdUalVpcnhKWlVWYnROcVlneGVaYUNVTnppS2xnZzZjT1hwRjFCb09DVzRNN1hNQ0ZTQWNRdEQ2QXdRNjJLSHlBLTBpQlh2Sk1SNk03Y0gwWW5URzBRWW5iUlZxYnhkbGdIRlQ1TG9WYVA5N2RYVWpWdm9aRVN0aHdBTTJoMWE4U1hFNWVIZVhacjNQM2daS19IdkxsR1ktbFhjcHJncTNXbkZvTE1pci1GZXJzSkc0UmJUd0ZHSnc?oc=5
+- **Juíza dos EUA manda ICE voltar a mostrar onde estão detidos com ordem de deportação**
+  - Fonte: Espaço do Povo
+  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE1YRFpQeEw4M2ZqRFYycjBGR1pqT25XZ2p4WlBGamNVd0dYMW84empzOXIzR1BJaldyQzVVV3gtM0M5bHVrSWRUa25ReHJtd09xdkR4OWdzMFdOWGp3ellhN0lkWmNMRDJNREJpd3BvX2g?oc=5
 
 
 ## Termos monitorados
