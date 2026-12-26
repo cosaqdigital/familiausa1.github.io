@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-25 17:51 EST
+Gerado em: 2026-12-26 00:48 EST
 
-Arquivo original: `2026-12-25-17-51-tendencias-imigracao.md`
+Arquivo original: `2026-12-26-00-48-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
 
-2. **Imigração nos EUA: os gráficos que mostram impacto do 2º mandato de Trump**
-   - Fonte: BBC
+2. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
+   - Fonte: UOL
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
 
 3. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
    - Fonte: Agência Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
-4. **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
-   - Fonte: UOL
+4. **IMIGRAÇÃO NOS EUA 🇺🇲 Pela primeira vez desde a década de 1930, mais pessoas deixaram os Estados Unidos do que chegaram ao país no último ano, revelam novos dados federais — uma reviravolta significativa com implicações profundas para a saú**
+   - Fonte: Instagram
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
+   - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Nk1wV0ZfWjBHV3lSbnpkVVJiZFptUV9mQXpneUY4MGJzWEp1aU9USDE1RUtIRmx2d1doVjcyWWd1cDlCUmZYdGp6ekhGSlpCNEE?oc=5
 
 5. **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
    - Fonte: Gazeta Brazilian News
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
-- **Imigração nos EUA: os gráficos que mostram impacto do 2º mandato de Trump**
-  - Fonte: BBC
-  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
+- **Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil**
+  - Fonte: UOL
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcS01UzZiWm00bTJIODV0aDk5M0xzbjE5ZHozNzREUUk1aGl0eVRHcFBjUkJqN1o2Z29obF9ES010NGQzQ3BNSUsyWlBLUGdXZFg0b1ZHWnNDOE5PbVVUb1psTnZCeVBIZndIMEFkSy0xRXRUejlDQnB4NzEzZE1CXzExNWZOZzhfOEs1M3BBMEo1LU1jcWxXeEtBLUc2VkVGbmRTRDhVQjhjYmF6cm9KY2s5Z0tpYVJGaFdNY3o5WjBvcUhkOXZzbFpMZFNxc0py?oc=5
 
 ### USCIS
 
@@ -87,9 +87,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
-- **Programa oferece apoio a brasileiros interessados em mestrado e doutorado nos Estados Unidos**
-  - Fonte: Diplomacia Business
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZGZSSnptRmh2Wm1tVWMzd1Y0NXZDaklLT2pPcDFLZkRIUmZqOTltM2tOZ1lBc0J6cEpXOFdPbVR5Q3ZNVERJLUliRDFYX2EtY0oyaG9JM2Z5bG1vLUE4YjJhdUtxVldiWDBFNkZ5MkM1RlAyVkNCSVlsZkRGRVZ5aWNVY20tYndQTXRpaTU5clRxVDM0dm9MbklGVF9ERy1GNHFnamp3MWdDR3ZzaUdRVzdtOTd5MG9wbnFiOXA5aklFOTJUel9ubXl5TjJZRlgz?oc=5
+- **Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia**
+  - Fonte: BBC
+  - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKb1JHVFpQN3JacFZpUGF2Q19WZEZTcGp2MWRfVkMwSlRBR21felF6UHQtd2dKc3ZyYXVySTNnUkxsSlhUQk1XR1dxc2NGZjFaZHJhU3czX3Y0bGVZcEIyc1Rpd9IBaEFVX3lxTE5mMncwa0RxM0xTN1VsXzlqT0VtX3M2QnU2MTJLZ1g4dUhnUTRSSURWaTE4aHkxVXVtWWtIOVQ1Rm04U2xsdzVYMGF3SHdGT3FWc2FaWEZWWTEzR2VuSXBmZHU0dTZqMW50?oc=5
 
 ### asilo nos EUA
 
