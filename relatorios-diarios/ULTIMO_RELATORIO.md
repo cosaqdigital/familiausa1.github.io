@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-26 12:39 EST
+Gerado em: 2026-12-26 16:47 EST
 
-Arquivo original: `2026-12-26-12-39-tendencias-imigracao.md`
+Arquivo original: `2026-12-26-16-47-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -84,21 +84,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
 - **EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFhT0cyVFhrTWhQMkVWSTVHSXlOVloyMjBnS08yeFRRZlVKcmNsYVZQYXFiSzBWVHJUQnJaNzJfc3FmRWdDQ3o5cWt2LVZ1WHdCdlpWdjJMU1lXZ3hLLXlXUEw5Y2JVcWtLVzNFd2puVUNQNm9VdzRJNE1SZDJ2Ty1HSUVDUGc4ZThHV1F1MGpZMFYydVl2NlVuSHlFUVBubjdTOEd3bXRyOTdiRTJQVFJnYmN3YXNxN0hIUHU2TnhMTWtsai1peFNIdWxXcGZCemIyUnpsYmZUeUFRX3YwUnF30gHwAUFVX3lxTFA3ZHYtc2habC02aWxoemdBYmQzMXUyUDI0MUtpUE05S2txN0FwNFVUeEpLTmJSbHVBTVNZMlZfdmpyR3BhemRJLU9Hb1RRSDVKSXVPSFBqaFlIWURidWFZbHFYc3lMZjE3NkdwN2pkQlNqdU9FeXNzdkdrZXA5bWhqRUZpaHNiSEllQWstQWNKODMzRzBKZG15R1RNYmRZa291Y1VYYnBPYWZGZmoyMVQyZ0dHLTl5aXpmU05CdFF6YlNfaUFreDhHdDhabDREQzFHLWxsR2Q3ZlNmeUtLci1Tb3N5U2JyOGJfWDZNYXdVRg?oc=5
+- **Caso Simone Mendes expõe riscos migratórios para brasileiros que tiveram filhos nos EUA**
+  - Fonte: Mercado e Eventos
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmJpZzkwWjBUMmlpeW1XR1M0UEpFeF9PdktBV0h6NUJOSVJiRklKWnpDRk9fLW9qSWc4RmROQmhMMElCeldMYkJsU094ZFNMZ3lGRFRUQV9GV2Z3NHBmVUEwRDZyT2dyMGg4VDNMYmQ2bkE2Q3hwUFBDcElvZENOUG95TDNzVHhiSVlBaXduYXZVckpaNEEyZFpBdF92QVhSaHUwZ1BMcWU5Zjd6bkVOT0Y0NWJTN2dpb3F4RDBlRW1tdjlfZkN0d3N3VEhKZmlaMmZhUUZsTFg4TzFTeXZ0c3NSN00?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 - **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
+- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 
 ### ICE immigration
 
