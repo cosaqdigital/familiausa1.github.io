@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-27 13:02 EST
+Gerado em: 2026-12-27 17:14 EST
 
-Arquivo original: `2026-12-27-13-02-tendencias-imigracao.md`
+Arquivo original: `2026-12-27-17-14-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,20 +15,20 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
 
-2. **EUA ampliam o rigor na concessão de vistos: Até suas opiniões poderão ser avaliadas**
-   - Fonte: Migalhas
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPZk5ReDl4TkJwTEl2R2NHRU8telhueUJuN09GZ3Y2NXVrRHh6YlFjd3h5U0p5Wng3ejVSajVmWTdXaWljbEk5a0tIUmdzN1hXTldtRjZFd2cwd3UxN0xLRjY5VlQwSjQ2aW8tVjZNWjFweTBlUTJ3VWxfckJqR1BaNnpYcXo0S0tibjNnQ0lTdFk4YUduSV9vWTNNNE1KVzU1OHYxbVI5enRIVDljZGpZ?oc=5
-
-3. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
+2. **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
    - Fonte: Consultor Jurídico
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
-4. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
+
+4. **Estados Unidos preparam deportação de 4.400 somalis refugiados**
+   - Fonte: Agência Brasil
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVMwNFZ0Q3R4T2xUU2ZWOTUxOVFkVzZMb3ZjTGVrYVE3WDI3dlRTdW5JckxsdThpRlItcFh0SllEXzFpUnpEOEQtRGxmdmJUUVNSOGJOTnNKVEs3bHlzVFVPSWI5MjhaUEpfSHVwU0l0Y2l3UnJGT2xfMkYzSEhJR2JRRlFId3Uwc05YdHdlczNNUTRxbHdNN043TzVib3NQTmpBSUhQZ3V4MjZZTUx0NDFiQzRjZ2tnSHJWdGt2bzFPZw?oc=5
 
 5. **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
    - Fonte: Brazilian Times
@@ -51,18 +51,18 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
-- **EUA ampliam o rigor na concessão de vistos: Até suas opiniões poderão ser avaliadas**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxPZk5ReDl4TkJwTEl2R2NHRU8telhueUJuN09GZ3Y2NXVrRHh6YlFjd3h5U0p5Wng3ejVSajVmWTdXaWljbEk5a0tIUmdzN1hXTldtRjZFd2cwd3UxN0xLRjY5VlQwSjQ2aW8tVjZNWjFweTBlUTJ3VWxfckJqR1BaNnpYcXo0S0tibjNnQ0lTdFk4YUduSV9vWTNNNE1KVzU1OHYxbVI5enRIVDljZGpZ?oc=5
+- **Juízes militares negam refúgio e deportam imigrantes ilegais nos Estados Unidos**
+  - Fonte: Consultor Jurídico
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFlzNWg3Q3RpaElLUUdHNC00YnlreGpRa2NFWnl2OThvOWxQcG9PRFNjZmVOTmlFcDYydGdfRUlXaFhKOGlPRTM0bEtBb0JFZ0JpM1AyT19zdjVWS2VUQVA2LVQ3VzliS1k4NTU3V0RScEt0M1BPUy03Q0VsVDNjbmhtZldtUXNwVFdxeWhtZU44N3BSTjlHNnFKenI0QjlOZlZqTnRpMzM?oc=5
 
 ### USCIS
 
 - **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
   - Fonte: Brazilian Times
   - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0dnZXRrM3hRU2owTWtKUE8xUFI1M2g3bGVQcDI0RUpnLXYxZ1FYMFpCblR1OTd3TU1lXzl3V1BlVGp2NTViS1hfZll2dUY2TF9iWUhBNi1IbWxWQkJZbTJmb0hGMF8zMmhMY1NJMVlfNkNxUlFDa1hwQWF4SEZCZGlsYnpGUkFpVGxGVFlxWm51QU5OWFVPX1ZxZFVOczJ3cUl1dFFNUTIzLWM3VDMyRXJPY0RIMmoxazJWRWVHRXJhUUg1bFN3Snl2bTFrWk1F?oc=5
-- **USCIS atualiza regras de viagem e reforça riscos para imigrantes com presença ilegal**
+- **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
   - Fonte: Gazeta Brazilian News
-  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXFTTTNpSDdMRjdieGR1NXFMSEpuQXBPa1pBX2hwdFFaZkFxVFFpN0g1bVRUMzNORzE4c21FSW9HbTlYdkd0OTlXbzJnRnkwVFZSS2RpTEJZM29QS0RLZDM5ZE12cjVnX29DUzA2Q2pjMHFucU9acmtwMDEzSGtmWVgwM1hHMjdxU0NpYzE1NU53ZU9HZGxYaVZKYlppUF9ONVhxWjdUVFN6aWVmT1doQnlNR0o2ZG1PM0NfZUdzVFA5OWhfTTFKWUFGUGlKdUtWVnM1R3JiRlg?oc=5
+  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3NpdWNIM2EzWnBaeWxaX2ZYM291NVczTFhDQmtxMU5tc05saWRYUjktZnB1aGJSVS01NWRWMEF3al9tbnZXUFJVLVR4YW15aUVsUXMtTlhZWUxrSGNhYTNxUkk2T2dBcGQ5TldwQmRNdzYzQ1hsSG9HQ1JUR29QeTFGdEFYd2pERl9FSFJVSHkzZVExVHN4OUhnMFFlZjlnXzRxZ0p3VGNrU0xqVDRjZ3VsUHR4VEswNl9RdlZSSk1kaGczZFl5cDBn?oc=5
 
 ### green card
 
@@ -87,9 +87,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Entenda como as tensões entre EUA, Cuba e Venezuela podem afetar o Brasil**
   - Fonte: Jornal Opção
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjRhdmpnZEs3MENIQndjOGlVcjY3b2hYVHhEYTJoSkQyU0I1MWVCRmtSTHBwS244Tl9kQmpXTmpfN0twandGWWM1SExtUS1KRUhSS0R2ZzVndnJfT1lsS1lsUGVkMzNvczc1QWJNMFg0NFA0S21kMmtlaWRVR1ZucXNvb3JqSWVNT1lTN2RKTWJKR3RoaTh4UDFTSnNRNlJ5NHhEUUYzT1Z5c1hSeGhZSXJ2djB0SVBvcnVPWFRjM18?oc=5
-- **Caso Simone Mendes expõe riscos migratórios para brasileiros que tiveram filhos nos EUA**
-  - Fonte: Mercado e Eventos
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmJpZzkwWjBUMmlpeW1XR1M0UEpFeF9PdktBV0h6NUJOSVJiRklKWnpDRk9fLW9qSWc4RmROQmhMMElCeldMYkJsU094ZFNMZ3lGRFRUQV9GV2Z3NHBmVUEwRDZyT2dyMGg4VDNMYmQ2bkE2Q3hwUFBDcElvZENOUG95TDNzVHhiSVlBaXduYXZVckpaNEEyZFpBdF92QVhSaHUwZ1BMcWU5Zjd6bkVOT0Y0NWJTN2dpb3F4RDBlRW1tdjlfZkN0d3N3VEhKZmlaMmZhUUZsTFg4TzFTeXZ0c3NSN00?oc=5
+- **Sete brasileiros são eleitos para assembleias estaduais nos EUA**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzNFOHlUd0UwSzRuUmhpd09hRE1iY21rVENMbjR1bXh5Qm02S092YnNQUUVSdDFsYjREQzRRRlFIenZzMi1vZlhySDlXcUZUeWJWR2I1R2RCc2p4NlhNb0xuNXJsYmdPMjBGNFNKb19SalUtcy1JYWxULTg2N1V3MUFPUmRlMWc0NG5kMi00VjFRQ0dFNHh3SHBEckxPOFRaZkNBNnpSeGhoSk9wSE50UFRNV2M5M0dTMUdMUWhRaWRBVlRU?oc=5
 
 ### asilo nos EUA
 
