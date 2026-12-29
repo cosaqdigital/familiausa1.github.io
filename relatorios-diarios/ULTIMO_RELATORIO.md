@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-28 17:26 EST
+Gerado em: 2026-12-28 20:51 EST
 
-Arquivo original: `2026-12-28-17-26-tendencias-imigracao.md`
+Arquivo original: `2026-12-28-20-51-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -25,10 +25,10 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRlN2RUlhejdFS3NYYUUtNDV6d01GMVRWNHVLTzgxMGtTUHFmNHhJbm5rdlJLTlV5cHJmYUdiRGNkcXgxTWVpczA0YmJSTzQxUVhCcm5mNGNSWGNmV1BPaFZadE5OcUxZcXpFT3NBa2ZIRVdOMUhsUWRwV1MyaTFRWFI0cWd6UjBIWnJJTlNsdEFNTzgzOWJUcmRfS0NVb2h5aHhkRk5XVm43UHg2RlBSUll3SkVOb3J6ckl1TVp6TVIwbHoxbi1VaHR6Ykt1RjVhQ1pPNnlWb0c?oc=5
 
-4. **EUA buscam vítimas de falsa advogada de imigração acusada de fraude milionária na Flórida**
-   - Fonte: AcheiUSA
+4. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+   - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3N3SnFfTlJqSGU3ZW4tdGRkbm1MOF9wNURsRVI5Wi1iY05sdlVGcktJNVdHMkxlQUg4Ymd3OFg2aEhXV2FUQ1lGeFhsS29uRW9sR3dlc2k1cGQ5YjFCQ3pncWFEb3lBYko0RTFodzkxLTI5bTA3Zjd5eUJPNDVKYmlOaWVILTZQRENuUmpZakc1WVhQUTVhOExucEhDY1FVeFRFZmlfcmxzTzhGUk5vWkp4M0RCQXBESFhNSTRwNHI4NU4zanB0RXhn?oc=5
+   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
 5. **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
    - Fonte: Brazilian Times
@@ -75,27 +75,27 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### visto americano
 
-- **visto americano Archives**
-  - Fonte: Debate Jurídico
-  - Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HU1lWSGVEbDItUDhPdGllbmpHM0NUb2g0R2FWbFlydDlBR1FUNlFuVFBUODFFOWh6LUlxdTYzZFpMdk1fS0F1ZmdQVFBCV3B6N2JuMDJqdXBFZ1dzQWlV?oc=5
 - **Brasil aceita embaixador dos EUA e países fecham acordo**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzUxbmtWYlpfSHBtbVVmaWM2XzdVWjRfcXVSREZHQ09YdnNkNWVTTGtURU1YMmRzZ2Rxa2g1RHNzTTFGbVJ4elo5UmtnYy1icktHaHViRWdaVEF5dFlkM0djX3MteExUa0RKLXFtUXN1b25YamgzOTVxdHo3aVdsUmF5azVmTnNJaER4ZXFseEFtWUtKVkdqS0cxTElwTU9YU1JuVFVNWXlmTU5fd1B6czNoakx3WDlzS1E?oc=5
+- **Simone Mendes impedida de entrar nos EUA: entenda por que visto válido não garante entrada no país**
+  - Fonte: Gshow
+  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0NoOURrVy10bW51THl4S3UxVHBKYlFwQkU0X2hGSkRJRC05anJuX0lvaTJzSTV0N0tvZGRkR0tVOVFEV3dwWEJ3bnZWS3hQbkZoOWNWV2xOcUo4OWhpVW1TMXFtekhhYlJ6NnNBQl9PV0Z3bzdJb3p2eXVCOTBzek96T2RXTGh3WjN5SUIzWE81Z1hpQjA2WnlvME85THU0SDBEZjN3N05PX3cxV005OUY1djIyekpNMmFhcld0dlJPMkdzaTVBcndINkVzdDc3WUR0b29ZeXFOWDJvazBZbU1RX1RVSENFVGhyc29LTFFDcE41NG0xYllianJhZjVpS1hSUjBVc3h5Z9IBmAJBVV95cUxPaE42N3RJa1Y5cEVJd2tndERWdVRiaVJSSWI0bWtXcVRFYXJYVzdhRXBheUZOa09kOWVxOUdEeXY1TFE0T2hrS1hLQjE5Ykoxdk9xek9HU2lDZ3lmcW5GXzJlaG1mY2hEcVVmV3RuaGlFMlI1QUx0RGNkMTJkazFSTnBoQ0hubWhWNzlUdExpLVZoYkZEd1lGZndFQU1CUlF1QUROdW95OTBEcVRvRDNOVDlUUXlNTDExS0pSd2lYaWNaZUZrdHVGUlZxV2U3RHZwMUNsS0RYb1BnUGdfYVp0S0x0YnZIVVVHMUlxLURpOWRJLTRmZm5QUlMwUVcwV1QxOHo3Sm5XRU1XS3ZpX0M0YTJiRDl3Q0I4?oc=5
 
 ### brasileiros nos Estados Unidos
 
-- **Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPR19PaUp5Y2ttTWpSOVdHMF93dEx0bWF2bjFTQzVtbHA2aGVBZUJtOXpENlRQQnM5Y2pwdlAwMHJ1VkVkdXFFbXExRmhQY0x3eGF0YlNRcncyQzNzZjMxbS1MQlhKazA3eDkxRzN4RWdyVTkyeFlmeUE3QlVyQUpiY2p2N25MVmJHT1BfVjc5RFNwbTBiYy16bW5DbEdXdlMyRXFJMTJMeE1DVERxOFZIQkhxMA?oc=5
 - **Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV29ReUZhZVlWV3A0MFlGXy1SQTFWUUZJVWVnUm9CcUZnWkp3WXRhRXFiSDZySl9ROEZiWktmNTNXSW1sRTVPUVNTVHZEc0lfeGw1UXJxTFROdHVWU3JMeWhNTlc0amY3SnYtSVFxZjF3RUlZMUhwaDR2ckl1V2p6M1NacW1taWgwRHFlUTVUZHZSVEFzMk1JMWJkR2RMX29xZHM1OURWMUtTNE8zVGVJQUVjMGUyV3ludnhON0FjdlJQTE1ENVVDM1NsRmVuUW5INm9lTVJMbDJQdWtoWDROM3BoaTFkNXPSAfYBQVVfeXFMT3NCQVAxdlNOdUVPOXZjQmkwYWFWMjFNRDJFcjVJVnlfWWp0Y0hFMXJTTmpuYktYQnIxTVVlb21nS1g0MG1nTWkxZ0Rza1QwTWNBRzVyOTFNRkRKSHhFdmlZbWdaVm9KZHVPTDJzMUl4T3dsRXRYbUJ2R29vdEp1ZjJwVGFwRk9Wbk92TkhLVWNoVkYwNThkSnFlVDdhQkpfQnl1amhkajVlUjZlMnRtMl9Kbk5QUG1aM2JRc2RxZWFiZ3hwZWhqNmoxa25WUmFVY3E0QVNXcW94dGVva1dCR3NnRElubjZ3Vjc5ZWNMcHJRTjd2YV9B?oc=5
+- **Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba**
+  - Fonte: Poder360
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPR19PaUp5Y2ttTWpSOVdHMF93dEx0bWF2bjFTQzVtbHA2aGVBZUJtOXpENlRQQnM5Y2pwdlAwMHJ1VkVkdXFFbXExRmhQY0x3eGF0YlNRcncyQzNzZjMxbS1MQlhKazA3eDkxRzN4RWdyVTkyeFlmeUE3QlVyQUpiY2p2N25MVmJHT1BfVjc5RFNwbTBiYy16bW5DbEdXdlMyRXFJMTJMeE1DVERxOFZIQkhxMA?oc=5
 
 ### asilo nos EUA
 
-- **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
+- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 - **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
