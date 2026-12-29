@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-29 14:56 EST
+Gerado em: 2026-12-29 18:34 EST
 
-Arquivo original: `2026-12-29-14-56-tendencias-imigracao.md`
+Arquivo original: `2026-12-29-18-34-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,15 +10,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
-   - Fonte: CNN Brasil
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
-
-2. **México, Natal dos migrantes às portas dos Estados Unidos**
+1. **México, Natal dos migrantes às portas dos Estados Unidos**
    - Fonte: Vatican News
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTBhc1d3U19lQmlyX2tubzZkMmJCU2JPQ2VpQ2NKazA0WWwtUnpkN2JjY2ZXNHlyQlhCcU5rX2kydlFsRk1IUFdSQzIwUlAtcFI2Y1NRN3MwWXhaSk1HbVBFVWwzZTRBSGlhMjExbjQtZlp2amVjaGtNdVBLb1N3Mk9sYWlyekhkaWdkSlhzTFppZjRPOTJ0OG5sRUlVcnlzaVVGdTNqQmdSVjYxWmF1dW5ScHA?oc=5
+
+2. **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
+   - Fonte: CNN Brasil
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
 
 3. **EUA endurecem discurso contra imigração cubana e avaliam cenário de crise migratória**
    - Fonte: Diário da Manhã
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
 - **México, Natal dos migrantes às portas dos Estados Unidos**
   - Fonte: Vatican News
   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTBhc1d3U19lQmlyX2tubzZkMmJCU2JPQ2VpQ2NKazA0WWwtUnpkN2JjY2ZXNHlyQlhCcU5rX2kydlFsRk1IUFdSQzIwUlAtcFI2Y1NRN3MwWXhaSk1HbVBFVWwzZTRBSGlhMjExbjQtZlp2amVjaGtNdVBLb1N3Mk9sYWlyekhkaWdkSlhzTFppZjRPOTJ0OG5sRUlVcnlzaVVGdTNqQmdSVjYxWmF1dW5ScHA?oc=5
+- **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
+  - Fonte: CNN Brasil
+  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
 
 ### USCIS
 
@@ -87,15 +87,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Militante do MST conta como está Havana após ataque dos EUA**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BHY3hMdkl0MlEzRmM2a3luQWgwdlNObG5RZnJfODlCVHRkZzZYbFlCbEJvZ2VGVzR3NnhGVEVjcXF3R1V3aU5DX3pPcEZrNzF4WFNES1U3YTMwLVBGUmVGdGhPc3QtVFQxWENqRTA5NXRLdkVSWERTZnJLa0QwWFBRVzNBbnFmbnEwajdxTXByU3B3em44dndOSGp2OWN0dXlMNVZ5Ykl0amZESE96SlBDV1VKWjBfMUI0bVpESQ?oc=5
-- **‘Entre Cuba e Estados Unidos, temos um país agressor e um país agredido’, diz embaixador de Cuba no Brasil**
-  - Fonte: Brasil de Fato
-  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZEw4U2JubGJ4LU9TRjdjWkNReUhoT0xTaEhyb3RvZnlCdTFyQ2drcU40Nmx6TGdqS3ExMkJxNUJZS2pWRFlBNUxIcjhlT1c4aE11V3UxY0NFMnFjZVhMVF9RUlBnY3NMN3hXLUFobXVkelo0aEh3Rjl0VmpoMXg0Ty1EcHl5MVJSbUZqQ0k5UnQ0cF8tS1NQQy1va1AtMExPTlpFS3FsUHd4TTc5VU5DME13UlJlZTdETl9LQ1VJV0dXTFVGYVR4WW1vTXVrNmoyVWJleVJqQmhZc0d2TDIw?oc=5
+- **Como os longos voos para expulsar brasileiros dos EUA explicam a política de deportação de Trump**
+  - Fonte: Estadão
+  - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdmRNalVGb2ZhX253aXBpNnZmRjk2TWxmOHZka2tEbDk4R2VNQ1RSbk05S2dHNER2X2ZSbHMwMk1VdHkzTXhQakEtZ1o1OGxZMExhVk9LSzhscnFTWWMzeXdZNlprREdGVWZBblZVNDBrSVhlc3RBNjFqYWJINFVsQUlkaE5NcjYydFViOXpzYm9tRDNvb0s1SGtURWFxbXFBeHN0MzA5QVI5R0g1ZVBrQ3VRWFJYQmo3MjlTUXY5bUhTY1dTLTlZZF9EZ2JSMk5EdG9zVg?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
+- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
+  - Fonte: UOL Notícias
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 - **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
