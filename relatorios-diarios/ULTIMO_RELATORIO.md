@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-29 02:00 EST
+Gerado em: 2026-12-29 14:56 EST
 
-Arquivo original: `2026-12-29-02-00-tendencias-imigracao.md`
+Arquivo original: `2026-12-29-14-56-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -20,15 +20,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTBhc1d3U19lQmlyX2tubzZkMmJCU2JPQ2VpQ2NKazA0WWwtUnpkN2JjY2ZXNHlyQlhCcU5rX2kydlFsRk1IUFdSQzIwUlAtcFI2Y1NRN3MwWXhaSk1HbVBFVWwzZTRBSGlhMjExbjQtZlp2amVjaGtNdVBLb1N3Mk9sYWlyekhkaWdkSlhzTFppZjRPOTJ0OG5sRUlVcnlzaVVGdTNqQmdSVjYxWmF1dW5ScHA?oc=5
 
-3. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
+3. **EUA endurecem discurso contra imigração cubana e avaliam cenário de crise migratória**
+   - Fonte: Diário da Manhã
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVJrOHEtNG93T2tfVS1SOUxiVGw5bEY1b1RZbmF3ajZNcUtCd2tteUdUa2Z2ZU9uMDBXUl9DN3IwNi1tTjJseU53d2o4UTV2cU12SktwV24tZnpBVmFMWlBWTU4wa3JPLWRTRmZKZ0FNVlNsVVRObEZRalVzekZ1QWJaNV9tS3IwaWtnLXc2TnNFYXhSUmFBZHNCVVNBenRmZWZvaE9HaDZiMWhQRW5vYUQ4cXotVjZ2LW1naWdR?oc=5
+
+4. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
-
-4. **Agência de Comunicação - Empresários que buscam os EUA enfrentam visto escasso e regras instáveis**
-   - Fonte: Estadão Blue Studio
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRlN2RUlhejdFS3NYYUUtNDV6d01GMVRWNHVLTzgxMGtTUHFmNHhJbm5rdlJLTlV5cHJmYUdiRGNkcXgxTWVpczA0YmJSTzQxUVhCcm5mNGNSWGNmV1BPaFZadE5OcUxZcXpFT3NBa2ZIRVdOMUhsUWRwV1MyaTFRWFI0cWd6UjBIWnJJTlNsdEFNTzgzOWJUcmRfS0NVb2h5aHhkRk5XVm43UHg2RlBSUll3SkVOb3J6ckl1TVp6TVIwbHoxbi1VaHR6Ykt1RjVhQ1pPNnlWb0c?oc=5
 
 5. **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
    - Fonte: Gazeta Brazilian News
@@ -60,9 +60,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **USCIS endurece regras sobre mudança de endereço para estrangeiros nos EUA**
   - Fonte: Gazeta Brazilian News
   - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3NpdWNIM2EzWnBaeWxaX2ZYM291NVczTFhDQmtxMU5tc05saWRYUjktZnB1aGJSVS01NWRWMEF3al9tbnZXUFJVLVR4YW15aUVsUXMtTlhZWUxrSGNhYTNxUkk2T2dBcGQ5TldwQmRNdzYzQ1hsSG9HQ1JUR29QeTFGdEFYd2pERl9FSFJVSHkzZVExVHN4OUhnMFFlZjlnXzRxZ0p3VGNrU0xqVDRjZ3VsUHR4VEswNl9RdlZSSk1kaGczZFl5cDBn?oc=5
-- **USCIS atualiza regras de viagem e alerta imigrantes sobre riscos de impedimento de retorno aos EUA**
-  - Fonte: Brazilian Times
-  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0dnZXRrM3hRU2owTWtKUE8xUFI1M2g3bGVQcDI0RUpnLXYxZ1FYMFpCblR1OTd3TU1lXzl3V1BlVGp2NTViS1hfZll2dUY2TF9iWUhBNi1IbWxWQkJZbTJmb0hGMF8zMmhMY1NJMVlfNkNxUlFDa1hwQWF4SEZCZGlsYnpGUkFpVGxGVFlxWm51QU5OWFVPX1ZxZFVOczJ3cUl1dFFNUTIzLWM3VDMyRXJPY0RIMmoxazJWRWVHRXJhUUg1bFN3Snl2bTFrWk1F?oc=5
+- **USCIS amplia o I-765 online para dependentes J-2 e ajuste de status**
+  - Fonte: Jornal Nossa Gente
+  - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMDdhTHlqNEFsT3gxZW1qUWNCeVdrdXJMcUN2U0JaMEc0dVNHc0hsV2J3Nl9Lb25aSFVORXhWS3FUb0tqRzF6NWoxb3doUWNocndBUXYyMUtUR3FQVEQ0bk53SzJneXVGZE02QlFxaw?oc=5
 
 ### green card
 
@@ -84,12 +84,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba**
-  - Fonte: Poder360
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPR19PaUp5Y2ttTWpSOVdHMF93dEx0bWF2bjFTQzVtbHA2aGVBZUJtOXpENlRQQnM5Y2pwdlAwMHJ1VkVkdXFFbXExRmhQY0x3eGF0YlNRcncyQzNzZjMxbS1MQlhKazA3eDkxRzN4RWdyVTkyeFlmeUE3QlVyQUpiY2p2N25MVmJHT1BfVjc5RFNwbTBiYy16bW5DbEdXdlMyRXFJMTJMeE1DVERxOFZIQkhxMA?oc=5
-- **Brasileiros tentam antecipar volta de Cuba após ataque dos EUA; turista relata cancelamento de voo**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV29ReUZhZVlWV3A0MFlGXy1SQTFWUUZJVWVnUm9CcUZnWkp3WXRhRXFiSDZySl9ROEZiWktmNTNXSW1sRTVPUVNTVHZEc0lfeGw1UXJxTFROdHVWU3JMeWhNTlc0amY3SnYtSVFxZjF3RUlZMUhwaDR2ckl1V2p6M1NacW1taWgwRHFlUTVUZHZSVEFzMk1JMWJkR2RMX29xZHM1OURWMUtTNE8zVGVJQUVjMGUyV3ludnhON0FjdlJQTE1ENVVDM1NsRmVuUW5INm9lTVJMbDJQdWtoWDROM3BoaTFkNXPSAfYBQVVfeXFMT3NCQVAxdlNOdUVPOXZjQmkwYWFWMjFNRDJFcjVJVnlfWWp0Y0hFMXJTTmpuYktYQnIxTVVlb21nS1g0MG1nTWkxZ0Rza1QwTWNBRzVyOTFNRkRKSHhFdmlZbWdaVm9KZHVPTDJzMUl4T3dsRXRYbUJ2R29vdEp1ZjJwVGFwRk9Wbk92TkhLVWNoVkYwNThkSnFlVDdhQkpfQnl1amhkajVlUjZlMnRtMl9Kbk5QUG1aM2JRc2RxZWFiZ3hwZWhqNmoxa25WUmFVY3E0QVNXcW94dGVva1dCR3NnRElubjZ3Vjc5ZWNMcHJRTjd2YV9B?oc=5
+- **Militante do MST conta como está Havana após ataque dos EUA**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BHY3hMdkl0MlEzRmM2a3luQWgwdlNObG5RZnJfODlCVHRkZzZYbFlCbEJvZ2VGVzR3NnhGVEVjcXF3R1V3aU5DX3pPcEZrNzF4WFNES1U3YTMwLVBGUmVGdGhPc3QtVFQxWENqRTA5NXRLdkVSWERTZnJLa0QwWFBRVzNBbnFmbnEwajdxTXByU3B3em44dndOSGp2OWN0dXlMNVZ5Ykl0amZESE96SlBDV1VKWjBfMUI0bVpESQ?oc=5
+- **‘Entre Cuba e Estados Unidos, temos um país agressor e um país agredido’, diz embaixador de Cuba no Brasil**
+  - Fonte: Brasil de Fato
+  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZEw4U2JubGJ4LU9TRjdjWkNReUhoT0xTaEhyb3RvZnlCdTFyQ2drcU40Nmx6TGdqS3ExMkJxNUJZS2pWRFlBNUxIcjhlT1c4aE11V3UxY0NFMnFjZVhMVF9RUlBnY3NMN3hXLUFobXVkelo0aEh3Rjl0VmpoMXg0Ty1EcHl5MVJSbUZqQ0k5UnQ0cF8tS1NQQy1va1AtMExPTlpFS3FsUHd4TTc5VU5DME13UlJlZTdETl9LQ1VJV0dXTFVGYVR4WW1vTXVrNmoyVWJleVJqQmhZc0d2TDIw?oc=5
 
 ### asilo nos EUA
 
@@ -102,12 +102,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### ICE immigration
 
-- **Xerifes eleitos nos EUA prometem reduzir cooperação com o ICE**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2tGd3pYUVJaR2syNVhJZDRGVHg1alNWTGNySXVRNVhsa1BWcG9rVUtxaGNSWGFiWXh0R2lQSFBfSWdwZV96QTcwa2JCMVJfUllLZVFzdmFuYkktSFhXSDdUbzVZNkdfSmc3R3JKZjAza1NNeFllVXY0Vnd2SmZnVGdIOGkybUlDQVVabkd5cXpyY0lGNHdveW8wc1ZNYjVDVDJqUw?oc=5
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
+- **Justiça dos EUA manda ICE voltar a divulgar onde estão detentos com ordem de deportação**
+  - Fonte: Rádio Metrópole
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMENUSndEbWZ1ZDNzMEpIdFpSZV8yYUxVZm9vZzdUalVpcnhKWlVWYnROcVlneGVaYUNVTnppS2xnZzZjT1hwRjFCb09DVzRNN1hNQ0ZTQWNRdEQ2QXdRNjJLSHlBLTBpQlh2Sk1SNk03Y0gwWW5URzBRWW5iUlZxYnhkbGdIRlQ1TG9WYVA5N2RYVWpWdm9aRVN0aHdBTTJoMWE4U1hFNWVIZVhacjNQM2daS19IdkxsR1ktbFhjcHJncTNXbkZvTE1pci1GZXJzSkc0UmJUd0ZHSnc?oc=5
 
 
 ## Termos monitorados
