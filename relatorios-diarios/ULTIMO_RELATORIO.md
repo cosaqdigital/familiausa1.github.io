@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-30 18:30 EST
+Gerado em: 2026-12-30 18:36 EST
 
-Arquivo original: `2026-12-30-18-30-tendencias-imigracao.md`
+Arquivo original: `2026-12-30-18-36-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -84,30 +84,26 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Manifestantes em São Paulo condenam ataques dos EUA a Cuba**
+- **Militante do MST conta como está Havana após ataque dos EUA**
   - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1puNnRqUUxMTkw4OEtnX3hJT2FndlhCbG9XODhxaVhVZG5haUk4U3dyVDRUSERFWExLSHFNSTNpYWNGT1lSY21jVjVETVkyWGFTX2ZRZ2J2Q0ExOFZ3blF4amRDalhWU0RMcFBUT3dPemJrVHBpMzgyVW1NQUNVTE8wZ2dYMjJYV0kyS3NFYjE5Sm5iNEgtZjFUUVhyM0VGNllxaXVNb2VVSFk3QXJmVVhFV21vRjl3QWc?oc=5
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BHY3hMdkl0MlEzRmM2a3luQWgwdlNObG5RZnJfODlCVHRkZzZYbFlCbEJvZ2VGVzR3NnhGVEVjcXF3R1V3aU5DX3pPcEZrNzF4WFNES1U3YTMwLVBGUmVGdGhPc3QtVFQxWENqRTA5NXRLdkVSWERTZnJLa0QwWFBRVzNBbnFmbnEwajdxTXByU3B3em44dndOSGp2OWN0dXlMNVZ5Ykl0amZESE96SlBDV1VKWjBfMUI0bVpESQ?oc=5
 - **Brasil diz a Trump que tarifa sobre aviões da Embraer prejudicará indústria americana**
   - Fonte: Folha de S.Paulo
   - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaG5FZ21pY2FnSlZORkJPaW5qVlp1dkhGTVV5dlo5YlBXRmx2bldXOUJ0WXI0STBRdHdrQU9vMGYzWjh4WE9Pc0x1c2xyLWpLQmZxWUpYVGZaZUl4M2JMUzZzdUNSNWdYR2x2STZ1eG1UT0RMTmFHdTllbnlreFd4RC1BTHd1RFQtLW1LbmNxSjdNaTlLTEVlLS1pcnlBRTVhMVMzd0RISlpWdTdjTmtBTURCTUotR1pWSHhjM2FaZ0JKYmQyQVJ3aTV0UG5NY010Uzlr?oc=5
 
 ### asilo nos EUA
 
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 - **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
-- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 
 ### ICE immigration
 
-- **Entidades denunciam abusos contra imigrantes em centro do ICE**
-  - Fonte: Opera Mundi
-  - Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVQxdG5YOGdkY0RsUDhqSXprNDVKbGYwdGJzSk9oUDBrZWloYWtxRXhPTDAtRUwtVExnNnVPR05yeDgzcVJZY3YyRjhqWnVOYlROdzJZclBOZkRjS2FYbnpjZk1ULTJqeXdYYTlRekpIOWthbnJDTjdsdGlhTl9mYWhxMVJPaEcyZklFM2ZCVEdUYlVzUHpVVzFmVDJ6MkpYaFg0blNYblB6b3F3RzNOLWZUak1ldm92bUlqeHdSOU9iRF9aS1g4?oc=5
-- **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
+- **Erro ao buscar notícias para: ICE immigration**
+  - Fonte: Sistema
 
 
 ## Termos monitorados
