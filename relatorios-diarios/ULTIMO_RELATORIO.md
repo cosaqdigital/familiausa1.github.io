@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-29 18:34 EST
+Gerado em: 2026-12-30 01:16 EST
 
-Arquivo original: `2026-12-29-18-34-tendencias-imigracao.md`
+Arquivo original: `2026-12-30-01-16-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -15,15 +15,15 @@ Este relatório serve como base para criação de artigos atualizados para o blo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTBhc1d3U19lQmlyX2tubzZkMmJCU2JPQ2VpQ2NKazA0WWwtUnpkN2JjY2ZXNHlyQlhCcU5rX2kydlFsRk1IUFdSQzIwUlAtcFI2Y1NRN3MwWXhaSk1HbVBFVWwzZTRBSGlhMjExbjQtZlp2amVjaGtNdVBLb1N3Mk9sYWlyekhkaWdkSlhzTFppZjRPOTJ0OG5sRUlVcnlzaVVGdTNqQmdSVjYxWmF1dW5ScHA?oc=5
 
-2. **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
+2. **Vai viajar para os EUA nas férias? Saiba quais cuidados tomar ao passar pela imigração americana**
+   - Fonte: jornaltribuna.com.br
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmpvblkwaGFDWXdGNlppSmw0N25nY1NyOHpvSjhvUTIyaS1BRURFYWYxX3phU3pveU02b2l1TVkzYlJvTjVNeDlISE03NGI4djR3dnRVM3hIbFZUVWZDLWQxNkdhVGRPYk51bFVKSkFDS296NkV1MklwNkYwTlp6YnFIaEtKdVJ5TUJERl9wN2NNVXdoU2xDUlpoQnVhZTZwdzF5QmttSTBtVElkdGMta0Rub3gyYVl3TmtmTGNNcUNKaDZndTM4UzVWazAtTnJtbmc?oc=5
+
+3. **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
-
-3. **EUA endurecem discurso contra imigração cubana e avaliam cenário de crise migratória**
-   - Fonte: Diário da Manhã
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVJrOHEtNG93T2tfVS1SOUxiVGw5bEY1b1RZbmF3ajZNcUtCd2tteUdUa2Z2ZU9uMDBXUl9DN3IwNi1tTjJseU53d2o4UTV2cU12SktwV24tZnpBVmFMWlBWTU4wa3JPLWRTRmZKZ0FNVlNsVVRObEZRalVzekZ1QWJaNV9tS3IwaWtnLXc2TnNFYXhSUmFBZHNCVVNBenRmZWZvaE9HaDZiMWhQRW5vYUQ4cXotVjZ2LW1naWdR?oc=5
 
 4. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
    - Fonte: G1
@@ -51,9 +51,9 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **México, Natal dos migrantes às portas dos Estados Unidos**
   - Fonte: Vatican News
   - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTBhc1d3U19lQmlyX2tubzZkMmJCU2JPQ2VpQ2NKazA0WWwtUnpkN2JjY2ZXNHlyQlhCcU5rX2kydlFsRk1IUFdSQzIwUlAtcFI2Y1NRN3MwWXhaSk1HbVBFVWwzZTRBSGlhMjExbjQtZlp2amVjaGtNdVBLb1N3Mk9sYWlyekhkaWdkSlhzTFppZjRPOTJ0OG5sRUlVcnlzaVVGdTNqQmdSVjYxWmF1dW5ScHA?oc=5
-- **Entenda como a imigração cubana pode se tornar mais complicada para os EUA após ataques militares**
-  - Fonte: CNN Brasil
-  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0Z3cjc2SkplaklGU3V4ZHRwZXdOUkktWjVhRk1qa1RaN3ljQ2N1Yjl6ZkFJRUQ5dURud19ZMzlnRGZkMnFBbW5JQVRGMDViaGVpVGJ3dkw4UW8xaFJZNnpCbmJIejBlUUJqaFpUUkM3bGRFV0ZOTFF5RS13WkFmLUtXNzhYZjk4MHRFWUk5WU84WDhuT1g1b1k1T1NYUFBNRnhMMHVjNmlyY1lndGp4bVJINjdTUF95aE5rRmVvRXQ1WHAtR0JNNkwwcU9HTGxlSXd0OERZa1o?oc=5
+- **Vai viajar para os EUA nas férias? Saiba quais cuidados tomar ao passar pela imigração americana**
+  - Fonte: jornaltribuna.com.br
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmpvblkwaGFDWXdGNlppSmw0N25nY1NyOHpvSjhvUTIyaS1BRURFYWYxX3phU3pveU02b2l1TVkzYlJvTjVNeDlISE03NGI4djR3dnRVM3hIbFZUVWZDLWQxNkdhVGRPYk51bFVKSkFDS296NkV1MklwNkYwTlp6YnFIaEtKdVJ5TUJERl9wN2NNVXdoU2xDUlpoQnVhZTZwdzF5QmttSTBtVElkdGMta0Rub3gyYVl3TmtmTGNNcUNKaDZndTM4UzVWazAtTnJtbmc?oc=5
 
 ### USCIS
 
@@ -66,21 +66,17 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### green card
 
-- **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Green card: Advogado vê cenário favorável a brasileiros nos EUA**
-  - Fonte: Migalhas
-  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmU3d0xuUmY0Sm1XNlFyQ0tsRFZ4YnV0RU9FTjN2czRHSDRNSmR1UHFuOXhYOU10X2hudnozU2hvblFyTE4ydlNpSGx6bkhOd3gtUGx6dEp0cXdpNU1EbGVRdG1VOXFBN1QwWXZVRHZZZWNGREMwRHVLVGdXUlM5a3h6OWoxM05XaXBEZDl5LXdNNUxEdzNValN6VjV6MnVLaUQ3X0NsZ1Q?oc=5
+- **Erro ao buscar notícias para: green card**
+  - Fonte: Sistema
 
 ### visto americano
 
 - **Brasil aceita embaixador dos EUA e países fecham acordo**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzUxbmtWYlpfSHBtbVVmaWM2XzdVWjRfcXVSREZHQ09YdnNkNWVTTGtURU1YMmRzZ2Rxa2g1RHNzTTFGbVJ4elo5UmtnYy1icktHaHViRWdaVEF5dFlkM0djX3MteExUa0RKLXFtUXN1b25YamgzOTVxdHo3aVdsUmF5azVmTnNJaER4ZXFseEFtWUtKVkdqS0cxTElwTU9YU1JuVFVNWXlmTU5fd1B6czNoakx3WDlzS1E?oc=5
-- **Simone Mendes impedida de entrar nos EUA: entenda por que visto válido não garante entrada no país**
-  - Fonte: Gshow
-  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxNT0NoOURrVy10bW51THl4S3UxVHBKYlFwQkU0X2hGSkRJRC05anJuX0lvaTJzSTV0N0tvZGRkR0tVOVFEV3dwWEJ3bnZWS3hQbkZoOWNWV2xOcUo4OWhpVW1TMXFtekhhYlJ6NnNBQl9PV0Z3bzdJb3p2eXVCOTBzek96T2RXTGh3WjN5SUIzWE81Z1hpQjA2WnlvME85THU0SDBEZjN3N05PX3cxV005OUY1djIyekpNMmFhcld0dlJPMkdzaTVBcndINkVzdDc3WUR0b29ZeXFOWDJvazBZbU1RX1RVSENFVGhyc29LTFFDcE41NG0xYllianJhZjVpS1hSUjBVc3h5Z9IBmAJBVV95cUxPaE42N3RJa1Y5cEVJd2tndERWdVRiaVJSSWI0bWtXcVRFYXJYVzdhRXBheUZOa09kOWVxOUdEeXY1TFE0T2hrS1hLQjE5Ykoxdk9xek9HU2lDZ3lmcW5GXzJlaG1mY2hEcVVmV3RuaGlFMlI1QUx0RGNkMTJkazFSTnBoQ0hubWhWNzlUdExpLVZoYkZEd1lGZndFQU1CUlF1QUROdW95OTBEcVRvRDNOVDlUUXlNTDExS0pSd2lYaWNaZUZrdHVGUlZxV2U3RHZwMUNsS0RYb1BnUGdfYVp0S0x0YnZIVVVHMUlxLURpOWRJLTRmZm5QUlMwUVcwV1QxOHo3Sm5XRU1XS3ZpX0M0YTJiRDl3Q0I4?oc=5
+- **Visto de turista não permite trabalho remoto nos EUA**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
 
 ### brasileiros nos Estados Unidos
 
@@ -93,21 +89,21 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### asilo nos EUA
 
-- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
-  - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 - **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
+- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
 
 ### ICE immigration
 
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
-- **Justiça dos EUA manda ICE voltar a divulgar onde estão detentos com ordem de deportação**
-  - Fonte: Rádio Metrópole
-  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMENUSndEbWZ1ZDNzMEpIdFpSZV8yYUxVZm9vZzdUalVpcnhKWlVWYnROcVlneGVaYUNVTnppS2xnZzZjT1hwRjFCb09DVzRNN1hNQ0ZTQWNRdEQ2QXdRNjJLSHlBLTBpQlh2Sk1SNk03Y0gwWW5URzBRWW5iUlZxYnhkbGdIRlQ1TG9WYVA5N2RYVWpWdm9aRVN0aHdBTTJoMWE4U1hFNWVIZVhacjNQM2daS19IdkxsR1ktbFhjcHJncTNXbkZvTE1pci1GZXJzSkc0UmJUd0ZHSnc?oc=5
+- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
 
 
 ## Termos monitorados
