@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2026-12-30 18:36 EST
+Gerado em: 2026-12-31 01:13 EST
 
-Arquivo original: `2026-12-30-18-36-tendencias-imigracao.md`
+Arquivo original: `2026-12-31-01-13-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -10,25 +10,25 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ## Principais assuntos do dia
 
-1. **Imigração nos EUA: novas regras e fiscalização devem marcar 2027 para brasileiros**
-   - Fonte: Mercado e Eventos
-   - Termo monitorado: imigração EUA
-   - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb01JUzRPZzJYVTktdjNxSnJoLW9ESjFsQjlMUnRvYlhVUi1jRWN0akN3c3lmZGNuOVljcS1IUUk5NFpBTk1GLTc3Y1dkeVludmwyZFJZMmw3Nk1XdkVDUWRDelBDbUFVSGJpbDJOOHk1LWZnQ2FKcnNEa1FfWVdLWkFOQS1XWUhXVEpEbHhEbVZWbWUtU3V0b0ZwaGltLUVzWk1mMHU4dmszVXRPVy1kWTdRQWw0WDJKNkJtQVlPNDdJZTRybHg2WmJUenhtbjJEMjI1dnExT28weXc?oc=5
-
-2. **Ataque dos EUA a Cuba levanta perguntas sobre o que acontecerá com os migrantes cubanos**
+1. **Ataque dos EUA a Cuba levanta perguntas sobre o que acontecerá com os migrantes cubanos**
    - Fonte: CNN Brasil
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnBSZC1lbVhtUXFWcG5idVNPb1pIUDh1RWlGQmZTdl9wV1JRTHlsNnA0bXRUOEF0OXVfU3lGZkxndnJvQkZ4S2FvRlNiS2NBcmdqSVZWY0dJNnlzeTBTak1XVzFXakxaUlVGWk9aekNnYW11Qk5VZGFBVC1Gd2MyMENweVc4SHVzamttZkNVbVd6eERXVWktX3FLeUlKb0RNTWFXQzg1b092MHY4Y3djT3pUMXB4U3ViWEgyMVFCN3lDbEdDUlZJRlBOQQ?oc=5
 
-3. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+2. **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
    - Fonte: Folha de S.Paulo
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
-4. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
+3. **Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso**
    - Fonte: G1
    - Termo monitorado: imigração EUA
    - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR0NLM0V6MHdtY3VaNEEtLVQwUURHSnh3MGVpYWttdXNLa3lISERDelRDMldCNFRFd1JpT1o1WHZHV05vZ3FhMTRsMjVrUktKb1VtLUhsMzBSUEpvUVBZRkJHbDJfSWxrdmxsNmpPaTMwR0pMUXMxNXNlYldrbWxmQ2N6SEQ2cnlqVFhxTVNDSFhJQlNJMXJxc3daY1hJeE1GYWpEU0hxYlNTYTlkZExZTVNqR2NYUGY1eUxOU3lSbzRsV0xqUVFDQ3RtRjAySElCQzBIVjNqLVVqbGdGVF9KYU1CdXfSAfMBQVVfeXFMTUVaaUlMclFpUFhXZC1kMTNYQWZpRzE0OUJUOENvRUh1TG5lRXdKQk9JUjU5empfX0lyRzhnYXY1dThMQlN4YXlicWYzd3gxLVh5Tm5NUlFIRkxmYW4xa2xtN3JIekxrdWpkRkxiTGMzU0Y4blNBV1J2dWJaZ2ZOREIxaDVZMEJZUWk2WGFHenJaNVk3WmlXeFdVQlA2NVpVS1V2cVhwcnY1Y25SNjE1V1cteF9qbTFJN3VpM3ozWHVfQnNMWUhUdE1QOUdjVnU1SUp1WUU0QTY2SW1GMnhwR3puZkxabzdXdmVET2dqR195N1VV?oc=5
+
+4. **Imigração nos EUA: os gráficos que mostram impacto do 2º mandato de Trump**
+   - Fonte: BBC
+   - Termo monitorado: imigração EUA
+   - Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE90N0E2cm9Va0c5cE9YeWJ3T2RsNkVlMDRXM2dXRkcxSGtNV09MZVhuRlNXMjhiSHRaS2Z4cDFZb1ZYR2xrdWxHbnlRTUVvcVBWdV9BLUlHdXVCY1NLeDBiWWhwSdIBaEFVX3lxTE5xbmEtT3RBOTNCS1o1VnJWYVBSVzVXUjJteTZEeTEwd3dsRTFSZkNuQjNMdExjZjRKa2pfUkt5eTVtQmFTU21aa21HNmllcUhkRzVHUk1rb3d2TDdrN1p0UUZnUklqYTBm?oc=5
 
 5. **USCIS destaca condenação de brasileiro que vendia certificados falsos com promessa de proteção contra deportação**
    - Fonte: Brazilian Times
@@ -48,12 +48,12 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### imigração EUA
 
-- **Imigração nos EUA: novas regras e fiscalização devem marcar 2027 para brasileiros**
-  - Fonte: Mercado e Eventos
-  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb01JUzRPZzJYVTktdjNxSnJoLW9ESjFsQjlMUnRvYlhVUi1jRWN0akN3c3lmZGNuOVljcS1IUUk5NFpBTk1GLTc3Y1dkeVludmwyZFJZMmw3Nk1XdkVDUWRDelBDbUFVSGJpbDJOOHk1LWZnQ2FKcnNEa1FfWVdLWkFOQS1XWUhXVEpEbHhEbVZWbWUtU3V0b0ZwaGltLUVzWk1mMHU4dmszVXRPVy1kWTdRQWw0WDJKNkJtQVlPNDdJZTRybHg2WmJUenhtbjJEMjI1dnExT28weXc?oc=5
 - **Ataque dos EUA a Cuba levanta perguntas sobre o que acontecerá com os migrantes cubanos**
   - Fonte: CNN Brasil
   - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnBSZC1lbVhtUXFWcG5idVNPb1pIUDh1RWlGQmZTdl9wV1JRTHlsNnA0bXRUOEF0OXVfU3lGZkxndnJvQkZ4S2FvRlNiS2NBcmdqSVZWY0dJNnlzeTBTak1XVzFXakxaUlVGWk9aekNnYW11Qk5VZGFBVC1Gd2MyMENweVc4SHVzamttZkNVbVd6eERXVWktX3FLeUlKb0RNTWFXQzg1b092MHY4Y3djT3pUMXB4U3ViWEgyMVFCN3lDbEdDUlZJRlBOQQ?oc=5
+- **Com queda da imigração, crescimento populacional dos EUA desacelera ao menor nível da história**
+  - Fonte: Folha de S.Paulo
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5mRHJrT0w0R2hqRWVlYWhzMk9GY0ZwSTdpZGxiWWw5cWRYMDVrR1R3WnZBVlh3UHVpYkc1Yl9MZFU5VW0yaVpyeDNFMHJpRGJ5RVQwald6SGtTLXZ0Mndhc1Y2RWtuaEVTNXJ0OGZnNHhJY1lUcmYtMFhMaW91S3RQMFpfUkpEX0xQamZxNVpCNFdfZGZmOTUwTk1JQmRidUF2MFVfSGtNQ3pmcUdOeENNWE02a3FpV2NBREpHaTh6YUlGQzRFc0UzeVhMOFlOLUFRSXNlSHFzdGc?oc=5
 
 ### USCIS
 
@@ -69,41 +69,41 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 - **Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU0gtTHRtUXBwRElxSDNXdExYYXBaQV9ZVzZ5OGhtT0swc0t1UkJuMGVPazZiMDR0VkJtM1hSem1OUmtWUW1jR3JzbWtTcE9UNzczdkEybGc2enNSY2lZZnp3aGM0bDVIcnR4dTQzcG02NEI2bjFQNVpOOUh6U1h3Zi0ybVVIMkZBN0VoMGdoZmZwNmcwV0QtT0dkOXYtbzl4TFg2bVZnUFdnT0N3Rzg3eGxsWlVjWFExeVVqcGNWNTRWamRxQjhXNENJSkIySlFlREM1YVJCdTV3T25BQnp2SklFYnA3dXJSem41SEFUV0nSAf8BQVVfeXFMTm5aWUpSZjBkWmIwMndTRzY2Vk8wM09mUFpDZnpBRElyZmxvVU5ZaEF2X09QQWJseDB4dmVfdV9SSUMtRUZlQWpuenpkRFlRbTQ3eUlxcUpCSzVkZERBcERadkY3QklvNndMZ0JIUGNZYU53alBxOG9wY0pQSFhOS1VubC1VRHoyYmhQN2sxSHJRUkExc2N4M1l6N1dEMjM3YmhIXy1DQWFDekF1UVZzU29uaFptb2VlelpmR2ZDZm9mdndUZGM3QmMwVnFQREpiZ2g4d1VPMmtGRmdfSXlEVUpTTXppRFFnVnBvUzVjMFp1WGVrTWFSS3BNejlRTEpv?oc=5
-- **Com novo Congresso, democratas querem ampliar acesso ao green card em 2027**
-  - Fonte: AcheiUSA
-  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHFaWk9ucjY1WkdXcVBYUUF3cmQ2d253QlhkOWo0b1VHS2xiN0lRbGZYOGRUUkxMdlFfV3ZzOTk1QS1iUVJnbC1FaUtfdkVjclpWSmR2cDRSY0FFR29VRmR1b1o0NndZS3NESDlYVEpOa215dW1XSHUtMWdGd1c5NXIyUzJrWmYtZGdlbUN2b05fQXBHa1Fjdzd5R19PcnFOVE1TakFUenVlYU5LWmVFaGs0eEc?oc=5
+- **Green card: Advogado vê cenário favorável a brasileiros nos EUA**
+  - Fonte: Migalhas
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmU3d0xuUmY0Sm1XNlFyQ0tsRFZ4YnV0RU9FTjN2czRHSDRNSmR1UHFuOXhYOU10X2hudnozU2hvblFyTE4ydlNpSGx6bkhOd3gtUGx6dEp0cXdpNU1EbGVRdG1VOXFBN1QwWXZVRHZZZWNGREMwRHVLVGdXUlM5a3h6OWoxM05XaXBEZDl5LXdNNUxEdzNValN6VjV6MnVLaUQ3X0NsZ1Q?oc=5
 
 ### visto americano
 
-- **Estudar nos EUA ficou mais difícil? Veja os destinos de intercâmbio em alta para 2027**
-  - Fonte: InfoMoney
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWJLTkhQLVgwcjA2clYzZmdsOU5iei1NOEswTXIzY1BGYkd6cXp5cVo5WDc3aVV3amlxalNMSDkxVzR4bGlRQ211Z0xHN19zX2ZSX1p6aVM4R3VaT0JXMVJIWVNwd0ZNZERlSG1ySzdCR1ozdEQwRXExeE9DT3dGanZ3TzRNU25SOHBEZW1KVXZEVEI2Sks5anA3X1I3ODJBQTZGM0NrSUdjcVV6ODFwS1Nua09mWmdXUlHSAb8BQVVfeXFMTmtqNDRWdzJ0Ulh4SHZYU2RYM3U1cm9SS0l5X1UwdnNjQ0lsN1Z2RXp1M29ySVJpWTg0OHpNY2o5VnZaYkpOTWw5YWZaVTdxdkRwS1lrcURuMUlvOWFlMWhtdWpPMGF6WlF5ZTlLNXNnSnhhcVE0b3dyd0l2LXhkbUQwUmtWTjlwM0k5TkdBMmp1VWp2N1owYnRaRnU0ZUdMaFAwMG9ubFQ4RzZDUk5lVmQwRXZWWGJMdDRkT0l3QUE?oc=5
 - **Brasil aceita embaixador dos EUA e países fecham acordo**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzUxbmtWYlpfSHBtbVVmaWM2XzdVWjRfcXVSREZHQ09YdnNkNWVTTGtURU1YMmRzZ2Rxa2g1RHNzTTFGbVJ4elo5UmtnYy1icktHaHViRWdaVEF5dFlkM0djX3MteExUa0RKLXFtUXN1b25YamgzOTVxdHo3aVdsUmF5azVmTnNJaER4ZXFseEFtWUtKVkdqS0cxTElwTU9YU1JuVFVNWXlmTU5fd1B6czNoakx3WDlzS1E?oc=5
+- **Visto de turista não permite trabalho remoto nos EUA**
+  - Fonte: Valor Econômico
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXJMUlJaVFhKeFlGVm1WcWpOWld5Y185ZENZV1dTYjZNS1U0RElDUjZoaWxRTHNscEI3cUNNcHh4U3oxRXl3YjVSZWtIemVkMHllS0lTZ0xTYkNINmlVWUllb3hwWGFVSGlNUDZteHdOQVVZZXVQTkw5MkZGWGpZVDl2Mmt6V1oxUW8wVmd1cUZBa25ZU1d2a05MdnJiak02TjFTMFk4ZjRNSkt1ZEtQWUhNRjlxNFpFeUFYWdIBywFBVV95cUxNWVoyUTY0djg3MnJMbmhJM0o4UTMzVzdTZFFsNFducmxSeC1vc0swcWh2azRFOXI2TndBMWxFUWVxS1VSZm1Xc0gzOGFLRXFKakQ3OUVTcGF2QUpBR0NmbjNSbUFpR3RuenVpQUhfUVJoTlBWeElYclFCM09URGhHRDkwNHJ0SzB3blBmaThkX0ZZak9FRDl2TEd1akdIeHAzTGdqTVpLTE1ZdlhSdnZ0OXFYZzhrQ3B4WmV3RTczUy1YUWVBZ0FsZ0NWNA?oc=5
 
 ### brasileiros nos Estados Unidos
 
 - **Militante do MST conta como está Havana após ataque dos EUA**
   - Fonte: Agência Brasil
   - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1BHY3hMdkl0MlEzRmM2a3luQWgwdlNObG5RZnJfODlCVHRkZzZYbFlCbEJvZ2VGVzR3NnhGVEVjcXF3R1V3aU5DX3pPcEZrNzF4WFNES1U3YTMwLVBGUmVGdGhPc3QtVFQxWENqRTA5NXRLdkVSWERTZnJLa0QwWFBRVzNBbnFmbnEwajdxTXByU3B3em44dndOSGp2OWN0dXlMNVZ5Ykl0amZESE96SlBDV1VKWjBfMUI0bVpESQ?oc=5
-- **Brasil diz a Trump que tarifa sobre aviões da Embraer prejudicará indústria americana**
-  - Fonte: Folha de S.Paulo
-  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaG5FZ21pY2FnSlZORkJPaW5qVlp1dkhGTVV5dlo5YlBXRmx2bldXOUJ0WXI0STBRdHdrQU9vMGYzWjh4WE9Pc0x1c2xyLWpLQmZxWUpYVGZaZUl4M2JMUzZzdUNSNWdYR2x2STZ1eG1UT0RMTmFHdTllbnlreFd4RC1BTHd1RFQtLW1LbmNxSjdNaTlLTEVlLS1pcnlBRTVhMVMzd0RISlpWdTdjTmtBTURCTUotR1pWSHhjM2FaZ0JKYmQyQVJ3aTV0UG5NY010Uzlr?oc=5
+- **Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba**
+  - Fonte: Poder360
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPR19PaUp5Y2ttTWpSOVdHMF93dEx0bWF2bjFTQzVtbHA2aGVBZUJtOXpENlRQQnM5Y2pwdlAwMHJ1VkVkdXFFbXExRmhQY0x3eGF0YlNRcncyQzNzZjMxbS1MQlhKazA3eDkxRzN4RWdyVTkyeFlmeUE3QlVyQUpiY2p2N25MVmJHT1BfVjc5RFNwbTBiYy16bW5DbEdXdlMyRXFJMTJMeE1DVERxOFZIQkhxMA?oc=5
 
 ### asilo nos EUA
 
-- **Brasileiro que pediu asilo nos EUA por ser gay tenta voltar ao Brasil e evitar deportação para a África, diz defesa**
-  - Fonte: G1
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDE1eDA2UHNMaHk1enQ2V2p5bi1wd0psS2s3TFd6ZEZDdl93WkRaUTRRR2JMNEc0OHJwdEVGMEx5OG5mTFBYR2lFTVZjSFVDMmJncWpyOHc2MHhLUWxSSTNlVVdBRmZtTGs3SUk5eVQ1bEl2ck4zVGNrcVd4SjRJVE5FRF9ZLUlqbEdEVk1VRG84SExDY3ZITllfajdxbG1fcWxEVXhsektkX2hQeWNEQXFxWVFfc000ZkdPaUNhSkRnOWwzU0xYWlhTSmh3RTZibDM4T0RRTVFuZzBXWkhfM0RIaUVjblpiSlJDVE4tLVVIeVFISHJod0Jtb0hjR0t50gGPAkFVX3lxTE5VS05HWm1sWHBRUWZlRUhQcW5wY0daV3hZYVZwX0lqdEdIX0hmTkVuakNuRzIxQzZLWnpBdUNjRWc3LXI1a1hiZExtN1pkd2lubnZyZ1ZpR0JnRlRKNTQ4V1JyLWVCVkhkNUV3R2g5QWZrNW14OWNhNFlqb1U0TVZQTTllOXZSM1o3NHBLbEs3R19GeVpONGRqRGhCUWR1Z3o0Umh0VGt3QXpDLTgtZlU0QjVfeVlOcm9aNTdHTEJVdDY5ZFBiakdiMTRZVUhQT2FILXFDUlowSDFPa0t4WkRyTDdfUUYyT0VFYUZrUUFIVlpyZ21yaC1XeEhlV0wwc19zOHJRdjk2R0NGeEVKenc?oc=5
-- **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
-  - Fonte: Gazeta do Povo
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
+- **Erro ao buscar notícias para: asilo nos EUA**
+  - Fonte: Sistema
 
 ### ICE immigration
 
-- **Erro ao buscar notícias para: ICE immigration**
-  - Fonte: Sistema
+- **Entidades denunciam abusos contra imigrantes em centro do ICE**
+  - Fonte: Opera Mundi
+  - Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVQxdG5YOGdkY0RsUDhqSXprNDVKbGYwdGJzSk9oUDBrZWloYWtxRXhPTDAtRUwtVExnNnVPR05yeDgzcVJZY3YyRjhqWnVOYlROdzJZclBOZkRjS2FYbnpjZk1ULTJqeXdYYTlRekpIOWthbnJDTjdsdGlhTl9mYWhxMVJPaEcyZklFM2ZCVEdUYlVzUHpVVzFmVDJ6MkpYaFg0blNYblB6b3F3RzNOLWZUak1ldm92bUlqeHdSOU9iRF9aS1g4?oc=5
+- **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
+  - Fonte: G1
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
 
 
 ## Termos monitorados
