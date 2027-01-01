@@ -1,8 +1,8 @@
 # Relatório diário — Imigração e brasileiros nos EUA
 
-Gerado em: 2027-01-01 14:51 EST
+Gerado em: 2027-01-01 18:35 EST
 
-Arquivo original: `2027-01-01-14-51-tendencias-imigracao.md`
+Arquivo original: `2027-01-01-18-35-tendencias-imigracao.md`
 
 ## Objetivo
 
@@ -84,30 +84,30 @@ Este relatório serve como base para criação de artigos atualizados para o blo
 
 ### brasileiros nos Estados Unidos
 
-- **Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXF2R0lMVGc1bGFZV3dqZTY1R0dqVF9tRk5ZOFlKR3AxZG1wYWQwMkp6MTlxVENCWnlwWGhRZHE4Mnl6dFhZcWt1WERWOVFRWjcxTkRtNWhFS0VVLTg4eUU5Q3R6OEh6ckVvbXo2dmZCWEo1NWlsVnZwMEwyQ2tNd2Ria2tER0h6dXpLcVZ2Rnl5amFHNHBiVFlqWkV2blFmTkdtR2pIaFRUT0hlQVlUOXRBLUEwVG40UEE?oc=5
 - **Cerca de 3,4 mil brasileiros foram deportados dos EUA ao longo de 2026**
   - Fonte: CBN
   - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN3VTTGpBNV9nNm0tVDRWNGJBZUhoWnZmbGo5SGlYa1QweVN4UlFhekVwZWoyR2ViTWdHYzc3UjJaeEpiQkNuX3U5YlV2WHk3U09TUU5DVFB2c2tMV0I0Y29YM3labUNiVWh0Q3lQZ1puTjNQQndHOGFSUnlEb1lWa3V5SGRQSENBc0ZNdGRRbnhFSEFhMnAybjJRNFR4YXU4NG15NTkwZXhEVGlGR0FPRmRhTDVhdkFoaUNBUmVhTjXSAc8BQVVfeXFMTmZJMk95WmFadlBzVTB4VWpCNks3bHNYX1B6d3VFYXd6TFJ3dURuSTBSUEh3dWpFbjRXRk4yc1hOeTRfbTgtUVFvNXdBYXc1UHpvcjNWTDloeElKa0R2RmU1QU83bDhsanZzNXAzZmYzYTVlbWhzYWFLM1JTR0N3cVJNR3hSY1I0ZjRWWnRrN0VyRkgtMkZSbWlZVVpnOEtkWWNqalVyRzZLZzRQMDUxYXJiU25kd0tXcEh0dkpPb1dKQ2gzN1V3WnhfVkQwOUtn?oc=5
+- **Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXF2R0lMVGc1bGFZV3dqZTY1R0dqVF9tRk5ZOFlKR3AxZG1wYWQwMkp6MTlxVENCWnlwWGhRZHE4Mnl6dFhZcWt1WERWOVFRWjcxTkRtNWhFS0VVLTg4eUU5Q3R6OEh6ckVvbXo2dmZCWEo1NWlsVnZwMEwyQ2tNd2Ria2tER0h6dXpLcVZ2Rnl5amFHNHBiVFlqWkV2blFmTkdtR2pIaFRUT0hlQVlUOXRBLUEwVG40UEE?oc=5
 
 ### asilo nos EUA
 
 - **Flávio Bolsonaro busca asilo nos EUA alegando perseguição política**
   - Fonte: Gazeta do Povo
   - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1xSnZPUGpFRlo5RXZZSkQycVVyemoybFVRalJuUDRkMWlXeWg3ZjRCNk9HRG5NbGVZSEJWeTMzRGtqRWgybFNweU5Ock9NMDByRzNXbHhGRXI0XzJBa0VXSVRIUmhVN2VkUDVROHFaRHJBQWU5SVB2aVB6ZkNnNFpsX3VKZVloVDVqVTExRmxmVjFTMFU4aGV6RVdwMFVmNjVseGxMMFFtalVobHkybzF3?oc=5
-- **Lula diz que não fala com Trump por eleição e critica asilo a Flávio**
+- **Possível asilo a Flávio vai na contramão de decisões anteriores dos EUA**
   - Fonte: UOL Notícias
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjdjNEtTdktESElWVHVOOGNkQ1padmpCYVpXSWZpdVpFcDhzVlJYSVl2aVNRRklURVI0Mk9zM29TejZBS2wxMXE0dzlCb1NNeE5RclZIRHctYlcwUW9PUnNSdFpuOWlvZ1lPRWFsSVBpSFlwQ0xHdHlKZ0hfZzd4WHZZeWdEM045UWxQQkhzRVg4dGZ5c2JuN3dFUVhqM1lYYmdnRmxES19tZzZoelpuWW82VGh6WWZuX1k4Z0RWQ3ZOOVpPMVBpUUdLQkdwaVdDdW40eGlfSlAwdw?oc=5
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWtoWmlpV0p4ckRKbEJQcVMyS3p3UzZuWkVBcG1EeFZQMGY5cWp2ZTFRQy0tOVBnTEM5NVBnc3NOLV9FdWlLcEY1WDQxR3NsZzRrWFNMM0Q0YkNQOUw1ZU5TbC1iYVBJSHd2SVVoMGtTdHhxcEVkOXg5dWlld1ZUc2M3WktMenA2OG9Ka1NRcXU3dGxCdkpkaFFSQXFHeF9uMWl3NDhKVDY0RkZ6NWNUdWUxeHRDTmdDMEExd2ZlSTJBVnhTWXM1eW5jeTBoNHVUYW91eXRtWQ?oc=5
 
 ### ICE immigration
 
-- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
-  - Fonte: Agência Brasil
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
 - **Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'**
   - Fonte: G1
   - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjhaS0ZrQ0h2SFlWNzdFc3BIbk8wZE1Ic2cxT0hMSVdkMHVzYjFLX2Z1Rl9SZDcyWTVNYjNTSFd0WUprSWdTXzJ5LXZYZ0ZXOGxPNXZhM0p4cGVlWHRsVnNJRk1LN2l4MWVRaVV6R1BQUFdyMlRkSjNTaHZnYkQ4d0Z1M3FMajYyeThDUUtkVlFNdWpvZWg4d0U3a3lFcTltOHVNNG91M1FHSHh0WnBMelIyWTExSHhKRW5kdEVlTEtBRGdUd2NDWmllb01yMkHSAd4BQVVfeXFMUDlxMzJUb0VEa0V3eklyLWMyelRNQzVabk80NGNhZDg0ejIxYmUyaVEtTGN3QVVicW9mTDdyTjF5R3E5Rmpkcl9GdzZyeG5wQlNGMER2aTVRM0g5TFRjY21uTkVoWFJ1djl4MHpuRTFUdVd1dnZQU3cyNUZrZnN1XzFuSnpSRUp5QVREcFNHX0JjcENMWmhfWVlmd2NNYmhNOVpFa1VVTmJCcVVBRDZTVVIzWnV0MDJMZjJXeEFkZ0tBV0pvenZGam0tWUc1SGUycjB2emFYR2RKX21NbFVn?oc=5
+- **Homem é baleado em Nova York dentro de carro por agentes do ICE**
+  - Fonte: Agência Brasil
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmtmc3VDU1poSF9CajNHYm9fbnFSSlNCZHNOZlhZV2VVc2NFVFZJYjZZajNDd3ZSRlZXNjJkTWZ3cy1HVFdibV9ZUnM3OUk5MjlJUDM1QVVxNWlGVDhjQlpRa0NzbV9fRDR6QTFMVGUzRWlsSDNUSjhHTWtjTUdabjVOV2pUaVZPTmVLTjFJZl8yZk9JNkhhYVhqQ1Rld2tzR2hobTJOcmNETVJjREFuYXNzSU9FU3JPYW5XZzcxUDZ1RUp3?oc=5
 
 
 ## Termos monitorados
